@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { findAllUsers } from "@/models/user.model";
-import { connection } from "next/server";
 
 
 
-export const instant = false;
+
+export const instant = false; // Se indica que la página no es instantánea, para que Next.js la renderice en el servidor y no en el cliente. Esto es importante para que la página de usuarios siempre muestre los datos más recientes de la base de datos.
 export default async function UsersPage() {
-  // Consulta a la BD mediante el Modelo
+
  
-  const users = await findAllUsers();
+  const users = await findAllUsers();//Solicitamos todos los usuarios a la capa Modelo 
   return (
     <main className="p-8 font-sans">
       <nav className="mb-4">
@@ -18,7 +18,7 @@ export default async function UsersPage() {
       <h1 className="text-3xl font-bold text-red-600 mb-4">Web App</h1>
 
       {users.length > 0 ? (
-        <table className="text-xl border-collapse border border-gray-400 min-w-[500px]">
+        <table className="text-xl border-collapse border border-gray-400 w-auto">
           <thead>
             <tr className="bg-black text-white">
               <th className="border p-2 text-left">ID</th>
@@ -31,7 +31,7 @@ export default async function UsersPage() {
             {users.map((user, index) => (
               <tr 
                 key={user.id} 
-                style={{ backgroundColor: index % 2 === 0 ? "#E9967A" : "#A9A9A9" }} // Estilos darksalmon / darkgray del main.css
+                style={{ backgroundColor: index % 2 === 0 ? "#E9967A" : "#A9A9A9" }} // Colores diferentes entre fila par e impar
               >
                 <td className="border p-2">{user.id}</td>
                 <td className="border p-2">{user.name}</td>

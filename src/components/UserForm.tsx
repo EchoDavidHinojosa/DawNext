@@ -7,7 +7,7 @@ export default function UserForm() {
     const form = evt.currentTarget;
     const nameInput = form.elements.namedItem("name") as HTMLInputElement;
 
-    // Equivalente exacto al código JavaScript functions.js del PDF (página 15)
+
     if (!nameInput || nameInput.value.trim() === "") {
       alert("El nombre es obligatorio");
       evt.preventDefault();
