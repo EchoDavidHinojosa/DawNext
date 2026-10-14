@@ -20,6 +20,9 @@ export default function Header() {
                         <li>
                             <a href="/contacto" className="hover:text-gray-300 transition-colors">Contacto</a>
                         </li>
+                        <li>
+                            <a href="/dashboard" className="hover:text-gray-300 transition-colors">Área Privada</a>
+                        </li>
                     </ul>
                 </nav>
             </h1>   
