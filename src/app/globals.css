@@ -1,26 +1,155 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Fondo y Texto General - Modo Claro (Crema cálido + Gris pizarra) */
+    --background: #FDFBF7;
+    --foreground: #2D3748;
+    
+    /* Tarjetas y Contenedores (Blanco puro para contrastar sobre el fondo crema) */
+    --card: #FFFFFF;
+    --card-foreground: #2D3748;
+    
+    /* Color Principal / Acciones principales (Azul Manta Pastel / Lavanda Suave) */
+    --primary: #6C5CE7;
+    --primary-hover: #5B4BC4;
+    --primary-foreground: #FFFFFF;
+    
+    /* Color Secundario / Progreso y Logros (Verde Menta Pastel) */
+    --secondary: #00B894;
+    --secondary-foreground: #FFFFFF;
+    
+    /* Acentuación / Destacados / Badges (Melocotón Pastel) */
+    --accent: #FF7675;
+    --accent-light: #FFEAA7;
+    
+    /* Elementos Silenciados / Subtítulos */
+    --muted: #F1F2F6;
+    --muted-foreground: #718096;
+    
+    /* Bordes e Inputs */
+    --border: #E2E8F0;
+    --input: #EDF2F7;
+    --ring: #A29BFE;
+    
+    /* Radio de bordes redondeado y suave (muy amigable) */
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Modo Oscuro Nocturno Suave (Gris Azulado Profundo - Nada de negro puro) */
+    --background: #1A202C;
+    --foreground: #F7FAFC;
+    
+    /* Tarjetas en modo oscuro */
+    --card: #2D3748;
+    --card-foreground: #F7FAFC;
+    
+    /* Color Principal (Lavanda pastel luminoso) */
+    --primary: #A29BFE;
+    --primary-hover: #8C7AE6;
+    --primary-foreground: #1A202C;
+    
+    /* Color Secundario (Menta pastel brillante) */
+    --secondary: #55E6C1;
+    --secondary-foreground: #1A202C;
+    
+    /* Acentuación modo oscuro */
+    --accent: #FF7675;
+    --accent-light: #FDCB6E;
+    
+    /* Elementos Silenciados */
+    --muted: #3A475A;
+    --muted-foreground: #A0AEC0;
+    
+    /* Bordes e Inputs */
+    --border: #3A475A;
+    --input: #3A475A;
+    --ring: #A29BFE;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Componentes amigables y redondeados para la Academia */
+@layer components {
+  /* Tarjetas suaves con sombra flotante ligera */
+  .academy-card {
+    background-color: var(--card);
+    color: var(--card-foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 15px -2px rgba(0, 0, 0, 0.04);
+    transition: all 0.25s ease-in-out;
+  }
+
+  .academy-card:hover {
+    box-shadow: 0 10px 25px -5px rgba(108, 92, 231, 0.12);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+  }
+
+  /* Insignias pastel amigables para categorías y estados */
+  .badge-mint {
+    background-color: #E6FFFA;
+    color: #00A389;
+  }
+
+  .badge-purple {
+    background-color: #F3F0FF;
+    color: #6C5CE7;
+  }
+
+  .badge-peach {
+    background-color: #FFF5F5;
+    color: #E53E3E;
+  }
+
+  .badge-yellow {
+    background-color: #FEFCBF;
+    color: #D69E2E;
+  }
+
+  /* Ajustes en modo oscuro para insignias */
+  .dark .badge-mint { background-color: rgba(85, 230, 193, 0.15); color: #55E6C1; }
+  .dark .badge-purple { background-color: rgba(162, 155, 254, 0.15); color: #A29BFE; }
+  .dark .badge-peach { background-color: rgba(255, 118, 117, 0.15); color: #FF7675; }
+  .dark .badge-yellow { background-color: rgba(253, 203, 110, 0.15); color: #FDCB6E; }
+
+  /* Botón con bordes redondeados y efecto amable */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    box-shadow: 0 4px 10px rgba(108, 92, 231, 0.25);
+    transition: all 0.2s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+    box-shadow: 0 6px 15px rgba(108, 92, 231, 0.35);
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.97);
+  }
 }

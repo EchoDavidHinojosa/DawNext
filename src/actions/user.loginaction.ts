@@ -1,7 +1,7 @@
 "use server";
 
-import { findUserByEmail } from "@/models/user.model"; // o donde tengas tus funciones de prisma
-import { compare } from "bcrypt"; // para comparar contraseñas encriptadas
+import { findUserByEmail } from "@/models/user.model"; 
+import { compare } from "bcrypt";
 import { encrypt } from "@/lib/jwt";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
@@ -21,7 +21,7 @@ const sessionToken = await encrypt({
     email: user.email 
   });
 
-  // 2. Guardar el token en una cookie HTTP-only (segura contra ataques XSS)
+  // 2. Guardar el token en una cookie HTTP-only 
   const cookieStore = await cookies();
   cookieStore.set("session", sessionToken, {
     httpOnly: true,
