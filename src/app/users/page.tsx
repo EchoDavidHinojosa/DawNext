@@ -20,7 +20,7 @@ export default async function UsersPage() {
       {users.length > 0 ? (
         <table className="text-xl border-collapse border border-gray-400 w-auto">
           <thead>
-            <tr className="bg-black text-white">
+            <tr className="bg-chart-4 text-white">
               <th className="border p-2 text-left">ID</th>
               <th className="border p-2 text-left">Nombre</th>
               <th className="border p-2 text-left">Correo</th>
