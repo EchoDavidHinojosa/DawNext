@@ -90,7 +90,7 @@
 
   --primarytext: oklch(0.96 0.015 170);
   --secondarytext: oklch(0.72 0.035 175);
-  --background: oklch(0.18 0.035 185);
+  --background: oklch(0.96 0.015 170);
   --foreground: oklch(0.96 0.015 170);
   --card: oklch(0.23 0.04 185);
   --card-foreground: oklch(0.96 0.015 170);

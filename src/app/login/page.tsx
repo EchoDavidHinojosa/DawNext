@@ -1,56 +1,66 @@
-import { loginAction } from "@/actions/user.loginaction"; // Ajusta la ruta según donde tengas tu Server Action
+import Link from 'next/link'
+import { ArrowRight, Code2, LockKeyhole, Mail } from 'lucide-react'
 
-export default function LoginPage() {
+
+export default function Page() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gray-900 text-white px-4">
-      <div className="w-full max-w-md bg-gray-800 p-8 rounded-lg shadow-lg">
-        <h1 className="text-2xl font-bold mb-6 text-center">Iniciar Sesión</h1>
-
-
-        <form action={loginAction} className="space-y-4">
-          <div>
-            <label className="block text-sm font-medium mb-1" htmlFor="email">
-              Correo Electrónico
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              required
-              className="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-              placeholder="tu@correo.com"
-            />
+    <div className="min-h-screen bg-background text-foreground">
+     
+      <main className="mx-auto flex min-h-[calc(100vh-4rem)] max-w-6xl items-center px-4 py-12 sm:px-6 lg:py-20">
+        <section className="grid w-full items-center gap-12 lg:grid-cols-[1fr_440px] lg:gap-20">
+          <div className="hidden lg:block">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1.5 text-sm font-semibold text-secondary-foreground">
+              <Code2 aria-hidden="true" /> Aprende. Practica. Crece.
+            </div>
+            <h1 className="max-w-xl text-5xl font-extrabold tracking-tight text-primary-text xl:text-6xl">
+              Tu próxima línea de código empieza aquí.
+            </h1>
+            <p className="mt-6 max-w-lg text-lg leading-8 text-secondary-text">
+              Accede a tus cursos, sigue tus rutas de aprendizaje y convierte tus ideas en proyectos reales.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3 text-sm font-medium text-secondary-text">
+              <span className="rounded-full border border-border bg-card px-4 py-2">Cursos prácticos</span>
+              <span className="rounded-full border border-border bg-card px-4 py-2">Rutas guiadas</span>
+            </div>
           </div>
 
-          <div>
-            <label className="block text-sm font-medium mb-1" htmlFor="password">
-              Contraseña
-            </label>
-            <input
-              type="password"
-              id="password"
-              name="password"
-              required
-              className="w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-              placeholder="••••••••"
-            />
+          <div className="academy-card w-full p-6 sm:p-8">
+            <div className="mb-8">
+              <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground lg:hidden">
+                <Code2 aria-hidden="true" />
+              </div>
+              <p className="text-sm font-semibold text-primary">DevAcademy</p>
+              <h2 className="mt-2 text-2xl font-bold tracking-tight text-card-foreground">Inicia sesión</h2>
+              <p className="mt-2 text-sm text-muted-foreground">Continúa donde lo dejaste.</p>
+            </div>
+
+            <form className="flex flex-col gap-5">
+              <label className="flex flex-col gap-2 text-sm font-semibold" htmlFor="email">
+                Correo electrónico
+                <span className="relative">
+                  <Mail aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
+                  <input id="email" name="email" type="email" required placeholder="tu@correo.com" className="h-11 w-full rounded-xl border border-input bg-background pl-10 pr-3 font-normal outline-none transition-shadow placeholder:text-muted-foreground focus:ring-2 focus:ring-ring" />
+                </span>
+              </label>
+              <label className="flex flex-col gap-2 text-sm font-semibold" htmlFor="password">
+                Contraseña
+                <span className="relative">
+                  <LockKeyhole aria-hidden="true" className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
+                  <input id="password" name="password" type="password" required placeholder="••••••••" className="h-11 w-full rounded-xl border border-input bg-background pl-10 pr-3 font-normal outline-none transition-shadow placeholder:text-muted-foreground focus:ring-2 focus:ring-ring" />
+                </span>
+              </label>
+              <button type="submit" className="btn-primary mt-1 h-11 w-full gap-2">
+                Entrar <ArrowRight aria-hidden="true" />
+              </button>
+            </form>
+
+            <p className="mt-6 text-center text-sm text-muted-foreground">
+              ¿No tienes una cuenta?{' '}
+              <Link href="/registro" className="font-semibold text-primary underline-offset-4 hover:underline">Regístrate aquí</Link>
+            </p>
           </div>
-
-          <button
-            type="submit"
-            className="w-full bg-blue-600 text-white py-2 rounded-md font-semibold hover:bg-blue-700 transition-colors"
-          >
-            Entrar
-          </button>
-        </form>
-
-        <p className="mt-4 text-center text-sm text-gray-400">
-          ¿No tienes una cuenta?{" "}
-          <a href="/registro" className="text-blue-400 hover:underline">
-            Regístrate aquí
-          </a>
-        </p>
-      </div>
+        </section>
+      </main>
     </div>
-  );
+  )
 }

@@ -1,9 +1,6 @@
 import Link from "next/link";
 import { findAllUsers } from "@/models/user.model";
 
-
-
-
 export const instant = false; // Se indica que la página no es instantánea, para que Next.js la renderice en el servidor y no en el cliente. Esto es importante para que la página de usuarios siempre muestre los datos más recientes de la base de datos.
 export default async function UsersPage() {
 

@@ -1,48 +1,70 @@
-export default function Header() {
+'use client'
+
+import Link from 'next/link'
+import { Menu, X } from 'lucide-react'
+import { useState } from 'react'
+
+const links = [
+  { href: '/cursos', label: 'Cursos' },
+  { href: '/rutas', label: 'Rutas' },
+  { href: '/comunidad', label: 'Comunidad' },
+  { href: '/contacto', label: 'Contacto' },
+]
+
+export default function HeaderAcademy() {
+  const [isOpen, setIsOpen] = useState(false)
+
   return (
-    <header className="sticky top-0 z-50 w-full bg-primary text-primary-foreground shadow-md">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        
-        {/* 1. Logo con contraste sobre el color primary */}
-        <a href="/" className="flex items-center gap-2.5 group">
-          <div className="size-9 rounded-xl bg-background/10 backdrop-blur-sm border border-white/20 flex items-center justify-center font-mono font-bold text-lg text-primary-foreground transition-transform group-hover:scale-105">
+    <header className="sticky top-0 z-50 w-full border-b border-white/15 bg-primary text-primary-foreground ">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+        <Link href="/" className="group flex items-center gap-2.5" onClick={() => setIsOpen(false)}>
+          <span className="flex size-9 items-center justify-center rounded-xl border border-white/20 bg-white/10 font-mono text-lg font-bold backdrop-blur-sm transition-transform group-hover:scale-105">
             &lt;/&gt;
-          </div>
-          <span className="font-extrabold tracking-tight text-lg text-primary-foreground">
+          </span>
+          <span className="text-lg font-extrabold tracking-tight">
             DevAcademy<span className="opacity-75">.</span>
           </span>
-        </a>
+        </Link>
 
-        {/* 2. Navegación Principal integrada */}
-        <nav className="hidden md:flex items-center gap-1 font-medium text-sm">
-          <a href="/cursos" className="px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">
-            Cursos
-          </a>
-          <a href="/rutas" className="px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">
-            Rutas
-          </a>
-          <a href="/comunidad" className="px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">
-            Comunidad
-          </a>
-          <a href="/contacto" className="px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">
-            Contacto
-          </a>
+        <nav className="hidden items-center gap-1 text-sm font-medium md:flex" aria-label="Navegación principal">
+          {links.map((link) => (
+            <Link key={link.href} href={link.href} className="rounded-lg px-4 py-2 transition-colors hover:bg-white/10">
+              {link.label}
+            </Link>
+          ))}
         </nav>
 
-        {/* 3. Acciones con contraste invertido para resaltar */}
         <div className="flex items-center gap-3">
-        
-
-          {/* Botón de Área Privada invertido (Fondo blanco/background para destacar) */}
-          <a
-            href="/dashboard"
-            className="inline-flex items-center justify-center rounded-lg bg-chart-3 text-foreground px-4 py-2 text-sm font-semibold shadow-sm transition-all hover:bg-background/90 active:scale-95"
-          >
+          <Link href="/dashboard" className="hidden rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-accent-foreground shadow-sm transition-colors hover:bg-accent/85 sm:inline-flex">
             Área Privada
-          </a>
+          </Link>
+          <button
+            type="button"
+            className="inline-flex size-10 items-center justify-center rounded-lg border border-white/20 bg-white/10 transition-colors hover:bg-white/20 md:hidden"
+            aria-expanded={isOpen}
+            aria-controls="mobile-navigation"
+            aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+            onClick={() => setIsOpen((open) => !open)}
+          >
+            {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+          </button>
         </div>
-
       </div>
+
+      {isOpen && (
+        <nav id="mobile-navigation" className="border-t border-white/15 bg-primary px-4 py-3 md:hidden" aria-label="Navegación móvil">
+          <div className="mx-auto flex max-w-6xl flex-col gap-1">
+            {links.map((link) => (
+              <Link key={link.href} href={link.href} className="rounded-lg px-3 py-3 text-sm font-medium transition-colors hover:bg-white/10" onClick={() => setIsOpen(false)}>
+                {link.label}
+              </Link>
+            ))}
+            <Link href="/dashboard" className="mt-2 inline-flex justify-center rounded-lg bg-accent px-4 py-3 text-sm font-semibold text-accent-foreground sm:hidden" onClick={() => setIsOpen(false)}>
+              Área Privada
+            </Link>
+          </div>
+        </nav>
+      )}
     </header>
-  );
+  )
 }

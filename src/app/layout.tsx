@@ -1,40 +1,50 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import Footer from "@/components/layout/footer";
-import Header from "@/components/layout/headers/HeaderAcademy"; // Importamos el componente Header desde la carpeta de componentes de layout
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import type { Metadata, Viewport } from 'next'
+import './globals.css'
+import Footer from '@/components/layout/footer'
+import  HeaderAcademy  from '@/components/layout/headers/HeaderAcademy'
 
 export const metadata: Metadata = {
-  title: "Academia programación",
-  description: "Una academia de programación para aprender a programar en diferentes lenguajes y tecnologías.",
-};
+  title: 'DevAcademy | Aprende desarrollo web',
+  description: 'Accede a tus cursos y rutas de aprendizaje en DevAcademy.',
+  generator: 'v0.app',
+  icons: {
+    icon: [
+      {
+        url: '/icon-light-32x32.png',
+        media: '(prefers-color-scheme: light)',
+      },
+      {
+        url: '/icon-dark-32x32.png',
+        media: '(prefers-color-scheme: dark)',
+      },
+      {
+        url: '/icon.svg',
+        type: 'image/svg+xml',
+      },
+    ],
+    apple: '/apple-icon.png',
+  },
+}
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export const viewport: Viewport = {
+  colorScheme: 'light',
+  themeColor: '#f4fbf8',
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
   return (
-    <html
-      lang="es"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
-      
-        <Header />
-        <div className="flex-1">
-          {children}
-        </div>
-        
-     
+    <html lang="es" className="light">
+      <body className="flex min-h-screen flex-col bg-background antialiased">
+        <HeaderAcademy />
+        <div className="flex flex-1 flex-col">{children}</div>
         <Footer />
-      </body>    
+        {process.env.NODE_ENV === 'production'}
+      </body>
     </html>
-  );
+  )
 }
