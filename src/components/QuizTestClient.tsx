@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { CheckCircle2, ChevronRight, RotateCcw, Trophy, XCircle } from 'lucide-react'
+import { ArrowLeft, CheckCircle2, ChevronRight, RotateCcw, Trophy, XCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 export type QuizQuestion = {
@@ -37,6 +37,12 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
     if (hasAnswered) return
     setSelected(option)
     if (option === question.respuestaCorrecta) setCorrectAnswers((score) => score + 1)
+  }
+
+
+  function backToTopics() {
+    restart()
+    setSelectedTopic(null)
   }
 
   function nextQuestion() {
@@ -116,6 +122,12 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
 
   return (
     <section className="w-full max-w-3xl" aria-labelledby="quiz-title">
+      <div className="mb-4">
+        <Button variant="ghost" size="sm" onClick={backToTopics} className="gap-2 text-muted-foreground hover:text-foreground">
+          <ArrowLeft className="size-4" />
+          Cambiar de tema
+        </Button>
+      </div>
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
           <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Prueba de conocimientos</p>
