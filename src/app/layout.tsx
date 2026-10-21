@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/layout/footer";
-import Header from "@/components/layout/header";
+import Header from "@/components/layout/headers/HeaderAcademy"; // Importamos el componente Header desde la carpeta de componentes de layout
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

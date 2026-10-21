@@ -18,7 +18,8 @@ export default async function UsersPage() {
       <h1 className="text-3xl font-bold text-red-600 mb-4">Web App</h1>
 
       {users.length > 0 ? (
-        <table className="text-xl border-collapse border border-gray-400 w-auto">
+        //importante poner el overflow-hidden o las celdas sobresalen y no se aplicaría el borde redondeado
+        <table className="text-xl border-collapse rounded-lg overflow-hidden border border-gray-400 w-auto">
           <thead>
             <tr className="bg-chart-4 text-white">
               <th className="border p-2 text-left">ID</th>
