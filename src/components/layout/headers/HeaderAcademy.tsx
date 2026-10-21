@@ -5,7 +5,7 @@ import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
 
 const links = [
-  { href: '/cursos', label: 'Cursos' },
+  { href: '/cuestionario', label: 'Cuestionario' },
   { href: '/rutas', label: 'Rutas' },
   { href: '/comunidad', label: 'Comunidad' },
   { href: '/contacto', label: 'Contacto' },
