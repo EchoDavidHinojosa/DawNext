@@ -15,7 +15,7 @@ export default function Cuestionario() {
       
       {/* Wrap QuizTest with Suspense */}
       <Suspense fallback={<div>Cargando test...</div>}>
-        <QuizTest fileName="Tema2.json" />
+        <QuizTest fileNames={[ "Prueba.json","Tema2.json"]} />
       </Suspense>
     </main>
   )

@@ -5,16 +5,26 @@ import QuizTestClient, { type QuizQuestion } from './QuizTestClient'
 type QuizFile = Record<string, Record<string, QuizQuestion[]>>
 
 type QuizTestProps = {
-  /** Ruta relativa dentro de public, por ejemplo: "Prueba.json" */
-  fileName: string
+  /** Rutas relativas dentro de public, por ejemplo: ["Tema2.json", "Prueba.json"] */
+  fileNames: string[]
 }
 
-export default async function QuizTest({ fileName }: QuizTestProps) {
-  const filePath = path.join(process.cwd(), 'public', fileName)
-  const file = JSON.parse(await readFile(filePath, 'utf8')) as QuizFile
-  const questions = Object.values(file).flatMap((subject) =>
-    Object.values(subject).flat(),
+export default async function QuizTest({ fileNames }: QuizTestProps) {
+  const topics = await Promise.all(
+    fileNames.map(async (fileName) => {
+      const filePath = path.join(process.cwd(), 'public', fileName)
+      const file = JSON.parse(await readFile(filePath, 'utf8')) as QuizFile
+      const subjects = Object.values(file).flatMap((course) =>
+        Object.entries(course).map(([title, questions]) => ({ title, questions })),
+      )
+
+      return subjects.map((subject) => ({
+        id: `${fileName}-${subject.title}`,
+        title: subject.title,
+        questions: subject.questions,
+      }))
+    }),
   )
 
-  return <QuizTestClient questions={questions} />
+  return <QuizTestClient topics={topics.flat()} />
 }
