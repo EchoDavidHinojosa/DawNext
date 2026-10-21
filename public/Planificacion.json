@@ -1,5 +1,5 @@
 {
-  "Planificación y Control Estratégicos":[ {
+  "Planificación y Control Estratégicos": {
     "Tema 1": [
       {
         "id": 1,
@@ -525,8 +525,8 @@
         ],
         "respuestaCorrecta": 1
       }
-    ]
-  },{
+    ],
+  
     "Tema 2": [
       {
         "id": 1,
@@ -958,8 +958,8 @@
         ],
         "respuestaCorrecta": 0
       }
-    ]
-  },{
+    ],
+  
     "Tema 3": [
       {
         "id": 1,
@@ -1451,7 +1451,7 @@
         ],
         "respuestaCorrecta": 0
       }
-    ]
-  }
-]
+  ]
+} 
 }
+
