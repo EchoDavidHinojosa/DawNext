@@ -1,14 +1,15 @@
 import { logoutAction } from "@/actions/user.unlogin.action";
+import { Button } from "@/components/ui/button"; // Ajusta la ruta según dónde hayas guardado tu nuevo botón
 
 export default function LogoutButton() {
   return (
     <form action={logoutAction}>
-      <button
-        type="submit"
-        className="bg-red-600 text-white px-4 py-2 rounded-md font-semibold hover:bg-red-700 transition-colors"
-      >
+      <Button 
+        type="submit" 
+        size="lg"
+        variant="destructive">
         Cerrar Sesión
-      </button>
+      </Button>
     </form>
   );
 }

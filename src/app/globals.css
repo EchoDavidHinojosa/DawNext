@@ -19,6 +19,8 @@
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
+  --color-primary-text: var(--primary-text);
+  --color-secondary-text: var(--secondary-text);
   --color-destructive: var(--destructive);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
@@ -40,13 +42,14 @@
   --radius-xl: calc(var(--radius) * 1.35);
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
+  
 }
 
 :root {
   color-scheme: light;
   /* Fondo crema y menta muy suave para descansar la vista */
-  --primarytext: oklch(0.25 0.035 185);
-  --secondarytext: oklch(0.52 0.035 185);
+  --primary-text: oklch(0.25 0.035 185);
+  --secondary-text: oklch(0.52 0.035 185);
   --background: oklch(0.98 0.012 170);
   --foreground: oklch(0.25 0.035 185);
   --card: oklch(1 0 0);
@@ -101,7 +104,7 @@
   --muted-foreground: oklch(0.72 0.035 175);
   --accent: oklch(0.79 0.13 82);
   --accent-foreground: oklch(0.22 0.04 65);
-  --destructive: oklch(0.7 0.16 25);
+  --destructive: oklch(63.664% 0.24391 29.219);
   --border: oklch(1 0 0 / 12%);
   --input: oklch(1 0 0 / 14%);
   --ring: oklch(0.72 0.14 169.5);
