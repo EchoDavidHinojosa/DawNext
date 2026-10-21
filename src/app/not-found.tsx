@@ -1,7 +1,6 @@
-import Link from 'next/link'
 import { ArrowLeft, Compass, Home, Sparkles } from 'lucide-react'
 
-import { Button } from '@/components/ui/button'
+import { ButtonLink } from '@/components/ui/button'
 
 export default function NotFound() {
   return (
@@ -29,18 +28,14 @@ export default function NotFound() {
         </p>
 
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
-          <Button asChild size="lg" className="h-11 rounded-xl px-5">
-            <Link href="/">
-              <Home data-icon="inline-start" />
-              Volver al inicio
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="lg" className="h-11 rounded-xl px-5">
-            <Link href="/dashboard">
-              Explorar mi panel
-              <ArrowLeft data-icon="inline-end" className="rotate-180" />
-            </Link>
-          </Button>
+          <ButtonLink href="/" size="lg" className="h-11 rounded-xl px-5">
+            <Home data-icon="inline-start" />
+            Volver al inicio
+          </ButtonLink>
+          <ButtonLink href="/dashboard" variant="outline" size="lg" className="h-11 rounded-xl px-5">
+            Explorar mi panel
+            <ArrowLeft data-icon="inline-end" className="rotate-180" />
+          </ButtonLink>
         </div>
 
         <p className="mt-10 text-sm text-muted-foreground">
