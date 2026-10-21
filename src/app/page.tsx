@@ -1,19 +1,13 @@
-import Link from "next/link";
+import QuizTest from '@/components/QuizTest'
 
-
-export default  function Home() {
-
-
-
-return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <div className="z-10 text-center w-full max-w-5xl items-center  font-mono text-sm lg:flex">
-        <h1 className="text-3xl font-bold underline text-center ">
-          Bienvenidos a  la  academia de programación
-        </h1>
+export default function Home() {
+  return (
+    <main className="flex flex-1 flex-col items-center bg-background px-4 py-12 sm:px-6 sm:py-16">
+      <div className="mb-10 w-full max-w-3xl text-center">
+        <p className="mx-auto mb-4 inline-flex rounded-full bg-accent px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-accent-foreground">Planificación y control estratégicos</p>
+        <p className="mx-auto max-w-xl text-base leading-relaxed text-muted-foreground">Responde a todas las preguntas y recibe la corrección al instante cuando cometas un error.</p>
       </div>
-      <Link className="text-blue-500 hover:text-blue-700" href="/users">Ver usuarios y su gestión</Link>
+      <QuizTest fileName="Prueba.json" />
     </main>
-  );
-
+  )
 }
