@@ -17,12 +17,19 @@ export type QuizTopic = {
   questions: QuizQuestion[]
 }
 
-type QuizTestClientProps = {
+export type Subject = {
+  name: string
   topics: QuizTopic[]
 }
 
-export default function QuizTestClient({ topics }: QuizTestClientProps) {
+type QuizTestClientProps = {
+  subjects: Subject[]
+}
+
+export default function QuizTestClient({ subjects }: QuizTestClientProps) {
+  const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null)
   const [selectedTopic, setSelectedTopic] = useState<QuizTopic | null>(null)
+
   const questions = selectedTopic?.questions ?? []
   const [current, setCurrent] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
@@ -39,10 +46,15 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
     if (option === question.respuestaCorrecta) setCorrectAnswers((score) => score + 1)
   }
 
+  function backToSubjects() {
+    setSelectedSubject(null)
+    setSelectedTopic(null)
+    restart()
+  }
 
   function backToTopics() {
-    restart()
     setSelectedTopic(null)
+    restart()
   }
 
   function nextQuestion() {
@@ -61,38 +73,91 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
     setFinished(false)
   }
 
-  if (!selectedTopic) {
+  // PASO 1: Selección de Asignatura
+  if (!selectedSubject) {
     return (
-      <section className="w-full max-w-5xl" aria-labelledby="topics-title">
+      <section className="w-full max-w-5xl" aria-labelledby="subjects-title">
         <div className="mb-8 text-center">
-          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Elige tu recorrido</p>
-          <h1 id="topics-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona un tema</h1>
-          <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge una carta para comenzar el cuestionario y poner a prueba tus conocimientos.</p>
+          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Plataforma de estudio</p>
+          <h1 id="subjects-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona una asignatura</h1>
+          <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge la materia en la que deseas poner a prueba tus conocimientos.</p>
         </div>
-        {topics.length ? (
+        {subjects.length ? (
           <div className="grid gap-5 sm:grid-cols-2">
-            {topics.map((topic, index) => (
-              <button key={topic.id} type="button" onClick={() => setSelectedTopic(topic)} className="academy-card group flex min-h-48 flex-col justify-between p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4">
+            {subjects.map((subject, index) => (
+              <button
+                key={subject.name}
+                type="button"
+                onClick={() => setSelectedSubject(subject)}
+                className="academy-card group flex min-h-48 flex-col justify-between p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
+              >
                 <div>
-                  <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">{String(index + 1).padStart(2, '0')}</span>
-                  <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{topic.title}</h2>
-                  <p className="mt-2 text-sm text-muted-foreground">{topic.questions.length} preguntas disponibles</p>
+                  <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{subject.name}</h2>
+                  <p className="mt-2 text-sm text-muted-foreground">{subject.topics.length} temas disponibles</p>
                 </div>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">Empezar cuestionario <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                  Ver temas <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                </span>
               </button>
             ))}
           </div>
-        ) : <p className="text-center text-muted-foreground">No se han encontrado temas.</p>}
+        ) : (
+          <p className="text-center text-muted-foreground">No se han encontrado asignaturas.</p>
+        )}
       </section>
     )
   }
 
-  if (!questions.length) {
-    return <p className="text-center text-muted-foreground">No se han encontrado preguntas.</p>
+  // PASO 2: Selección de Tema dentro de la Asignatura
+  if (!selectedTopic) {
+    return (
+      <section className="w-full max-w-5xl" aria-labelledby="topics-title">
+        <div className="mb-4">
+          <Button variant="ghost" size="sm" onClick={backToSubjects} className="gap-2 text-muted-foreground hover:text-foreground">
+            <ArrowLeft className="size-4" />
+            Cambiar de asignatura
+          </Button>
+        </div>
+        <div className="mb-8 text-center">
+          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{selectedSubject.name}</p>
+          <h1 id="topics-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona un tema</h1>
+          <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge el tema que quieres practicar hoy.</p>
+        </div>
+        {selectedSubject.topics.length ? (
+          <div className="grid gap-5 sm:grid-cols-2">
+            {selectedSubject.topics.map((topic, index) => (
+              <button
+                key={topic.id}
+                type="button"
+                onClick={() => setSelectedTopic(topic)}
+                className="academy-card group flex min-h-48 flex-col justify-between p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
+              >
+                <div>
+                  <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{topic.title}</h2>
+                  <p className="mt-2 text-sm text-muted-foreground">{topic.questions.length} preguntas disponibles</p>
+                </div>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                  Empezar cuestionario <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                </span>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <p className="text-center text-muted-foreground">No se han encontrado temas en esta asignatura.</p>
+        )}
+      </section>
+    )
   }
 
+  // PASO 3: Ejecución del Cuestionario (Igual que antes)
   if (finished) {
-    const finalPercentage = Math.round(((correctAnswers) / questions.length) * 100)
+    const finalPercentage = Math.round((correctAnswers / questions.length) * 100)
     return (
       <section className="academy-card mx-auto w-full max-w-3xl overflow-hidden text-center">
         <div className="bg-primary px-6 py-12 text-primary-foreground sm:px-12">
@@ -107,13 +172,18 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
           </div>
           <div className="rounded-2xl bg-muted p-6">
             <p className="text-sm font-medium text-muted-foreground">Preguntas correctas</p>
-            <p className="mt-2 text-5xl font-bold text-foreground">{correctAnswers}<span className="text-2xl text-muted-foreground">/{questions.length}</span></p>
+            <p className="mt-2 text-5xl font-bold text-foreground">
+              {correctAnswers}<span className="text-2xl text-muted-foreground">/{questions.length}</span>
+            </p>
           </div>
         </div>
-        <div className="px-6 pb-8 sm:px-10">
-          <Button size="lg" onClick={restart} className="w-full sm:w-auto">
+        <div className="px-6 pb-8 sm:px-10 flex justify-center gap-4">
+          <Button size="lg" onClick={restart}>
             <RotateCcw aria-hidden="true" />
             Repetir test
+          </Button>
+          <Button size="lg" variant="outline" onClick={backToTopics}>
+            Elegir otro tema
           </Button>
         </div>
       </section>
@@ -130,10 +200,12 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
       </div>
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
-          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Prueba de conocimientos</p>
+          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{selectedTopic.title}</p>
           <h1 id="quiz-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Comprueba lo que sabes</h1>
         </div>
-        <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-secondary-foreground">{current + 1} / {questions.length}</span>
+        <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-secondary-foreground">
+          {current + 1} / {questions.length}
+        </span>
       </div>
 
       <div className="mb-6 h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={current + 1} aria-label="Progreso del test">
@@ -154,8 +226,18 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
                   ? 'border-destructive bg-destructive/10'
                   : 'border-border opacity-65'
             return (
-              <button key={`${question.id}-${index}`} type="button" role="radio" aria-checked={isSelected} disabled={hasAnswered} onClick={() => chooseAnswer(index)} className={`flex w-full items-start gap-3 rounded-xl border-2 p-4 text-left transition-all ${stateClass}`}>
-                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-muted text-sm font-bold text-muted-foreground">{String.fromCharCode(65 + index)}</span>
+              <button
+                key={`${question.id}-${index}`}
+                type="button"
+                role="radio"
+                aria-checked={isSelected}
+                disabled={hasAnswered}
+                onClick={() => chooseAnswer(index)}
+                className={`flex w-full items-start gap-3 rounded-xl border-2 p-4 text-left transition-all ${stateClass}`}
+              >
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-muted text-sm font-bold text-muted-foreground">
+                  {String.fromCharCode(65 + index)}
+                </span>
                 <span className="pt-0.5 text-sm leading-relaxed text-foreground sm:text-base">{option}</span>
                 {hasAnswered && isRight && <CheckCircle2 className="ml-auto mt-0.5 size-5 shrink-0 text-primary" aria-label="Respuesta correcta" />}
                 {hasAnswered && isSelected && !isRight && <XCircle className="ml-auto mt-0.5 size-5 shrink-0 text-destructive" aria-label="Respuesta incorrecta" />}
@@ -167,7 +249,11 @@ export default function QuizTestClient({ topics }: QuizTestClientProps) {
         {hasAnswered && (
           <div className={`mt-6 rounded-xl p-4 ${isCorrect ? 'bg-secondary' : 'bg-destructive/10'}`} role="status">
             <p className="font-semibold">{isCorrect ? '¡Correcto!' : 'Respuesta incorrecta'}</p>
-            {!isCorrect && <p className="mt-1 text-sm text-foreground">La opción correcta es: <strong>{question.opciones[question.respuestaCorrecta]}</strong></p>}
+            {!isCorrect && (
+              <p className="mt-1 text-sm text-foreground">
+                La opción correcta es: <strong>{question.opciones[question.respuestaCorrecta]}</strong>
+              </p>
+            )}
           </div>
         )}
 
