@@ -1,0 +1,496 @@
+{
+  "Planificación y Control Estratégicos": {
+    "Tema 3": [
+      {
+        "id": 1,
+        "enunciado": "Una señal de vulnerabilidad del líder ante una estrategia ofensiva puede ser:",
+        "opciones": [
+          "Su declaración pública de la importancia del negocio para la empresa",
+          "Que haya ampliado la base de la competencia a sectores relacionados",
+          "Estar atrapado a la mitad",
+          "La existencia de barreras de salida del sector muy bajas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 2,
+        "enunciado": "Entre los pasos a dar al aplicar una estrategia de detención se encuentran:",
+        "opciones": [
+          "Desviar la acción de los retardadores",
+          "Dar una imagen de defensor fuerte",
+          "Responder tan pronto como sea posible",
+          "Todas las anteriores son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 3,
+        "enunciado": "Entre las tácticas empleadas para aumentar la amenaza de represalias esperadas por el retador están",
+        "opciones": [
+          "Ofrecer garantías de igualar al retador y dar ejemplos de defensor fuerte",
+          "Bloquear el acceso a los canales de distribución y complotar la gama de productos",
+          "Hacer declaraciones públicas acerca de la importancia del negocio para la empresa y alentar a los buenos competidores",
+          "Son correctas la primera y la tercera"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 4,
+        "enunciado": "Los sectores fragmentados se caracterizan por:",
+        "opciones": [
+          "El gran poder negociador de las empresas que ellos compiten frente a proveedores y clientes",
+          "Presentar altas barreras de entrada",
+          "El alto nivel de concentración del sector",
+          "La ausencia de lideres"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 5,
+        "enunciado": "La estrategia de reconfiguración:",
+        "opciones": [
+          "Combina una cadena nueva y un alcance distinto",
+          "Necesita de fuertes inversiones para ganar participaciones en el mercado o identificación de marca a través de precios bajos, esfuerzos promocionales y publicitarios, etc.",
+          "Incluye un alcance diferente pero la misma cadena básica para competir",
+          "Supone introducir modificaciones en la cadena de valor, pero con el mismo panorama competitivo que el líder"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 6,
+        "enunciado": "En el proceso de entrada o reposicionamiento de una empresa en un sector, a la fase en la que el incursionista se implanta en el sector se le llama:",
+        "opciones": [
+          "Consolidación",
+          "Entrada",
+          "Secuencia",
+          "Post-entrada"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 7,
+        "enunciado": "Un sector puede estar muy fragmentado debido a la:",
+        "opciones": [
+          "Existencia de bajas barreras de entrada",
+          "Existencia de economías de escala",
+          "Existencia de economías de experiencia",
+          "Inexistencia de restricciones legales a la concentración"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 8,
+        "enunciado": "Aumentar las economías de escala es una estrategia defensiva:",
+        "opciones": [
+          "De incremento de las barreras estructurales",
+          "De respuesta a reducciones de precio",
+          "De incremento de las represalias esperadas",
+          "De reducción de la inducción al ataque"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 9,
+        "enunciado": "La fragmentación de un sector puede ser debido a:",
+        "opciones": [
+          "Altas barreras de entrada",
+          "Bajos corte de transporte",
+          "Baja diferenciación del producto",
+          "Ausencia de economías de escala y curvas de experiencia"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 10,
+        "enunciado": "Bloquear canales de distribución es una táctica defensiva que trata de:",
+        "opciones": [
+          "Tanto el panorama competitivo como la cadena de valor del atacante son iguales a la del atacado",
+          "El panorama competitivo es igual pero la cadena de valor es en alguna medida diferente",
+          "El panorama competitivo es diferente pero la cadena de valor es igual",
+          "Tanto panorama competitivo como cadena de valor son diferentes"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 11,
+        "enunciado": "Bloquear canales de distribución es una táctica defensiva que trata de:",
+        "opciones": [
+          "Aumentar las barreras estructurales",
+          "Incrementar las represalias esperadas",
+          "Aumentar la inducción al ataque",
+          "Responder a una bajada de precios de la competencia"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 12,
+        "enunciado": "Las reducciones indirectas del precio constituyen una táctica defensiva de:",
+        "opciones": [
+          "Detención",
+          "Reconfiguración",
+          "Respuesta",
+          "Ninguna de las anteriores"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 13,
+        "enunciado": "La estrategia de gastos puros",
+        "opciones": [
+          "Combina una cadena nueva y un alcance distinto",
+          "Necesita de fuertes inversiones para ganar participaciones en el mercado o identificación de marca a través de precios bajos, esfuerzos promocionales y publicitarios, etc.",
+          "Incluye un alcance diferente pero la misma cadena básica para competir",
+          "Supone introducir modificaciones en la cadena de valor, pero con el mismo panorama competitivo que el líder"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 14,
+        "enunciado": "Entre las condiciones estructurales que caracteriza las industrias fragmentadas se encuentran:",
+        "opciones": [
+          "La existencia de altas barreras de salida",
+          "El bajo poder de negociación de las empresas frente a proveedores y clientes",
+          "La existencia de economías de escala",
+          "La existencia de un tamaño mínimo eficiente y grande en relación a la dimensión total del mercado"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 15,
+        "enunciado": "Una táctica defensiva de detención es la de:",
+        "opciones": [
+          "Rebajar selectivamente los precios",
+          "Introducir marcas de batalla",
+          "Señalar barreras incipientes",
+          "Reducir el precio de forma indirecta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 16,
+        "enunciado": "Ofrecer garantías de igualar al retador es una estrategia defensiva de:",
+        "opciones": [
+          "De incremento de las barreras estructurales",
+          "De respuesta",
+          "De reducción de la inducción al ataque",
+          "De incremento de las represalias esperadas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 17,
+        "enunciado": "Reducir la competencia a un segmento del mercado es una acción propia de:",
+        "opciones": [
+          "La estrategia de reconfiguración",
+          "La estrategia de redefinición",
+          "La estrategia de gastos puros",
+          "La estrategia horizontal"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 18,
+        "enunciado": "Un error común en la actuación de sectores fragmentados es:",
+        "opciones": [
+          "Centrarse en la reducción de coste",
+          "En el enfoque geográfico",
+          "La búsqueda de liderazgo",
+          "Ninguna de las anteriores"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 19,
+        "enunciado": "Establecer un novedoso sistema de procesamiento de los pedidos es una estrategia de:",
+        "opciones": [
+          "Liderazgo en costes",
+          "Redefinición",
+          "Reconfiguración",
+          "Nicho de segmentación"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 20,
+        "enunciado": "Diseñar una novedosa organización de ventas es una acción propia de:",
+        "opciones": [
+          "Estrategia Reconfiguración",
+          "Estrategia de consolidación",
+          "Estrategia de redefinición"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 21,
+        "enunciado": "La visión incrementalista de la decisión estratégica según la cual la evaluación y selección de estrategia resulta un proceso fragmentado y que se da dentro de las distintas unidades organizativas y medida que se adapta de forma reactiva a un entorno cambiante se denomina:",
+        "opciones": [
+          "El enfoque de la teoría de la organización",
+          "Enfoque de las estrategias emergentes",
+          "El enfoque de la racionalidad limitada",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 22,
+        "enunciado": "Comprender las barreras existentes es un paso a dar en la estrategia:",
+        "opciones": [
+          "Estrategia de detención",
+          "Defensiva de respuesta",
+          "Ofensiva de gastos puros",
+          "De respuesta ente reducciones de precios"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 23,
+        "enunciado": "En el proceso de entrada o reposicionamiento de una entrada es un sector, se denomina pre-entrada a:",
+        "opciones": [
+          "La fase en la que el incursionista se implanta en el sector",
+          "El periodo en el que el posible retador analiza el sector en el que pretende entrar",
+          "La fase en la que el incursionista pasa de la estrategia de entrada a otra de establecimiento de objetivos a largo plazo",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 24,
+        "enunciado": "Los sectores fragmentados se caracterizan por la existencia de:",
+        "opciones": [
+          "Un bajo nivel de concentración en el sector",
+          "Bajas barreras de salida",
+          "Curvas de experiencia",
+          "Altas barreras de entrada"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 25,
+        "enunciado": "En una estrategia ofensiva de reconfiguración:",
+        "opciones": [
+          "Tanto el panorama competitivo como la cadena de valor del atacante son iguales a la del atacado",
+          "El panorama competitivo es igual pero la cadena de valor es en alguna medida diferente",
+          "El panorama competitivo es diferente pero la cadena de valor es igual",
+          "Tanto panorama competitivo como cadena de valor son diferentes."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 26,
+        "enunciado": "Cuando se establece objetivos a largo plazo y de asentamiento en la posición estratégica deseada:",
+        "opciones": [
+          "Pre entrada",
+          "Entrada",
+          "Secuencia",
+          "Postentrada"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 27,
+        "enunciado": "¿A qué se deben los sectores fragmentados?",
+        "opciones": [
+          "Aumento de las barreras de entrada",
+          "No hay diferenciación",
+          "Elevado coste de distribución"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 28,
+        "enunciado": "La especialización por productos es una estrategia:",
+        "opciones": [
+          "Defensiva de respuesta ante un incremento de precios",
+          "De consolidación de una industria fragmentada",
+          "De minimización de los efectos negativos de un sector fragmentado"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 29,
+        "enunciado": "En qué fase el incursor se implanta en el sector:",
+        "opciones": [
+          "Secuencia",
+          "Implantación",
+          "Entrada",
+          "Preentrada"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 30,
+        "enunciado": "La vulnerabilidad del líder se observa cuando:",
+        "opciones": [
+          "Cambios en el coste de los insumos",
+          "Pionero en tecnología actual",
+          "Estar atrapado a la mitad",
+          "Todas las anteriores"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 31,
+        "enunciado": "En el proceso de entrada o reposicionamiento de una empresa en un sector, al periodo en el que posible retador analiza el sector en el que pretende entrar se le llama:",
+        "opciones": [
+          "Análisis",
+          "Secuencia",
+          "Preentrada"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 32,
+        "enunciado": "Entre las causas económicas de la fragmentación de un sector se encuentra:",
+        "opciones": [
+          "Alta diferenciación del producto",
+          "Bajas barreras de salida",
+          "Sectores maduros"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 33,
+        "enunciado": "Una táctica defensiva de respuesta es la de:",
+        "opciones": [
+          "Introducir “marcas de batalla” o “productos aligerados”",
+          "Aumentar para el comprador los costes de cambio de proveedor",
+          "Manifestar el compromiso de defender su posición"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 34,
+        "enunciado": "Riesgos de la estrategia ofensiva son:",
+        "opciones": [
+          "Cambio tecnológico discontinuo",
+          "Cambios en la calidad o en el coste de los insumos",
+          "El elevado grado de compromiso del líder en el sector"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 35,
+        "enunciado": "Un mejor procesamiento y más rápida entrega de los pedidos es una acción propia de:",
+        "opciones": [
+          "Estrategia de redefinición",
+          "La estrategia de reconfiguración",
+          "La estrategia horizontal"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 36,
+        "enunciado": "Una señal del sector que muestra la vulnerabilidad del líder es:",
+        "opciones": [
+          "Un cambio en el coste de los insumos",
+          "Estar atrapado a la mitad",
+          "Ser pionero de la tecnología actual"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 37,
+        "enunciado": "Una empresa tenderá a decidirse por adquirir externamente una tecnología frente a la opción del desarrollo interno si:",
+        "opciones": [
+          "No pretende ser tecnológicamente autónoma."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 38,
+        "enunciado": "Entre los factores que caracterizan una industria en declive se encuentra:",
+        "opciones": [
+          "La disminución que se produce en la demanda por razones coyunturales.",
+          "La búsqueda continua de nuevos desarrollos tecnológicos.",
+          "La inexistencia de barreras de salida.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 39,
+        "enunciado": "Como alternativa para establecer el campo de actividad de la empresa, la estrategia de racimo tecnológico se caracteriza por:",
+        "opciones": [
+          "Contar con un nivel de riesgo bajo, ya que la empresa establece su campo de actividad a partir de las tecnologías que en todo momento demandan sus clientes.",
+          "Contar con un nivel de riesgo bajo, ya que la empresa se apoya en su dominio tecnológico y por ello los niveles de inversión y endeudamiento no son altos.",
+          "Generar unos resultados superiores al resto de competidores, al desarrollar sus actividades en industrias de tecnología punta.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 40,
+        "enunciado": "En industrias de base tecnológica, las patentes o los derechos de autor como instrumentos de protección de la innovación serán más útiles, en comparación con el secreto industrial, cuanto:",
+        "opciones": [
+          "Más complejo sea el conocimiento que protege.",
+          "Menos explícito sea el conocimiento que protege.",
+          "Mayor ambigüedad causal involucre el conocimiento que protege.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 41,
+        "enunciado": "En las empresas de alta tecnología, la representación gráfica de la curva de costes medios es:",
+        "opciones": [
+          "En forma de \"U\".",
+          "En forma de \"S\".",
+          "Constante.",
+          "Decreciente."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 42,
+        "enunciado": "La decisión de una empresa de optar por desarrollar internamente una tecnología o adquirirla externamente dependerá fundamentalmente de:",
+        "opciones": [
+          "La actitud innovadora de la empresa en el sentido de ser líder o seguidor tecnológico.",
+          "El grado de autonomía tecnológica deseada.",
+          "El grado de dominio que se desee y el plazo de tiempo de que se disponga para empezar a utilizar la tecnología.",
+          "Todas las respuestas a esta pregunta son correctas."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 43,
+        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
+        "opciones": [
+          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 44,
+        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
+        "opciones": [
+          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 45,
+        "enunciado": "El ingreso precoz en una industria es más apropiado cuanto:",
+        "opciones": [
+          "Mayor sea la posibilidad de obtener una ventaja en costes por la posesión de una materia prima específica."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 46,
+        "enunciado": "Entre los factores que provocan inestabilidad en una industria emergente se encuentra:",
+        "opciones": [
+          "La novedad de la industria, que atrae a un gran número de empresas siempre que las barreras de entrada se puedan superar."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 47,
+        "enunciado": "En una industria en crecimiento:",
+        "opciones": [
+          "El aumento de la demanda suele atraer a un número importante de nuevos competidores."
+        ],
+        "respuestaCorrecta": 0
+      }
+    ]
+  }
+}
