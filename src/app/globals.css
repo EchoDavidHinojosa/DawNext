@@ -48,7 +48,7 @@
 :root {
   color-scheme: light;
   /* Fondo crema y menta muy suave para descansar la vista */
-  --primary-text: oklch(0.25 0.035 185);
+  --primary-text: oklch(0.385 0.042 239.5);
   --secondary-text: oklch(0.52 0.035 185);
   --background: oklch(0.98 0.012 170);
   --foreground: oklch(0.25 0.035 185);
@@ -56,7 +56,7 @@
   --card-foreground: oklch(0.25 0.035 185);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.25 0.035 185);
-  --primary: oklch(0.67 0.135 169.5);
+  --primary:oklch(0.732 0.065 334.5);
   --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.94 0.045 170);
   --secondary-foreground: oklch(0.34 0.075 170);
@@ -69,8 +69,8 @@
   --input: oklch(0.93 0.02 175);
   --ring: oklch(0.67 0.135 169.5);
   --chart-1: oklch(0.67 0.135 169.5);
-  --chart-2: oklch(0.74 0.12 190);
-  --chart-3: oklch(0.79 0.13 85);
+  --chart-2: oklch(0.8 0.106 238.2);
+  --chart-3: oklch(0.785 0.169 76.8);
   --chart-4: oklch(0.62 0.12 225);
   --chart-5: oklch(0.7 0.14 315);
   --radius: 1rem;
@@ -109,7 +109,7 @@
   --input: oklch(1 0 0 / 14%);
   --ring: oklch(0.72 0.14 169.5);
   --chart-1: oklch(0.72 0.14 169.5);
-  --chart-2: oklch(0.76 0.12 190);
+  --chart-2: oklch(0.8 0.106 238.2);
   --chart-3: oklch(0.79 0.13 85);
   --chart-4: oklch(0.7 0.12 225);
   --chart-5: oklch(0.75 0.14 315);
