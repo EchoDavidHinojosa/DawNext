@@ -95,7 +95,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
                 className="academy-card group flex min-h-48 flex-col justify-between p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
               >
                 <div>
-                  <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">
+                  <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-ring">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{subject.name}</h2>
@@ -119,7 +119,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     return (
       <section className="w-full max-w-5xl" aria-labelledby="topics-title">
         <div className="mb-4">
-          <Button variant="ghost" size="sm" onClick={backToSubjects} className="gap-2 text-muted-foreground hover:text-foreground">
+          <Button variant="ghost" size="sm" onClick={backToSubjects} >
             <ArrowLeft className="size-4" />
             Cambiar de asignatura
           </Button>
@@ -195,8 +195,8 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
 
   return (
     <section className="w-full max-w-3xl" aria-labelledby="quiz-title">
-      <div className="mb-4">
-        <Button variant="ghost" size="sm" onClick={backToTopics} className="gap-2 text-muted-foreground hover:text-foreground">
+      <div className="mb-4 ">
+        <Button variant="ghost" size="sm" onClick={backToTopics}>
           <ArrowLeft className="size-4" />
           Cambiar de tema
         </Button>
@@ -261,7 +261,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
         )}
 
         <div className="mt-7 flex justify-end">
-          <Button size="lg" disabled={!hasAnswered} onClick={nextQuestion}>
+          <Button variant={"ghost"} size="lg" disabled={!hasAnswered} onClick={nextQuestion}>
             {current === questions.length - 1 ? 'Ver resultado' : 'Siguiente pregunta'}
             <ChevronRight aria-hidden="true" />
           </Button>
