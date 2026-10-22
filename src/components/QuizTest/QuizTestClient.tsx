@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 import { ArrowLeft, CheckCircle2, ChevronRight, RotateCcw, Trophy, XCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
@@ -30,7 +31,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null)
   const [selectedTopic, setSelectedTopic] = useState<QuizTopic | null>(null)
 
-  const questions = selectedTopic?.questions ?? []// No quitar las interrogaciones o falla en caso de preselaccion recarga 
+  const questions = selectedTopic?.questions ?? []
   const [current, setCurrent] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
   const [correctAnswers, setCorrectAnswers] = useState(0)
@@ -38,10 +39,8 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
 
   const question = questions[current]
   const hasAnswered = selected !== null
-  const isCorrect = selected === question?.respuestaCorrecta// en primera instancia si no hay es null
+  const isCorrect = selected === question?.respuestaCorrecta
 
-
-  //Se puede extraer esta función para poder extraer en un hook personalizado para tener la lógica reutilizable
   function chooseAnswer(option: number) {
     if (hasAnswered) return
     setSelected(option)
@@ -68,7 +67,6 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     setSelected(null)
   }
 
-  // Esto no se puede extarer, no tocar, ver como se puede implementar con hook personalizados
   function restart() {
     setCurrent(0)
     setSelected(null)
@@ -119,7 +117,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     return (
       <section className="w-full max-w-5xl" aria-labelledby="topics-title">
         <div className="mb-4">
-          <Button variant="ghost" size="sm" onClick={backToSubjects} >
+          <Button variant="ghost" size="sm" onClick={backToSubjects}>
             <ArrowLeft className="size-4" />
             Cambiar de asignatura
           </Button>
@@ -158,7 +156,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     )
   }
 
-  // PASO 3: Ejecución del Cuestionario (Igual que antes)
+  // PASO 3: Resultados del Cuestionario
   if (finished) {
     const finalPercentage = Math.round((correctAnswers / questions.length) * 100)
     return (
@@ -193,9 +191,10 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     )
   }
 
+  // PASO 4: Ejecución del Cuestionario con Momonga a la derecha
   return (
-    <section className="w-full max-w-3xl" aria-labelledby="quiz-title">
-      <div className="mb-4 ">
+    <section className="w-full max-w-4xl" aria-labelledby="quiz-title">
+      <div className="mb-4">
         <Button variant="ghost" size="sm" onClick={backToTopics}>
           <ArrowLeft className="size-4" />
           Cambiar de tema
@@ -216,55 +215,94 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
       </div>
 
       <article className="academy-card p-5 sm:p-8">
-        <p className="mb-6 text-xl font-semibold leading-relaxed text-foreground sm:text-2xl">{question.enunciado}</p>
-        <div className="space-y-3" role="radiogroup" aria-label="Opciones de respuesta">
-          {question.opciones.map((option, index) => {
-            const isSelected = selected === index
-            const isRight = question.respuestaCorrecta === index
-            const stateClass = !hasAnswered
-              ? 'border-border hover:border-primary hover:bg-secondary/60'
-              : isRight
-                ? 'border-primary bg-secondary'
-                : isSelected
-                  ? 'border-destructive bg-destructive/10'
-                  : 'border-border opacity-65'
-            return (
-              <button
-                key={`${question.id}-${index}`}
-                type="button"
-                role="radio"
-                aria-checked={isSelected}
-                disabled={hasAnswered}
-                onClick={() => chooseAnswer(index)}
-                className={`flex w-full items-start gap-3 rounded-xl border-2 p-4 text-left transition-all ${stateClass}`}
-              >
-                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-muted text-sm font-bold text-muted-foreground">
-                  {String.fromCharCode(65 + index)}
-                </span>
-                <span className="pt-0.5 text-sm leading-relaxed text-foreground sm:text-base">{option}</span>
-                {hasAnswered && isRight && <CheckCircle2 className="ml-auto mt-0.5 size-5 shrink-0 text-primary" aria-label="Respuesta correcta" />}
-                {hasAnswered && isSelected && !isRight && <XCircle className="ml-auto mt-0.5 size-5 shrink-0 text-destructive" aria-label="Respuesta incorrecta" />}
-              </button>
-            )
-          })}
-        </div>
+        <div className="grid gap-8 lg:grid-cols-[1fr_220px] lg:items-center">
+          
+          {/* Columna Izquierda: Pregunta, Opciones y Retroalimentación */}
+          <div>
+            <p className="mb-6 text-xl font-semibold leading-relaxed text-foreground sm:text-2xl">{question.enunciado}</p>
+            <div className="space-y-3" role="radiogroup" aria-label="Opciones de respuesta">
+              {question.opciones.map((option, index) => {
+                const isSelected = selected === index
+                const isRight = question.respuestaCorrecta === index
+                const stateClass = !hasAnswered
+                  ? 'border-border hover:border-primary hover:bg-secondary/60'
+                  : isRight
+                    ? 'border-primary bg-secondary'
+                    : isSelected
+                      ? 'border-destructive bg-destructive/10'
+                      : 'border-border opacity-65'
+                return (
+                  <button
+                    key={`${question.id}-${index}`}
+                    type="button"
+                    role="radio"
+                    aria-checked={isSelected}
+                    disabled={hasAnswered}
+                    onClick={() => chooseAnswer(index)}
+                    className={`flex w-full items-start gap-3 rounded-xl border-2 p-4 text-left transition-all ${stateClass}`}
+                  >
+                    <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-muted text-sm font-bold text-muted-foreground">
+                      {String.fromCharCode(65 + index)}
+                    </span>
+                    <span className="pt-0.5 text-sm leading-relaxed text-foreground sm:text-base">{option}</span>
+                    {hasAnswered && isRight && <CheckCircle2 className="ml-auto mt-0.5 size-5 shrink-0 text-primary" aria-label="Respuesta correcta" />}
+                    {hasAnswered && isSelected && !isRight && <XCircle className="ml-auto mt-0.5 size-5 shrink-0 text-destructive" aria-label="Respuesta incorrecta" />}
+                  </button>
+                )
+              })}
+            </div>
 
-        {hasAnswered && (
-          <div className={`mt-6 rounded-xl p-4 ${isCorrect ? 'bg-secondary' : 'bg-destructive/10'}`} role="status">
-            <p className="font-semibold">{isCorrect ? '¡Correcto!' : 'Respuesta incorrecta'}</p>
-            {!isCorrect && (
-              <p className="mt-1 text-sm text-foreground">
-                La opción correcta es: <strong>{question.opciones[question.respuestaCorrecta]}</strong>
-              </p>
+            {hasAnswered && (
+              <div className={`mt-6 rounded-xl p-4 ${isCorrect ? 'bg-secondary' : 'bg-destructive/10'}`} role="status">
+                <p className="font-semibold">{isCorrect ? '¡Correcto!' : 'Respuesta incorrecta'}</p>
+                {!isCorrect && (
+                  <p className="mt-1 text-sm text-foreground">
+                    La opción correcta es: <strong>{question.opciones[question.respuestaCorrecta]}</strong>
+                  </p>
+                )}
+              </div>
+            )}
+
+            <div className="mt-7 flex justify-end">
+              <Button variant="ghost" size="lg" disabled={!hasAnswered} onClick={nextQuestion}>
+                {current === questions.length - 1 ? 'Ver resultado' : 'Siguiente pregunta'}
+                <ChevronRight aria-hidden="true" />
+              </Button>
+            </div>
+          </div>
+
+          {/* Columna Derecha: Imagen dinámica de Momonga */}
+          <div className="flex flex-col items-center justify-center border-t pt-6 lg:border-t-0 lg:pt-0">
+            {hasAnswered ? (
+              <div className="flex flex-col items-center animate-in fade-in zoom-in-95 duration-300">
+                <Image
+                  src={isCorrect ? '/momongaFeliz.png' : '/momongaTriste.png'}
+                  alt={isCorrect ? 'Momonga feliz' : 'Momonga triste'}
+                  width={160}
+                  height={160}
+                  className="object-contain drop-shadow-md"
+                  priority
+                />
+                <span className={`mt-3 text-sm font-bold ${isCorrect ? 'text-primary' : 'text-destructive'}`}>
+                  {isCorrect ? '¡Genial!' : '¡Oh no!'}
+                </span>
+              </div>
+            ) : (
+              <div className="hidden lg:flex flex-col items-center opacity-40">
+                <Image
+                  src="/momongaLeyendo.png"
+                  alt="Momonga esperando"
+                  width={120}
+                  height={120}
+                  className="object-contain grayscale"
+                />
+                <span className="mt-3 text-xs font-medium text-muted-foreground text-center">
+                  Elige una opción
+                </span>
+              </div>
             )}
           </div>
-        )}
 
-        <div className="mt-7 flex justify-end">
-          <Button variant={"ghost"} size="lg" disabled={!hasAnswered} onClick={nextQuestion}>
-            {current === questions.length - 1 ? 'Ver resultado' : 'Siguiente pregunta'}
-            <ChevronRight aria-hidden="true" />
-          </Button>
         </div>
       </article>
     </section>
