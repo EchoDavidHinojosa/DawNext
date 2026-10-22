@@ -10,7 +10,7 @@ type QuizTestProps = {
 
 export default async function QuizTest({ fileNames }: QuizTestProps) {
   const subjectsMap: Record<string, { id: string; title: string; questions: any[] }[]> = {}
-
+  //Ya funciona esto, No tocar 
   for (const fileName of fileNames) {
     const filePath = path.join(process.cwd(), 'public', fileName)
     const file = JSON.parse(await readFile(filePath, 'utf8')) as QuizFile

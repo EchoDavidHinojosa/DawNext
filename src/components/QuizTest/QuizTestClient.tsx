@@ -30,7 +30,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null)
   const [selectedTopic, setSelectedTopic] = useState<QuizTopic | null>(null)
 
-  const questions = selectedTopic?.questions ?? []
+  const questions = selectedTopic?.questions ?? []// No quitar las interrogaciones o falla en caso de preselaccion recarga 
   const [current, setCurrent] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
   const [correctAnswers, setCorrectAnswers] = useState(0)
@@ -38,8 +38,10 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
 
   const question = questions[current]
   const hasAnswered = selected !== null
-  const isCorrect = selected === question?.respuestaCorrecta
+  const isCorrect = selected === question?.respuestaCorrecta// en primera instancia si no hay es null
 
+
+  //Se puede extraer esta función para poder extraer en un hook personalizado para tener la lógica reutilizable
   function chooseAnswer(option: number) {
     if (hasAnswered) return
     setSelected(option)
@@ -66,6 +68,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     setSelected(null)
   }
 
+  // Esto no se puede extarer, no tocar, ver como se puede implementar con hook personalizados
   function restart() {
     setCurrent(0)
     setSelected(null)
