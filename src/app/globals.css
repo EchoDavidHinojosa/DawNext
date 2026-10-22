@@ -108,7 +108,7 @@
   --border: oklch(1 0 0 / 12%);
   --input: oklch(1 0 0 / 14%);
   --ring: oklch(0.72 0.14 169.5);
-  --chart-1: oklch(0.72 0.14 169.5);
+  --chart-1: #a6aae5;
   --chart-2: oklch(0.8 0.106 238.2);
   --chart-3: oklch(0.79 0.13 85);
   --chart-4: oklch(0.7 0.12 225);
