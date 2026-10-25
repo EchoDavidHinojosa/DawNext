@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
-import QuizTestClient, { type Subject } from './QuizTestClient'
+import QuizTestClient  from './QuizTestClient'
 
 type QuizFile = Record<string, Record<string, any>>
 
@@ -32,7 +32,7 @@ export default async function QuizTest({ fileNames }: QuizTestProps) {
     }
   }
 
-  const subjects: Subject[] = Object.entries(subjectsMap).map(([name, topics]) => ({
+  const subjects: any[] = Object.entries(subjectsMap).map(([name, topics]) => ({
     name,
     topics,
   }))

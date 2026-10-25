@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Programación",
+    "topics": [
+      {
+        "id": "prog-1",
+        "title": "Conceptos de React",
+        "cards": [
+          {
+            "id": 1,
+            "pregunta": "¿Qué es un Hook en React?",
+            "respuesta": "Son funciones que permiten a los componentes funcionales de React gestionar el estado y el ciclo de vida sin necesidad de usar clases."
+          },
+          {
+            "id": 2,
+            "pregunta": "¿Para qué sirve el hook useState?",
+            "respuesta": "Permite añadir y actualizar una variable de estado local en un componente funcional."
+          },
+          {
+            "id": 3,
+            "pregunta": "¿Qué es JSX?",
+            "respuesta": "Es una extensión de sintaxis para JavaScript que permite escribir código similar a HTML dentro de React."
+          }
+        ]
+      }
+    ]
+  }
+]
