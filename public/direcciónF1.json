@@ -1,0 +1,355 @@
+[
+  {
+    "name": "Dirección Estratégica",
+    "topics": [
+      {
+        "id": "tema4-1",
+        "title": "Proceso y Criterios de Adecuación",
+        "cards": [
+          {
+            "id": 1,
+            "pregunta": "¿Cuál es el último paso de la formulación estratégica antes de la implantación?",
+            "respuesta": "La evaluación y selección de alternativas estratégicas."
+          },
+          {
+            "id": 2,
+            "pregunta": "¿Qué es la regla AFA utilizada universalmente en la toma de decisiones?",
+            "respuesta": "Una regla basada en tres grupos de criterios: Adecuación, Factibilidad y Aceptabilidad."
+          },
+          {
+            "id": 3,
+            "pregunta": "¿Qué tratan de determinar los criterios de adecuación de una estrategia?",
+            "respuesta": "Si las estrategias planteadas se adaptan al problema estratégico, aprovechando fortalezas y oportunidades y evitando debilidades y amenazas."
+          },
+          {
+            "id": 4,
+            "pregunta": "¿En qué consiste el enfoque de la lógica estratégica?",
+            "respuesta": "Es un enfoque normativo basado en un análisis económico-racional y en modelos teóricos como las matrices estratégicas o la cadena de valor."
+          },
+          {
+            "id": 5,
+            "pregunta": "¿Qué mide la base de datos PIMS dentro del enfoque de evidencia empírica?",
+            "respuesta": "La relación entre las estrategias tomadas por los negocios y los resultados obtenidos mediante el análisis de 37 variables estratégicas."
+          },
+          {
+            "id": 6,
+            "pregunta": "¿Qué tipos de informes principales genera el modelo PIMS?",
+            "respuesta": "El informe PAM (rentabilidad normal), el informe LIM (información escasa) y el informe SAM (análisis de sensibilidad)."
+          }
+        ]
+      },
+      {
+        "id": "tema4-2",
+        "title": "Técnicas de Valoración de Estrategias",
+        "cards": [
+          {
+            "id": 7,
+            "pregunta": "¿Cuáles son las tres principales técnicas de evaluación de estrategias destacadas en el tema?",
+            "respuesta": "Los métodos de puntuación, los árboles de decisión y los escenarios."
+          },
+          {
+            "id": 8,
+            "pregunta": "¿En qué consisten los métodos de puntuación para evaluar estrategias?",
+            "respuesta": "En valorar cada alternativa a partir de factores clave del entorno, recursos o cultura, frecuentemente mejorados con sistemas de ponderación."
+          },
+          {
+            "id": 9,
+            "pregunta": "¿Cómo funcionan los árboles de decisión en la evaluación estratégica?",
+            "respuesta": "Permiten jerarquizar e identificar estrategias mediante la eliminación sucesiva de opciones aplicando variables de decisión por orden de importancia."
+          },
+          {
+            "id": 10,
+            "pregunta": "¿Qué utilidad tienen los escenarios ante situaciones de incertidumbre?",
+            "respuesta": "Permiten comparar alternativas frente a futuros hipotéticos para determinar qué estrategia es válida en cada uno y diseñar planes de contingencia."
+          },
+          {
+            "id": 11,
+            "pregunta": "¿Cuáles son tres escenarios clave planteados para el desarrollo sostenible global?",
+            "respuesta": "El triunfo de los mercados, el nuevo orden económico internacional y 'otro mundo es posible'."
+          },
+          {
+            "id": 12,
+            "pregunta": "¿Cuál es la principal ventaja de utilizar la alternativa de 'no hacer nada' como base de comparación?",
+            "respuesta": "Ayuda a descubrir los motivos reales por los que la empresa pretende cambiar su estrategia actual."
+          }
+        ]
+      },
+      {
+        "id": "tema4-3",
+        "title": "Factibilidad de las Estrategias",
+        "cards": [
+          {
+            "id": 13,
+            "pregunta": "¿Qué analizan los criterios de factibilidad de una estrategia?",
+            "respuesta": "Si la organización posee los recursos y competencias necesarios para aplicar la estrategia en la práctica y si existe un ajuste organizativo."
+          },
+          {
+            "id": 14,
+            "pregunta": "¿Qué comprende la factibilidad financiera de una estrategia?",
+            "respuesta": "La previsión de la disponibilidad de fondos necesarios en cuanto a volumen, fuentes de procedencia y plazos temporales mediante análisis de flujos y umbral de rentabilidad."
+          },
+          {
+            "id": 15,
+            "pregunta": "¿Para qué se utiliza el análisis del umbral de rentabilidad en la factibilidad?",
+            "respuesta": "Para determinar la factibilidad de alcanzar los objetivos de resultado y valorar el riesgo asociado a diversas estructuras de costes."
+          },
+          {
+            "id": 16,
+            "pregunta": "¿Qué evalúa el análisis del despliegue de recursos no financieros?",
+            "respuesta": "El grado en que la dotación actual debe cambiar, la creación de nuevas capacidades y la explotación de competencias esenciales."
+          },
+          {
+            "id": 17,
+            "pregunta": "¿Qué peligro existe si el análisis de recursos se realiza de forma rígida o conservadora?",
+            "respuesta": "Que la organización termine optando solo por estrategias que se ajusten a su configuración actual sin buscar una expansión ambiciosa e innovadora."
+          },
+          {
+            "id": 18,
+            "pregunta": "¿Qué aspectos incluye el análisis del ajuste o adecuación organizativa?",
+            "respuesta": "El diseño organizativo, la política de recursos humanos, el estilo de dirección y la cultura organizativa."
+          },
+          {
+            "id": 19,
+            "pregunta": "¿Qué debe hacer la alta dirección si una estrategia presenta falta de ajuste organizativo?",
+            "respuesta": "Introducir cambios en la organización para producir el ajuste necesario, ya que de lo contrario el éxito de la estrategia se verá comprometido."
+          }
+        ]
+      },
+      {
+        "id": "tema4-4",
+        "title": "Aceptabilidad, Riesgo y Grupos de Poder",
+        "cards": [
+          {
+            "id": 20,
+            "pregunta": "¿Qué determinan los criterios de aceptabilidad de una estrategia?",
+            "respuesta": "Si las consecuencias de adoptar una estrategia son aceptables para los distintos grupos participantes (cuando los beneficios superan a los costes respecto a sus intereses)."
+          },
+          {
+            "id": 21,
+            "pregunta": "Desde la perspectiva principal de los accionistas, ¿cuáles son los dos criterios clave de aceptabilidad?",
+            "respuesta": "La rentabilidad (creación de valor) y el riesgo."
+          },
+          {
+            "id": 22,
+            "pregunta": "¿Qué limitaciones tienen los indicadores tradicionales de inversión (TRI, VC, PR) al evaluar estrategias globales?",
+            "respuesta": "Están diseñados para proyectos discretos donde es fácil aislar ingresos y gastos, y no tienen en cuenta beneficios intangibles."
+          },
+          {
+            "id": 23,
+            "pregunta": "¿En qué consiste el análisis coste-beneficio frente al coste-efectividad?",
+            "respuesta": "El coste-beneficio intenta expresar en valores monetarios todos los costes y beneficios (tangibles e intangibles), mientras que el coste-efectividad mide los beneficios en unidades físicas."
+          },
+          {
+            "id": 24,
+            "pregunta": "¿Qué miden los modelos de simulación dentro del análisis de riesgo estratégico?",
+            "respuesta": "Predicen los factores futuros de la empresa introduciendo relaciones cuantitativas complejas entre una gran cantidad de variables internas y externas."
+          },
+          {
+            "id": 25,
+            "pregunta": "¿Qué instrumento matemático y lógico es útil para analizar las reacciones de los grupos de poder y competidores?",
+            "respuesta": "La teoría de juegos, ya que aporta una lógica valiosa para entender las decisiones propias en función de las reacciones de los demás."
+          },
+          {
+            "id": 26,
+            "pregunta": "¿Cuáles son algunas formas de medir el riesgo de una estrategia?",
+            "respuesta": "Proyecciones de ratios financieros, análisis de sensibilidad, matrices de decisión, modelos de simulación y modelos heurísticos."
+          }
+        ]
+      },
+      {
+        "id": "tema4-5",
+        "title": "Modelos de Selección y Racionalidad",
+        "cards": [
+          {
+            "id": 27,
+            "pregunta": "¿Desde qué tres ámbitos principales se critica el modelo clásico de selección totalmente racional?",
+            "respuesta": "La racionalidad limitada, las estrategias emergentes y el proceso político."
+          },
+          {
+            "id": 28,
+            "pregunta": "¿En qué consiste el enfoque de las estrategias emergentes?",
+            "respuesta": "En que la selección de estrategias resulta de un proceso fragmentado e incremental de prueba y error a medida que la organización se adapta a un entorno cambiante."
+          },
+          {
+            "id": 29,
+            "pregunta": "¿Qué papel juega la política y el poder en las organizaciones según la Teoría de la Organización?",
+            "respuesta": "Los grupos con intereses contrapuestos participan en tácticas políticas (coaliciones, control de información), haciendo que la decisión refleje los deseos del grupo con mayor poder."
+          },
+          {
+            "id": 30,
+            "pregunta": "¿Qué factores favorecen el incremento del carácter racional en el proceso de decisión estratégica?",
+            "respuesta": "Una mayor amenaza competitiva (entorno hostil), una mayor importancia o trascendencia de la decisión y la existencia de estrictos controles externos."
+          }
+        ]
+      },
+      {
+        "id": "tema4-6",
+        "title": "Factibilidad Financiera y de Recursos (Ampliación)",
+        "cards": [
+          {
+            "id": 31,
+            "pregunta": "¿Qué identifica específicamente el análisis del flujo de fondos en la factibilidad?",
+            "respuesta": "Identifica los fondos necesarios para aplicar cualquier estrategia, las posibles fuentes de financiación y los plazos temporales requeridos."
+          },
+          {
+            "id": 32,
+            "pregunta": "¿Qué doble función cumple el análisis del umbral de rentabilidad?",
+            "respuesta": "Permite determinar la factibilidad de alcanzar los objetivos de resultado y valorar el riesgo asociado a diferentes estructuras de costes."
+          },
+          {
+            "id": 33,
+            "pregunta": "Según Rumell (1993), ¿qué constituye una limitación más importante que los recursos financieros?",
+            "respuesta": "La escasa disponibilidad de recursos intangibles y capacidades, tanto individuales como organizativos."
+          },
+          {
+            "id": 34,
+            "pregunta": "¿Qué tres aspectos permite evaluar el análisis de la disponibilidad de recursos no financieros y humanos?",
+            "respuesta": "El grado de cambio de la dotación actual, la integración de nuevos recursos creando capacidades y la explotación de competencias esenciales."
+          },
+          {
+            "id": 35,
+            "pregunta": "¿Qué preguntas clave se plantean al analizar el despliegue de recursos para competir con éxito?",
+            "respuesta": "¿Qué recursos únicos tenemos ya?, ¿qué competencias nucleares poseemos?, ¿qué nuevos recursos constituirán competencias nucleares?."
+          },
+          {
+            "id": 36,
+            "pregunta": "¿Por qué se caracteriza una buena estrategia competitiva en relación con los recursos?",
+            "respuesta": "Por conseguir extender de forma ambiciosa, imaginativa e innovadora los recursos y competencias de la empresa."
+          }
+        ]
+      },
+      {
+        "id": "tema4-7",
+        "title": "Aceptabilidad: Rentabilidad, Valor y Riesgo (Ampliación)",
+        "cards": [
+          {
+            "id": 37,
+            "pregunta": "¿Por qué se considera la aceptabilidad como una medida muy subjetiva?",
+            "respuesta": "Porque depende de las expectativas y los intereses particulares de los distintos grupos participantes en la empresa."
+          },
+          {
+            "id": 38,
+            "pregunta": "¿Qué beneficios intangibles suelen omitir los métodos tradicionales de inversión al evaluar estrategias?",
+            "respuesta": "El poder de mercado, el prestigio, las sinergias, el perfeccionamiento de rutinas y el aprendizaje organizativo."
+          },
+          {
+            "id": 39,
+            "pregunta": "¿Cómo resuelve el análisis coste-efectividad la limitación de la valoración monetaria de intangibles?",
+            "respuesta": "Mide los beneficios en unidades físicas mientras que los costes se expresan en unidades monetarias, permitiendo comparar costes por unidad física de resultado."
+          },
+          {
+            "id": 40,
+            "pregunta": "¿Qué mide el análisis de sensibilidad dentro de la medición del riesgo?",
+            "respuesta": "La variación en los resultados a obtener por las distintas estrategias en función de los posibles cambios en los supuestos básicos iniciales."
+          },
+          {
+            "id": 41,
+            "pregunta": "¿Qué criterios de decisión pueden utilizarse al emplear matrices de decisión ante la incertidumbre?",
+            "respuesta": "El criterio optimista (maximax), pesimista (maximin-minimax), de penalización (Savage) y el valor esperado de Laplace."
+          },
+          {
+            "id": 42,
+            "pregunta": "¿Qué son y para qué sirven los modelos heurísticos en el análisis de riesgo?",
+            "respuesta": "Son medios para alcanzar soluciones satisfactorias de forma sistemática utilizando reglas de decisión de los directivos."
+          },
+          {
+            "id": 43,
+            "pregunta": "¿Qué grupos participantes externos pueden generar reacciones ante una estrategia empresarial?",
+            "respuesta": "Proveedores, clientes, vecinos, ecologistas y competidores."
+          },
+          {
+            "id": 44,
+            "pregunta": "¿Qué instrumento lógico y matemático ayuda a analizar las decisiones propias frente a las reacciones de los competidores?",
+            "respuesta": "La teoría de juegos."
+          },
+          {
+            "id": 45,
+            "pregunta": "Según la lectura sobre servicios ferroviarios, ¿qué ventaja principal aporta la privatización frente al servicio público?",
+            "respuesta": "Contribuye a una mayor eficiencia en la prestación del servicio y a la reducción de costes y subvenciones públicas."
+          }
+        ]
+      },
+      {
+        "id": "tema4-8",
+        "title": "Modelos Alternativos y Factores de Racionalidad (Ampliación)",
+        "cards": [
+          {
+            "id": 46,
+            "pregunta": "¿Qué postula el enfoque de la racionalidad limitada en el proceso de decisión?",
+            "respuesta": "Que los decisores satisfacen sus objetivos en lugar de optimizarlos y ajustan sus metas de forma iterativa mediante ciclos de realimentación."
+          },
+          {
+            "id": 47,
+            "pregunta": "¿Qué puede provocar el enfoque de estrategias emergentes si no se controla adecuadamente?",
+            "respuesta": "Situaciones de ineficiencia y de 'deriva estratégica' si distintas unidades organizativas empujan hacia direcciones opuestas."
+          },
+          {
+            "id": 48,
+            "pregunta": "¿Qué tácticas políticas emplean los grupos en organizaciones con conflictos de objetivos?",
+            "respuesta": "La formación de coaliciones, la cooptación, el uso estratégico de la información y el recurso a consultores externos."
+          },
+          {
+            "id": 49,
+            "pregunta": "¿Qué factores específicos influyen en el diseño del modelo de evaluación y selección en cada empresa?",
+            "respuesta": "Las características de la alta dirección, la naturaleza de la decisión estratégica y las características del entorno y de la organización."
+          },
+          {
+            "id": 50,
+            "pregunta": "¿Cómo influye la amenaza competitiva y la hostilidad del entorno en la racionalidad de la decisión?",
+            "respuesta": "Aumenta el nivel de racionalidad debido a las graves consecuencias que pueden tener las decisiones adoptadas."
+          },
+          {
+            "id": 51,
+            "pregunta": "¿Qué efecto provoca la existencia de un conflicto de objetivos entre los grupos de poder?",
+            "respuesta": "Provoca una menor racionalidad y un contexto mucho más político en la adopción de decisiones estratégicas."
+          },
+          {
+            "id": 52,
+            "pregunta": "¿Cómo afecta un alto nivel de incertidumbre a la aplicación de modelos racionales?",
+            "respuesta": "Disminuye la posibilidad de aplicar modelos analíticos racionales, haciendo que se confíe más en la intuición, el juicio o la tradición."
+          },
+          {
+            "id": 53,
+            "pregunta": "¿Qué relación existe entre el tamaño de la organización y la dificultad de la decisión?",
+            "respuesta": "A mayor tamaño de la organización, mayor complejidad en la toma de decisiones y mayor dificultad para aplicar métodos puramente racionales."
+          },
+          {
+            "id": 54,
+            "pregunta": "¿Qué papel ejercen los mecanismos de control externo como el mercado de capitales?",
+            "respuesta": "Exigen un mayor esfuerzo en la calidad de la decisión, incrementando el uso de información y técnicas de análisis rigurosas."
+          },
+          {
+            "id": 55,
+            "pregunta": "¿Qué características de la alta dirección determinan el proceso de decisión según los factores analizados?",
+            "respuesta": "La propensión al riesgo, el nivel de educación, la filosofía de agresividad y la necesidad de logros."
+          },
+          {
+            "id": 56,
+            "pregunta": "¿Qué variables genéricas definen la naturaleza de una decisión estratégica?",
+            "respuesta": "El grado de impacto, la existencia de amenaza o crisis, la frecuencia y el grado de formalización."
+          },
+          {
+            "id": 57,
+            "pregunta": "¿Qué utilidad tienen las herramientas y técnicas de evaluación en procesos excesivamente políticos?",
+            "respuesta": "Ayudan a introducir racionalidad, orientación hacia objetivos y cohesión en el proceso de decisión."
+          },
+          {
+            "id": 58,
+            "pregunta": "¿Qué muestran los datos de la realidad empírica respecto a la toma de decisiones estratégicas?",
+            "respuesta": "Que coexisten componentes racionales y no racionales, sin evidencia clara del predominio absoluto de unos u otros."
+          },
+          {
+            "id": 59,
+            "pregunta": "¿Qué función cumplen los modelos informáticos modernos en la evaluación estratégica?",
+            "respuesta": "Son de gran ayuda para manejar el enorme volumen y complejidad de la información en un contexto de racionalidad."
+          },
+          {
+            "id": 60,
+            "pregunta": "¿Qué obras de referencia se citan en la bibliografía básica del tema de evaluación y selección?",
+            "respuesta": "Las obras de E. Bueno Campos, G. Johnson y K. Scholes, y J.E. Navas López y L.A. Guerras Martín."
+          }
+        ]
+      }
+    ]
+  }
+]

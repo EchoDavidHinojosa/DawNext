@@ -1,11 +1,18 @@
 // src/hooks/useFlashcardState.ts
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Flashcard } from './useFlashcardSelection'
 
 export function useFlashcardState(cards: Flashcard[]) {
   const [current, setCurrent] = useState(0)
   const [isFlipped, setIsFlipped] = useState(false)
   const [finished, setFinished] = useState(false)
+
+  // Resetea el progreso automáticamente cada vez que cambian las tarjetas (al cambiar de tema o volver atrás)
+  useEffect(() => {
+    setCurrent(0)
+    setIsFlipped(false)
+    setFinished(false)
+  }, [cards])
 
   const card = cards[current]
 

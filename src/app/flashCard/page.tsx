@@ -2,7 +2,7 @@
 import { Suspense } from 'react'
 import FlashcardTest from '@/components/FlashCard/FlashcardTest'
 
-const flashcardFiles = ["flashcard.json"] // En un futuro lo cambiarás por una API
+const flashcardFiles = ["flashcard.json","direcciónF1.json"] // En un futuro lo cambiarás por una API
 
 export default function FlashCardPage() {
   return (
