@@ -3,8 +3,8 @@
     "name": "Dirección Estratégica",
     "topics": [
       {
-        "id": "tema4-1",
-        "title": "Proceso y Criterios de Adecuación",
+        "id": "tema1",
+        "title": "Tema 1",
         "cards": [
           {
             "id": 1,
@@ -35,13 +35,7 @@
             "id": 6,
             "pregunta": "¿Qué tipos de informes principales genera el modelo PIMS?",
             "respuesta": "El informe PAM (rentabilidad normal), el informe LIM (información escasa) y el informe SAM (análisis de sensibilidad)."
-          }
-        ]
-      },
-      {
-        "id": "tema4-2",
-        "title": "Técnicas de Valoración de Estrategias",
-        "cards": [
+          },
           {
             "id": 7,
             "pregunta": "¿Cuáles son las tres principales técnicas de evaluación de estrategias destacadas en el tema?",
@@ -71,13 +65,7 @@
             "id": 12,
             "pregunta": "¿Cuál es la principal ventaja de utilizar la alternativa de 'no hacer nada' como base de comparación?",
             "respuesta": "Ayuda a descubrir los motivos reales por los que la empresa pretende cambiar su estrategia actual."
-          }
-        ]
-      },
-      {
-        "id": "tema4-3",
-        "title": "Factibilidad de las Estrategias",
-        "cards": [
+          },
           {
             "id": 13,
             "pregunta": "¿Qué analizan los criterios de factibilidad de una estrategia?",
@@ -112,13 +100,7 @@
             "id": 19,
             "pregunta": "¿Qué debe hacer la alta dirección si una estrategia presenta falta de ajuste organizativo?",
             "respuesta": "Introducir cambios en la organización para producir el ajuste necesario, ya que de lo contrario el éxito de la estrategia se verá comprometido."
-          }
-        ]
-      },
-      {
-        "id": "tema4-4",
-        "title": "Aceptabilidad, Riesgo y Grupos de Poder",
-        "cards": [
+          },
           {
             "id": 20,
             "pregunta": "¿Qué determinan los criterios de aceptabilidad de una estrategia?",
@@ -153,13 +135,7 @@
             "id": 26,
             "pregunta": "¿Cuáles son algunas formas de medir el riesgo de una estrategia?",
             "respuesta": "Proyecciones de ratios financieros, análisis de sensibilidad, matrices de decisión, modelos de simulación y modelos heurísticos."
-          }
-        ]
-      },
-      {
-        "id": "tema4-5",
-        "title": "Modelos de Selección y Racionalidad",
-        "cards": [
+          },
           {
             "id": 27,
             "pregunta": "¿Desde qué tres ámbitos principales se critica el modelo clásico de selección totalmente racional?",
@@ -179,13 +155,7 @@
             "id": 30,
             "pregunta": "¿Qué factores favorecen el incremento del carácter racional en el proceso de decisión estratégica?",
             "respuesta": "Una mayor amenaza competitiva (entorno hostil), una mayor importancia o trascendencia de la decisión y la existencia de estrictos controles externos."
-          }
-        ]
-      },
-      {
-        "id": "tema4-6",
-        "title": "Factibilidad Financiera y de Recursos (Ampliación)",
-        "cards": [
+          },
           {
             "id": 31,
             "pregunta": "¿Qué identifica específicamente el análisis del flujo de fondos en la factibilidad?",
@@ -215,13 +185,7 @@
             "id": 36,
             "pregunta": "¿Por qué se caracteriza una buena estrategia competitiva en relación con los recursos?",
             "respuesta": "Por conseguir extender de forma ambiciosa, imaginativa e innovadora los recursos y competencias de la empresa."
-          }
-        ]
-      },
-      {
-        "id": "tema4-7",
-        "title": "Aceptabilidad: Rentabilidad, Valor y Riesgo (Ampliación)",
-        "cards": [
+          },
           {
             "id": 37,
             "pregunta": "¿Por qué se considera la aceptabilidad como una medida muy subjetiva?",
@@ -266,13 +230,7 @@
             "id": 45,
             "pregunta": "Según la lectura sobre servicios ferroviarios, ¿qué ventaja principal aporta la privatización frente al servicio público?",
             "respuesta": "Contribuye a una mayor eficiencia en la prestación del servicio y a la reducción de costes y subvenciones públicas."
-          }
-        ]
-      },
-      {
-        "id": "tema4-8",
-        "title": "Modelos Alternativos y Factores de Racionalidad (Ampliación)",
-        "cards": [
+          },
           {
             "id": 46,
             "pregunta": "¿Qué postula el enfoque de la racionalidad limitada en el proceso de decisión?",
