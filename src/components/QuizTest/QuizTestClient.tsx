@@ -1,80 +1,42 @@
 'use client'
 
-import { useState } from 'react'
 import Image from 'next/image'
 import { ArrowLeft, CheckCircle2, ChevronRight, RotateCcw, Trophy, XCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-
-export type QuizQuestion = {
-  id: number
-  enunciado: string
-  opciones: string[]
-  respuestaCorrecta: number
-}
-
-export type QuizTopic = {
-  id: string
-  title: string
-  questions: QuizQuestion[]
-}
-
-export type Subject = {
-  name: string
-  topics: QuizTopic[]
-}
+import { useQuizSelection, Subject, QuizTopic } from '@/hooks/useQuizSelection'
+import { useQuizState } from '@/hooks/useQuizState'
+export type { Subject, QuizTopic } from '@/hooks/useQuizSelection'
 
 type QuizTestClientProps = {
   subjects: Subject[]
 }
 
 export default function QuizTestClient({ subjects }: QuizTestClientProps) {
-  const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null)
-  const [selectedTopic, setSelectedTopic] = useState<QuizTopic | null>(null)
+  const {
+    selectedSubject,
+    selectedTopic,
+    setSelectedSubject,
+    setSelectedTopic,
+    backToSubjects,
+    backToTopics,
+  } = useQuizSelection()
 
   const questions = selectedTopic?.questions ?? []
-  const [current, setCurrent] = useState(0)
-  const [selected, setSelected] = useState<number | null>(null)
-  const [correctAnswers, setCorrectAnswers] = useState(0)
-  const [finished, setFinished] = useState(false)
+  
+  const {
+    current,
+    selected,
+    correctAnswers,
+    finished,
+    question,
+    hasAnswered,
+    isCorrect,
+    chooseAnswer,
+    nextQuestion,
+    restart,
+  } = useQuizState(questions)
 
-  const question = questions[current]
-  const hasAnswered = selected !== null
-  const isCorrect = selected === question?.respuestaCorrecta
-
-  function chooseAnswer(option: number) {
-    if (hasAnswered) return
-    setSelected(option)
-    if (option === question.respuestaCorrecta) setCorrectAnswers((score) => score + 1)
-  }
-
-  function backToSubjects() {
-    setSelectedSubject(null)
-    setSelectedTopic(null)
-    restart()
-  }
-
-  function backToTopics() {
-    setSelectedTopic(null)
-    restart()
-  }
-
-  function nextQuestion() {
-    if (current === questions.length - 1) {
-      setFinished(true)
-      return
-    }
-    setCurrent((value) => value + 1)
-    setSelected(null)
-  }
-
-  function restart() {
-    setCurrent(0)
-    setSelected(null)
-    setCorrectAnswers(0)
-    setFinished(false)
-  }
-
-  // PASO 1: Selección de Asignatura
+  // 1. Selección de Asignatura
   if (!selectedSubject) {
     return (
       <section className="w-full max-w-5xl" aria-labelledby="subjects-title">
@@ -112,7 +74,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     )
   }
 
-  // PASO 2: Selección de Tema dentro de la Asignatura
+  // 2. Selección de Tema
   if (!selectedTopic) {
     return (
       <section className="w-full max-w-5xl" aria-labelledby="topics-title">
@@ -156,7 +118,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     )
   }
 
-  // PASO 3: Resultados del Cuestionario
+  // 3. Resultados
   if (finished) {
     const finalPercentage = Math.round((correctAnswers / questions.length) * 100)
     return (
@@ -191,7 +153,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
     )
   }
 
-  // PASO 4: Ejecución del Cuestionario con Momonga a la derecha
+  // 4. Ejecución del Cuestionario
   return (
     <section className="w-full max-w-4xl" aria-labelledby="quiz-title">
       <div className="mb-4">
@@ -217,11 +179,10 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
       <article className="academy-card p-5 sm:p-8">
         <div className="grid gap-8 lg:grid-cols-[1fr_220px] lg:items-center">
           
-          {/* Columna Izquierda: Pregunta, Opciones y Retroalimentación */}
           <div>
             <p className="mb-6 text-xl font-semibold leading-relaxed text-foreground sm:text-2xl">{question.enunciado}</p>
             <div className="space-y-3" role="radiogroup" aria-label="Opciones de respuesta">
-              {question.opciones.map((option, index) => {
+              {question.opciones.map((option: string, index: number) => {
                 const isSelected = selected === index
                 const isRight = question.respuestaCorrecta === index
                 const stateClass = !hasAnswered
@@ -271,7 +232,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
             </div>
           </div>
 
-          {/* Columna Derecha: Imagen dinámica de Momonga */}
+          {/* Columna Derecha: Momonga */}
           <div className="flex flex-col items-center justify-center border-t pt-6 lg:border-t-0 lg:pt-0">
             {hasAnswered ? (
               <div className="flex flex-col items-center animate-in fade-in zoom-in-95 duration-300">
@@ -293,7 +254,6 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
                   src="/momongaLeyendo.png"
                   alt="Momonga esperando"
                   width={120}
-                 
                   height={120}
                   className="object-contain grayscale"
                 />
