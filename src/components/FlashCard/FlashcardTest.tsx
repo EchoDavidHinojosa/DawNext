@@ -1,5 +1,5 @@
 // src/components/FlashCard/FlashcardTest.tsx
-import FlashcardTestClient, { Subject } from './FlashcardTestClient'
+import FlashcardTestClient from './FlashcardTestClient'
 import path from 'path'
 import fs from 'fs/promises'
 
@@ -20,7 +20,7 @@ export default async function FlashcardTest({ fileNames }: FlashcardTestProps) {
   )
 
   // Usamos .flat() para convertir [[Subject]] en un array simple [Subject]
-  const subjects: Subject[] = loadedSubjects.flat()
+  const subjects: any[] = loadedSubjects.flat()
 
   return <FlashcardTestClient subjects={subjects} />
 }
