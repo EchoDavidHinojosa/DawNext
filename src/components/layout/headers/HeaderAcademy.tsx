@@ -7,7 +7,7 @@ import { useState } from 'react'
 const links = [
   { href: '/cuestionario', label: 'Cuestionario' },
   { href: '/rutas', label: 'Rutas' },
-  { href: '/comunidad', label: 'Comunidad' },
+  { href: '/flashCard', label: 'Flashcards' },
   { href: '/contacto', label: 'Contacto' },
 ]
 
