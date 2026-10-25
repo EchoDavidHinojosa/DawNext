@@ -89,10 +89,10 @@ export default function FlashcardView({
 
             {/* Controles de navegación */}
             <div className="mt-6 flex items-center justify-between w-full">
-              <Button variant="outline" onClick={prevCard} disabled={current === 0}>
+              <Button variant="ghost" onClick={prevCard} disabled={current === 0}>
                 Anterior
               </Button>
-              <Button onClick={nextCard} size="lg">
+              <Button onClick={nextCard} size="lg" variant="ghost" >
                 {current === cardsCount - 1 ? 'Finalizar repaso' : 'Siguiente tarjeta'}
                 <ChevronRight aria-hidden="true" />
               </Button>

@@ -20,11 +20,11 @@ export default function FlashcardResults({ onRestart, onBackToTopics }: Flashcar
       <div className="p-8 sm:p-10">
         <p className="text-lg text-muted-foreground mb-6">Repasar de forma activa mejora notablemente la retención de memoria a largo plazo.</p>
         <div className="flex justify-center gap-4">
-          <Button size="lg" onClick={onRestart}>
+          <Button size="lg" variant="outline" onClick={onRestart}>
             <RotateCcw aria-hidden="true" />
             Repetir mazo
           </Button>
-          <Button size="lg" variant="outline" onClick={onBackToTopics}>
+          <Button size="lg" variant="ghost" onClick={onBackToTopics}>
             Elegir otro tema
           </Button>
         </div>
