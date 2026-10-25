@@ -293,6 +293,7 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
                   src="/momongaLeyendo.png"
                   alt="Momonga esperando"
                   width={120}
+                 
                   height={120}
                   className="object-contain grayscale"
                 />

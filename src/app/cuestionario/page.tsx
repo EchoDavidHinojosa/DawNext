@@ -1,6 +1,8 @@
 import { Suspense } from 'react'
 import QuizTest from '@/components/QuizTest/QuizTest'
 
+const names = ["Planificacion.json", "Prueba2Asign.json", "EC.json"]//En un futo tengo que sustituir esto por una llamada a una api.
+
 export default function Cuestionario() {
   return (
     <main className="flex flex-1 flex-col items-center bg-background px-4 py-12 sm:px-6 sm:py-16">
@@ -15,7 +17,7 @@ export default function Cuestionario() {
       
       {}
       <Suspense fallback={<div>Cargando test...</div>}>
-        <QuizTest fileNames={["Planificacion.json", "Prueba2Asign.json"]} />
+        <QuizTest fileNames={names} />
       </Suspense>
     </main>
   )

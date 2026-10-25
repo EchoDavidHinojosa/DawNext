@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, Code2, LockKeyhole, Mail } from 'lucide-react'
-
+import loginAction from '@/actions/user.loginaction'
 
 export default function Page() {
   return (
@@ -26,7 +26,7 @@ export default function Page() {
 
           <div className="academy-card w-full p-6 sm:p-8">
             <div className="mb-8">
-              <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground lg:hidden">
+              <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground md:hidden">
                 <Code2 aria-hidden="true" />
               </div>
               <p className="text-sm font-semibold text-primary">DevAcademy</p>
@@ -49,7 +49,7 @@ export default function Page() {
                   <input id="password" name="password" type="password" required placeholder="••••••••" className="h-11 w-full rounded-xl border border-input bg-background pl-10 pr-3 font-normal outline-none transition-shadow placeholder:text-muted-foreground focus:ring-2 focus:ring-ring" />
                 </span>
               </label>
-              <button type="submit" className="btn-primary mt-1 h-11 w-full gap-2">
+              <button type="submit" formAction={loginAction} className="btn-primary mt-1 h-11 w-full gap-2">
                 Entrar <ArrowRight aria-hidden="true" />
               </button>
             </form>
