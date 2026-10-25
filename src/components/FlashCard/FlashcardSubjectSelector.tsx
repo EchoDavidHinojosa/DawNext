@@ -30,7 +30,7 @@ export default function FlashcardSubjectSelector({ subjects, onSelectSubject }: 
                 <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-ring">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h2 className="text-2xl font-bold group-hover:text-chart-3 text-chart-5 ">{subject.name}</h2>
+                <h2 className="text-2xl font-bold  group-hover:text-chart-3 text-chart-5 ">{subject.name}</h2>
                 <p className="mt-2 text-sm text-">{subject.topics?.length ?? 0} temas disponibles</p>
               </div>
               <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-chart-5">

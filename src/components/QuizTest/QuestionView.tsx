@@ -46,10 +46,10 @@ export default function QuestionView({
       </div>
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
-          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{topicTitle}</p>
+          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">{topicTitle}</p>
           <h1 id="quiz-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Comprueba lo que sabes</h1>
         </div>
-        <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-secondary-foreground">
+        <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-ring">
           {current + 1} / {questionsCount}
         </span>
       </div>
