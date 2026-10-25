@@ -30,10 +30,10 @@ export default function SubjectSelector({ subjects, onSelectSubject }: SubjectSe
                 <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-ring">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{subject.name}</h2>
+                <h2 className="text-2xl font-bold text-chart-5 group-hover:text-chart-3">{subject.name}</h2>
                 <p className="mt-2 text-sm text-muted-foreground">{subject.topics.length} temas disponibles</p>
               </div>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-chart-5">
                 Ver temas <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </span>
             </button>

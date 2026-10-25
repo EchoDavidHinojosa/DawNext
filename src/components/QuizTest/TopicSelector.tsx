@@ -35,13 +35,13 @@ export default function TopicSelector({ subject, onSelectTopic, onBack }: TopicS
               className="academy-card group flex min-h-48 flex-col justify-between p-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
             >
               <div>
-                <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">
+                <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-ring">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{topic.title}</h2>
+                <h2 className="text-2xl font-bold text-chart-5 group-hover:text-chart-3">{topic.title}</h2>
                 <p className="mt-2 text-sm text-muted-foreground">{topic.questions.length} preguntas disponibles</p>
               </div>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-chart-5">
                 Empezar cuestionario <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </span>
             </button>
