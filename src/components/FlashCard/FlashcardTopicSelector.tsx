@@ -21,7 +21,7 @@ export default function FlashcardTopicSelector({ subject, onSelectTopic, onBack 
         </Button>
       </div>
       <div className="mb-8 text-center">
-        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{subject.name}</p>
+        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">{subject.name}</p>
         <h1 id="topics-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona un tema</h1>
         <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge el mazo de tarjetas que quieres repasar.</p>
       </div>
@@ -38,10 +38,10 @@ export default function FlashcardTopicSelector({ subject, onSelectTopic, onBack 
                 <span className="mb-5 flex size-11 items-center justify-center rounded-2xl bg-secondary text-lg font-bold text-secondary-foreground">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <h2 className="text-2xl font-bold text-foreground group-hover:text-primary">{topic.title}</h2>
+                <h2 className="text-2xl font-bold text-foreground group-hover:text-chart-5">{topic.title}</h2>
                 <p className="mt-2 text-sm text-muted-foreground">{topic.cards?.length ?? 0} tarjetas disponibles</p>
               </div>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-chart-5">
                 Empezar repaso <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </span>
             </button>

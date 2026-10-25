@@ -33,7 +33,7 @@ export default function NotFound() {
           />
         </div>
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
-          <ButtonLink href="/" size="lg" className="h-11 rounded-xl px-5">
+          <ButtonLink href="/" size="lg" variant="ghost" className="h-11 rounded-xl px-5">
             <Home data-icon="inline-start" />
             Volver al inicio
           </ButtonLink>
