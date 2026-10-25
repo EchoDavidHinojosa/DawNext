@@ -35,7 +35,7 @@ export default function HeaderAcademy() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href="/dashboard" className="hidden rounded-lg bg-chart-2 px-4 py-2 text-sm font-semibold text-accent-foreground shadow-sm transition-colors hover:bg-chart-2/85 sm:inline-flex">
+          <Link href="/dashboard" className="hidden rounded-lg bg-chart-2 px-4 py-2 text-sm font-semibold text-accent-foreground shadow-sm transition-colors hover:bg-chart-3 sm:inline-flex">
             Área Privada
           </Link>
           <button

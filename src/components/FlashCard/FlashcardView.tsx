@@ -45,7 +45,7 @@ export default function FlashcardView({
       </div>
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
-          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{selectedTopic.title}</p>
+          <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">{selectedTopic.title}</p>
           <h1 id="flashcard-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Tarjeta de memoria</h1>
         </div>
         <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-secondary-foreground">
@@ -111,7 +111,7 @@ export default function FlashcardView({
                 className="object-contain drop-shadow-md"
                 priority
               />
-              <span className="mt-3 text-sm font-bold text-primary">
+              <span className="mt-3 text-sm font-bold text-chart-5">
                 {isFlipped ? '¡Memoria activa!' : 'Piensa la respuesta...'}
               </span>
             </div>
