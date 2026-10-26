@@ -1014,7 +1014,7 @@
           "Incluye un alcance diferente pero la misma cadena básica para competir",
           "Supone introducir modificaciones en la cadena de valor, pero con el mismo panorama competitivo que el líder"
         ],
-        "respuestaCorrecta": 0
+        "respuestaCorrecta": 3
       },
       {
         "id": 6,
@@ -1069,7 +1069,7 @@
           "El panorama competitivo es diferente pero la cadena de valor es igual",
           "Tanto panorama competitivo como cadena de valor son diferentes"
         ],
-        "respuestaCorrecta": 0
+        "respuestaCorrecta": 1
       },
       {
         "id": 11,
@@ -1168,7 +1168,7 @@
           "Reconfiguración",
           "Nicho de segmentación"
         ],
-        "respuestaCorrecta": 1
+        "respuestaCorrecta": 2
       },
       {
         "id": 20,
@@ -1178,7 +1178,7 @@
           "Estrategia de consolidación",
           "Estrategia de redefinición"
         ],
-        "respuestaCorrecta": 2
+        "respuestaCorrecta": 0
       },
       {
         "id": 21,
@@ -1233,7 +1233,7 @@
           "El panorama competitivo es diferente pero la cadena de valor es igual",
           "Tanto panorama competitivo como cadena de valor son diferentes."
         ],
-        "respuestaCorrecta": 3
+        "respuestaCorrecta": 1
       },
       {
         "id": 26,
@@ -1264,7 +1264,7 @@
           "De consolidación de una industria fragmentada",
           "De minimización de los efectos negativos de un sector fragmentado"
         ],
-        "respuestaCorrecta": 1
+        "respuestaCorrecta": 2
       },
       {
         "id": 29,
@@ -1306,7 +1306,7 @@
           "Bajas barreras de salida",
           "Sectores maduros"
         ],
-        "respuestaCorrecta": 1
+        "respuestaCorrecta": 0
       },
       {
         "id": 33,
@@ -1326,7 +1326,7 @@
           "Cambios en la calidad o en el coste de los insumos",
           "El elevado grado de compromiso del líder en el sector"
         ],
-        "respuestaCorrecta": 1
+        "respuestaCorrecta": 2
       },
       {
         "id": 35,
@@ -1336,7 +1336,7 @@
           "La estrategia de reconfiguración",
           "La estrategia horizontal"
         ],
-        "respuestaCorrecta": 0
+        "respuestaCorrecta": 1
       },
       {
         "id": 36,

@@ -13,7 +13,7 @@ export default function NotFound() {
       <div className="mx-auto flex w-full max-w-2xl flex-col items-center text-center">
        
 
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-chart-5">
           Error 404
         </p>
         <h1 className="max-w-xl text-balance text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
