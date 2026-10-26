@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 export function useQuizState(questions: any[]) {
   const [current, setCurrent] = useState(0)
@@ -18,6 +18,14 @@ export function useQuizState(questions: any[]) {
       setCorrectAnswers((score) => score + 1)
     }
   }
+
+  useEffect(() => {
+    setCurrent(0)
+    setSelected(null)
+    setCorrectAnswers(0)
+    setFinished(false)
+  }, [questions])
+
 
   const nextQuestion = () => {
     if (current === questions.length - 1) {
