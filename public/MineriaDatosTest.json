@@ -1,0 +1,610 @@
+{
+  "Minería de Datos": {
+    
+    "Tema 3": [
+      {
+        "id": 1,
+        "enunciado": "¿Cuál es uno de los objetivos principales de la etapa de evaluación en el proceso KDD?",
+        "opciones": [
+          "Contrastar la precisión y fidelidad del modelo obtenido, así como su interpretabilidad.",
+          "Agrupar instancias similares sin etiquetas previas de clase.",
+          "Calcular un valor numérico continuo basado exclusivamente en variables independientes."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 2,
+        "enunciado": "¿En qué consiste la validación simple (Holdout) de un modelo?",
+        "opciones": [
+          "Dividir los datos disponibles aleatoriamente en dos subconjuntos: entrenamiento y prueba (ej. 70/30).",
+          "Dividir el conjunto de datos en k subconjuntos iguales alternando su uso de forma iterativa.",
+          "Entrenar y probar el modelo utilizando exactamente el mismo conjunto de datos histórico."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 3,
+        "enunciado": "¿Qué problema metodológico presenta la validación simple según el tema?",
+        "opciones": [
+          "Es crítica debido a la dependencia de la aleatoriedad en la separación de los subconjuntos.",
+          "Consume siempre más recursos computacionales que cualquier otro método.",
+          "Impide por completo el cálculo de la matriz de confusión."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 4,
+        "enunciado": "¿Cómo funciona la validación cruzada de orden k (k-fold cross-validation)?",
+        "opciones": [
+          "Se divide el dataset en k subconjuntos (folds), usando uno para test y los restantes (k-1) para training en k iteraciones.",
+          "Se entrena el modelo una sola vez utilizando el 10% de los datos y se repite el test 100 veces.",
+          "Se eliminan los datos de entrenamiento para evaluar únicamente el conjunto de prueba."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 5,
+        "enunciado": "¿Cómo se calcula el error final en entrenamiento y prueba al aplicar validación cruzada de orden k?",
+        "opciones": [
+          "Como la media aritmética de los k errores calculados en cada iteración.",
+          "Sumando todos los errores de las iteraciones sin promediar.",
+          "Multiplicando el error de la última iteración por el número total de muestras."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 6,
+        "enunciado": "¿Qué fenómeno se produce cuando un modelo se ajusta en exceso al conjunto de entrenamiento memorizando el ruido?",
+        "opciones": [
+          "Sobreajuste (overfitting)",
+          "Subajuste (underfitting)",
+          "Homocedasticidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 7,
+        "enunciado": "¿Qué mide la precisión (fidelidad) como criterio de evaluación de un modelo?",
+        "opciones": [
+          "La corrección de sus respuestas frente a los datos esperados.",
+          "La velocidad exacta de ejecución en segundos del algoritmo.",
+          "La cantidad de memoria RAM consumida durante el despliegue."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 8,
+        "enunciado": "¿Cuál de las siguientes métricas se emplea habitualmente para evaluar la precisión en problemas de Regresión?",
+        "opciones": [
+          "MSE (Mean Squared Error)",
+          "Accuracy (Exactitud)",
+          "Recall (Sensibilidad)"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 9,
+        "enunciado": "¿Cuál es una desventaja principal del MSE frente a otras métricas de regresión?",
+        "opciones": [
+          "Amplifica mucho el error cometido en algunas instancias aisladas (como el ruido), haciendo parecer al modelo peor de lo que es en general.",
+          "Es una medida puramente lineal que pondera todas las diferencias por igual.",
+          "Solo puede tomar valores negativos entre -1 y 0."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 10,
+        "enunciado": "¿Cómo se define el RMSE (Root Mean Squared Error)?",
+        "opciones": [
+          "Como la raíz cuadrada del MSE.",
+          "Como el logaritmo neperiano del MAE.",
+          "Como la diferencia absoluta entre el valor máximo y mínimo."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 11,
+        "enunciado": "¿Qué ventaja principal ofrece el MAE (Error Absoluto Medio) en comparación con el MSE?",
+        "opciones": [
+          "Es una medida lineal donde todas las diferencias se ponderan por igual, siendo menos sensible a valores atípicos.",
+          "Amplifica exponencialmente cualquier error pequeño de predicción.",
+          "Permite calcular directamente la matriz de confusión multiclase."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 12,
+        "enunciado": "En una matriz de confusión binaria, ¿qué representan los Verdaderos Positivos (TP)?",
+        "opciones": [
+          "Instancias que se han predicho como positivas y realmente son positivas.",
+          "Instancias negativas que se han predicho como positivas por error.",
+          "Instancias positivas que el modelo ha clasificado erróneamente como negativas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 13,
+        "enunciado": "¿Qué representa un Falso Negativo (FN) en un modelo de clasificación?",
+        "opciones": [
+          "Un caso que es positivo real pero el modelo lo ha predicho erróneamente como negativo.",
+          "Un caso negativo real predicho correctamente como negativo.",
+          "Un acierto absoluto en la clase mayoritaria."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 14,
+        "enunciado": "¿Qué mide la métrica Accuracy (Exactitud) en clasificación?",
+        "opciones": [
+          "La proporción de elementos clasificados correctamente sobre el total.",
+          "Únicamente la tasa de falsos positivos frente a verdaderos positivos.",
+          "El error porcentual absoluto medio de las predicciones."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 15,
+        "enunciado": "¿Por qué la Accuracy puede resultar engañosa en conjuntos de datos con clases muy desbalanceadas?",
+        "opciones": [
+          "Porque un modelo simplista que siempre predice la clase mayoritaria obtiene una alta accuracy pero falla en la minoritaria.",
+          "Porque siempre arroja un valor fijo de 0.5 independientemente del modelo.",
+          "Porque requiere obligatoriamente el uso de redes neuronales profundas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 16,
+        "enunciado": "¿Qué mide el Recall (Sensibilidad o TPR)?",
+        "opciones": [
+          "La proporción de positivos reales que han sido predichos correctamente como positivos.",
+          "La proporción de clasificaciones positivas del modelo que son realmente acertadas.",
+          "La cantidad total de falsos positivos en el conjunto de prueba."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 17,
+        "enunciado": "¿Qué mide la Precision (Precisión)?",
+        "opciones": [
+          "La proporción de predicciones positivas del modelo que son realmente positivas.",
+          "La capacidad de detectar correctamente todos los casos positivos existentes.",
+          "La exactitud global del modelo de regresión lineal."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 18,
+        "enunciado": "¿Qué ocurre al reducir el umbral de decisión en un clasificador probabilístico?",
+        "opciones": [
+          "Aumenta el Recall (captura más positivos), pero pueden aumentar también los Falsos Positivos.",
+          "Disminuyen simultáneamente todos los tipos de errores a cero absoluto.",
+          "Aumenta estrictamente la Precision y se reducen los verdaderos positivos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 19,
+        "enunciado": "En un problema de diagnóstico médico (como la detección de cáncer), ¿qué error es más crítico y qué métrica se debe priorizar?",
+        "opciones": [
+          "El Falso Negativo (no detectar la enfermedad); se prioriza el Recall.",
+          "El Falso Positivo (dar una falsa alarma); se prioriza la Precision.",
+          "Ningún error es importante; se prioriza exclusivamente el Accuracy."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 20,
+        "enunciado": "En un filtro de spam para correos electrónicos, ¿qué error es más perjudicial y qué métrica se prioriza?",
+        "opciones": [
+          "Marcar un correo legítimo como spam (Falso Positivo); se prioriza la Precision.",
+          "Dejar pasar spam a la bandeja de entrada principal; se prioriza el Recall.",
+          "Ninguno de los errores afecta al usuario final."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 21,
+        "enunciado": "¿Qué combina la métrica F1-Score?",
+        "opciones": [
+          "La media armónica entre Precision y Recall, buscando un equilibrio entre ambas.",
+          "La media aritmética entre el MSE y el RMSE en regresión.",
+          "La suma total de Verdaderos Positivos y Verdaderos Negativos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 22,
+        "enunciado": "¿En qué situaciones es especialmente útil el uso del F1-Score?",
+        "opciones": [
+          "En particular para datos con clases no balanceadas donde ambos tipos de errores (FPs y FNs) son relevantes.",
+          "Únicamente cuando el dataset es simétrico y tiene una sola clase numérica.",
+          "Cuando se busca maximizar de forma absoluta los Falsos Positivos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 23,
+        "enunciado": "¿Qué precaución se debe tener al evaluar modelos que emplean algoritmos probabilísticos?",
+        "opciones": [
+          "Deben emplearse diferentes semillas para la función generadora de números aleatorios combinadas con la validación cruzada.",
+          "Se debe fijar siempre una única semilla estática para evitar cualquier validación cruzada.",
+          "No es necesario realizar ninguna validación adicional."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 24,
+        "enunciado": "¿Qué evalúa la interpretabilidad de un modelo de minería de datos?",
+        "opciones": [
+          "La facilidad con la que un humano puede comprender el conocimiento aprendido y cómo el modelo toma sus decisiones.",
+          "La cantidad de megabytes de espacio en disco que ocupa el archivo compilado.",
+          "La velocidad máxima de procesamiento en arquitecturas de GPU."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 25,
+        "enunciado": "¿Cuál de los siguientes criterios NO es un objetivo principal en la evaluación general de modelos de minería de datos?",
+        "opciones": [
+          "El color de la paleta gráfica utilizada para mostrar los resultados en pantalla.",
+          "La precisión o fidelidad del modelo.",
+          "La robustez ante valores ausentes o ruido en los datos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 26,
+        "enunciado": "En la detección de fraude en pagos con tarjeta bancaria, ¿qué métrica se suele priorizar y por qué?",
+        "opciones": [
+          "El Recall, ya que dejar pasar un fraude real es más costoso y peligroso que revisar falsas alarmas.",
+          "La Precision absoluta, para no molestar jamás al cliente con una verificación.",
+          "El Accuracy global, ignorando por completo la clase minoritaria de fraude."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 27,
+        "enunciado": "¿Qué representan los valores ubicados en la diagonal principal de una matriz de confusión?",
+        "opciones": [
+          "Las instancias clasificadas correctamente por el modelo.",
+          "Las instancias clasificadas de forma errónea.",
+          "El total de registros analizados en el conjunto de entrenamiento."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 28,
+        "enunciado": "En la detección de defectos en una línea de producción de piezas aeronáuticas, ¿por qué se prioriza el Recall?",
+        "opciones": [
+          "Porque un defecto no detectado (falso negativo) puede causar un accidente fatal.",
+          "Porque las falsas alarmas paralizan permanentemente la fábrica sin excepción.",
+          "Porque el dataset carece totalmente de clases desbalanceadas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 29,
+        "enunciado": "¿Qué evalúa un clasificador de opiniones (reseñas positivas/negativas) cuando utiliza preferentemente el F1-Score?",
+        "opciones": [
+          "Un rendimiento equilibrado donde se busca un compromiso adecuado entre precisión y exhaustividad sin sesgos extremos.",
+          "La capacidad exclusiva de detectar opiniones neutras con un 100% de precisión.",
+          "El error cuadrático medio de las valoraciones numéricas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 30,
+        "enunciado": "Según la metodología CRISP-DM revisada en el tema, ¿en qué fase se sitúa la tarea de contrastar la precisión del modelo?",
+        "opciones": [
+          "En la fase de Evaluación, posterior al Modelado.",
+          "En la fase inicial de Comprensión del negocio.",
+          "En la fase final de Despliegue."
+        ],
+        "respuestaCorrecta": 0
+      }
+    ]
+    ,
+    "Tema 4": [
+      {
+        "id": 1,
+        "enunciado": "¿Cuál es el objetivo principal de los modelos de clasificación en minería de datos?",
+        "opciones": [
+          "Predecir la categoría o clase a la que pertenece un objeto no visto anteriormente en función de sus atributos.",
+          "Agrupar instancias similares sin etiquetas previas de clase.",
+          "Calcular un valor numérico continuo basado en variables independientes."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 2,
+        "enunciado": "¿Cómo se denominan los datos históricos de los que se conoce previamente su clase en el aprendizaje supervisado?",
+        "opciones": [
+          "Conjunto de prueba (Test Set)",
+          "Conjunto de entrenamiento (Training Set)",
+          "Conjunto de validación cruzada"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 3,
+        "enunciado": "En la clasificación binaria, ¿cuántas clases o categorías posibles existen?",
+        "opciones": [
+          "Exactamente tres clases",
+          "Más de dos clases",
+          "Dos clases posibles"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 4,
+        "enunciado": "¿Qué tipo de problema de clasificación se presenta cuando cada instancia puede pertenecer a más de una clase a la vez?",
+        "opciones": [
+          "Clasificación multi-etiqueta",
+          "Clasificación binaria",
+          "Clasificación multi-clase"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 5,
+        "enunciado": "¿Cuál de los siguientes es un reto clásico en los problemas de clasificación mencionado en el tema?",
+        "opciones": [
+          "El desequilibrio de clases, el ruido en los datos y el sobreajuste.",
+          "La escasez absoluta de memoria RAM en cualquier ordenador.",
+          "La obligatoriedad de usar exclusivamente variables de texto."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 6,
+        "enunciado": "¿Qué ocurre si un modelo de árbol de decisión se hace demasiado complejo y memoriza los datos de entrenamiento?",
+        "opciones": [
+          "Se produce sobreajuste (overfitting) y generaliza mal ante nuevas instancias.",
+          "Mejora automáticamente su precisión en el conjunto de prueba de forma indefinida.",
+          "Se transforma en un modelo de aprendizaje no supervisado."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 7,
+        "enunciado": "En los árboles de decisión, ¿qué mide la Entropía ($H(S)$) de un conjunto de ejemplos $S$?",
+        "opciones": [
+          "El número total de filas o instancias del dataset.",
+          "La medida de impureza, incertidumbre o mezcla de clases en $S$.",
+          "La velocidad exacta de ejecución del algoritmo en segundos."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 8,
+        "enunciado": "Si un conjunto de datos es completamente homogéneo y puro (todos pertenecen a la misma clase), su Entropía vale:",
+        "opciones": [
+          "1",
+          "0.5",
+          "0"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 9,
+        "enunciado": "¿Qué métrica utiliza el algoritmo ID3 para elegir el mejor atributo en cada nodo?",
+        "opciones": [
+          "Ganancia de Información (Information Gain)",
+          "Error Cuadrático Medio (MSE)",
+          "Coeficiente de correlación de Pearson"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 10,
+        "enunciado": "¿Cuál es una de las principales limitaciones del algoritmo ID3 clásico?",
+        "opciones": [
+          "Que solo funciona para variables discretas y es sensible al ruido.",
+          "Que es un modelo de ensemble basado en bagging profundo.",
+          "Que requiere obligatoriamente procesadores gráficos (GPU) para ejecutarse."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 11,
+        "enunciado": "¿Qué criterio de impureza utiliza principalmente el algoritmo CART en sus árboles de clasificación?",
+        "opciones": [
+          "La Impureza de Gini",
+          "La ganancia de información normalizada",
+          "El ratio de asimetría"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 12,
+        "enunciado": "¿Qué mejora introdujo el algoritmo C4.5 respecto a ID3?",
+        "opciones": [
+          "El manejo de variables continuas, valores ausentes y el uso del Índice de Ganancia de Información Normalizado.",
+          "La eliminación completa de los árboles de decisión para usar redes neuronales profundas.",
+          "La prohibición de usar poda en el árbol."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 13,
+        "enunciado": "¿Qué evita el 'Split Information' utilizado en el índice de ganancia de información normalizado de C4.5?",
+        "opciones": [
+          "Que se prefieran indeseablemente atributos con muchos valores distintos (como un identificador único).",
+          "Que el árbol crezca con una profundidad menor a dos niveles.",
+          "Que aparezcan valores numéricos decimales en las hojas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 14,
+        "enunciado": "¿Qué es Random Forest?",
+        "opciones": [
+          "Un método de ensemble que combina múltiples árboles de decisión entrenados mediante bagging y subespacios aleatorios de atributos.",
+          "Un algoritmo de agrupamiento no supervisado basado en partición k-medias.",
+          "Una técnica de regresión lineal simple con una sola variable."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 15,
+        "enunciado": "En la técnica de Bagging aplicada en ensembles:",
+        "opciones": [
+          "Se crean subconjuntos de datos mediante muestreo con reemplazo (bootstrap) y los modelos se entrenan en paralelo.",
+          "Cada modelo aprende secuencialmente corrigiendo los errores o residuos del modelo anterior.",
+          "Se utiliza un único árbol de decisión sin límite de profundidad."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 16,
+        "enunciado": "En Random Forest, ¿qué ventaja aporta seleccionar un subconjunto aleatorio de atributos en cada nodo?",
+        "opciones": [
+          "Aumenta la diversidad entre los árboles del bosque, reduciendo la correlación entre ellos.",
+          "Disminuye el número total de muestras de entrenamiento a cero.",
+          "Garantiza que todos los árboles sean exactamente iguales."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 17,
+        "enunciado": "¿Qué evalúa el error OOB (Out-Of-Bag) en Random Forest?",
+        "opciones": [
+          "El rendimiento del modelo utilizando las muestras que quedaron fuera de la muestra bootstrap de cada árbol, sin necesidad de conjunto de prueba.",
+          "El tiempo exacto de compilación en milisegundos.",
+          "La cantidad de memoria RAM ocupada por los gráficos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 18,
+        "enunciado": "¿Cómo funciona fundamentalmente la estrategia de Boosting?",
+        "opciones": [
+          "Los modelos se entrenan de forma secuencial, donde cada nuevo modelo corrige los errores (residuos) de los anteriores.",
+          "Todos los modelos se entrenan de manera completamente independiente y en paralelo usando votación por mayoría simple.",
+          "Se eliminan todos los árboles de decisión y se sustituyen por reglas estáticas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 19,
+        "enunciado": "¿Qué es XGBoost (Extreme Gradient Boosting)?",
+        "opciones": [
+          "Una implementación optimizada y mejorada del algoritmo Gradient Boosting con soporte para procesamiento en paralelo y regularización.",
+          "Un algoritmo clásico de redes neuronales de la década de 1950.",
+          "Una herramienta exclusiva para visualizar gráficos de dispersión bidimensionales."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 20,
+        "enunciado": "¿Qué característica diferencial clave introduce LightGBM frente a otros algoritmos de boosting?",
+        "opciones": [
+          "Un crecimiento del árbol basado en hojas (leaf-wise) en lugar de por niveles, y el uso de histogramas para agilizar las divisiones.",
+          "El uso obligatorio de bases de datos relacionales SQL para almacenar los nodos.",
+          "La incapacidad total para manejar variables categóricas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 21,
+        "enunciado": "En la evaluación de clasificadores, ¿qué representa el Recall (Sensibilidad o TPR)?",
+        "opciones": [
+          "La proporción de verdaderos positivos detectados correctamente frente al total de positivos reales.",
+          "El porcentaje total de aciertos globales del modelo (Accuracy).",
+          "La cantidad de falsos positivos divididos por el número de instancias negativas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 22,
+        "enunciado": "En un problema de diagnóstico médico (como Breast Cancer), ¿por qué suele priorizarse un alto valor de Recall (sensibilidad)?",
+        "opciones": [
+          "Para evitar en la medida de lo posible los falsos negativos (no dejar escapar tumores malignos).",
+          "Porque los falsos positivos son el único error crítico en medicina.",
+          "Para reducir el tiempo de entrenamiento a menos de un segundo."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 23,
+        "enunciado": "¿Qué representa el área bajo la curva ROC (AUC)?",
+        "opciones": [
+          "La capacidad discriminativa global del clasificador en diferentes umbrales de decisión.",
+          "El tamaño en megabytes del archivo del modelo entrenado.",
+          "El porcentaje exacto de ruido presente en el conjunto de entrenamiento."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 24,
+        "enunciado": "¿Qué son los enfoques OvR (One-vs-Rest) y OvO (One-vs-One)?",
+        "opciones": [
+          "Estrategias para afrontar y evaluar problemas de clasificación multi-clase.",
+          "Métodos exclusivos para la limpieza de valores ausentes en minería de datos.",
+          "Técnicas de compresión de imágenes sin pérdida."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 25,
+        "enunciado": "¿Cuál de las siguientes ventajas es característica de los árboles de decisión?",
+        "opciones": [
+          "Alta interpretabilidad (fáciles de comprender y visualizar) y no necesitan escalado de variables.",
+          "Requieren obligatoriamente normalización matemática previa de todas las columnas.",
+          "Son incapaces de manejar datos categóricos."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 26,
+        "enunciado": "En el contexto de la metodología CRISP-DM, ¿en qué fase se construyen y optimizan los modelos de clasificación?",
+        "opciones": [
+          "En la fase de Modelado",
+          "En la fase de Comprensión del negocio",
+          "En la fase exclusiva de Despliegue final"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 27,
+        "enunciado": "¿Qué ventaja principal ofrece Random Forest frente a un único árbol de decisión sin restricciones?",
+        "opciones": [
+          "Gran resistencia al sobreajuste (overfitting) y mayor estabilidad y precisión predictiva.",
+          "Una reducción del 100% en el tiempo de cómputo necesario para entrenar.",
+          "La eliminación de la necesidad de tener clases etiquetadas."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 28,
+        "enunciado": "Si disponemos de un dataset masivo con 1.000.000 de registros y variables mixtas (numéricas y categóricas), ¿qué algoritmo de los estudiados destaca por su extrema velocidad y eficiencia de memoria?",
+        "opciones": [
+          "LightGBM",
+          "ID3 clásico",
+          "Un árbol de decisión simple sin poda"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 29,
+        "enunciado": "¿Qué mide la matriz de confusión en la fase de validación de un clasificador?",
+        "opciones": [
+          "El cruce entre las clases reales y las clases predichas por el modelo para ver aciertos y errores.",
+          "La correlación lineal entre las variables independientes del dataset.",
+          "El consumo de CPU y memoria RAM durante el preprocesamiento."
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 30,
+        "enunciado": "En los algoritmos de Gradient Boosting, ¿qué función cumple el parámetro learning_rate (tasa de aprendizaje)?",
+        "opciones": [
+          "Ponderar y controlar la contribución de cada nuevo árbol para evitar que el modelo sobreajuste demasiado rápido.",
+          "Determinar exactamente el número de filas del conjunto de prueba.",
+          "Establecer el color de visualización del árbol de decisión."
+        ],
+        "respuestaCorrecta": 0
+      }
+    ]
+  }
+}
