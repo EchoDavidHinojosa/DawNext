@@ -1,0 +1,321 @@
+[
+  {
+    "name": "Minería de Datos",
+    "topics": [
+
+        {
+        "id": "mineria-datos-t3",
+        "title": "Tema 3: Evaluación de los Modelos",
+        "cards": [
+          {
+            "id": 1,
+            "pregunta": "¿Qué dos objetivos principales persigue la validación y evaluación de un modelo en el proceso de KDD?",
+            "respuesta": "Contrastar la precisión (fidelidad) del modelo, detectar si el nuevo conocimiento es original u útil, y comprobar si el modelo es interpretable."
+          },
+          {
+            "id": 2,
+            "pregunta": "¿Qué opciones se pueden tomar tras finalizar la fase de evaluación de un modelo?",
+            "respuesta": "Volver atrás en las etapas de KDD para modificar decisiones previas, o bien dar por finalizado el trabajo si se alcanza la precisión requerida para presentar resultados y tomar decisiones."
+          },
+          {
+            "id": 3,
+            "pregunta": "¿En qué consiste el subconjunto de prueba (test) frente al de entrenamiento (training)?",
+            "respuesta": "El subconjunto de entrenamiento se usa para aprender el modelo, mientras que el de prueba se emplea para valorar su capacidad de generalización ante datos no vistos."
+          },
+          {
+            "id": 4,
+            "pregunta": "¿Qué problemas derivados del nivel de ajuste se pueden presentar al entrenar un modelo?",
+            "respuesta": "El sobreajuste (overfitting) y el subajuste (underfitting)."
+          },
+          {
+            "id": 5,
+            "pregunta": "¿En qué consiste la validación simple (holdout)?",
+            "respuesta": "En dividir los datos aleatoriamente en dos subconjuntos independientes, por ejemplo, proporciones 70% para entrenamiento y 30% para prueba."
+          },
+          {
+            "id": 6,
+            "pregunta": "¿Cuál es la principal crítica de la validación simple?",
+            "respuesta": "Que los resultados dependen fuertemente de la aleatoriedad concreta de la partición realizada, pudiendo arrojar métricas diferentes con otra selección."
+          },
+          {
+            "id": 7,
+            "pregunta": "¿Cómo funciona la validación cruzada de orden k (k-fold cross-validation)?",
+            "respuesta": "Se divide el dataset en k subconjuntos (folds); se realizan k iteraciones usando en cada una un fold diferente para test y los k-1 restantes para training, promediando finalmente los errores."
+          },
+          {
+            "id": 8,
+            "pregunta": "¿Por qué se deben emplear diferentes semillas al evaluar algoritmos probabilísticos combinados con validación cruzada?",
+            "respuesta": "Porque los algoritmos probabilísticos toman decisiones internas aleatorias; usar distintas semillas multiplica los experimentos para garantizar la robustez estadística de la evaluación."
+          },
+          {
+            "id": 9,
+            "pregunta": "¿Cuáles son los cuatro criterios más comunes para evaluar la calidad de un modelo tras obtenerlo?",
+            "respuesta": "Precisión (fidelidad), interpretabilidad, robustez (ante ruido o valores ausentes) y eficiencia computacional (recursos de tiempo y memoria)."
+          },
+          {
+            "id": 10,
+            "pregunta": "¿Qué métricas se suelen emplear comúnmente para evaluar modelos de regresión?",
+            "respuesta": "Medidas basadas en errores como el Error Cuadrático Medio (MSE), la raíz del error cuadrático medio (RMSE) y el error absoluto medio (MAE)."
+          },
+          {
+            "id": 11,
+            "pregunta": "¿Qué gran desventaja presenta el Error Cuadrático Medio (MSE) en regresión?",
+            "respuesta": "Tiene la desventaja de amplificar considerablemente los errores cometidos en algunas instancias aisladas (que pueden ser ruido), haciendo que el modelo parezca peor de lo que es."
+          },
+          {
+            "id": 12,
+            "pregunta": "¿Qué diferencia fundamental de comportamiento tiene el MAE (Error Absoluto Medio) frente al MSE?",
+            "respuesta": "El MAE es una medida lineal donde todas las diferencias se ponderan por igual, lo que lo hace menos sensible a valores atípicos que el MSE."
+          },
+          {
+            "id": 13,
+            "pregunta": "¿Qué es una matriz de confusión en clasificación?",
+            "respuesta": "Una tabla de rendimiento con cuatro valores fundamentales que muestra los aciertos y errores cometidos por el modelo al clasificar las instancias."
+          },
+          {
+            "id": 14,
+            "pregunta": "¿Qué significan las siglas TP y TN en una matriz de confusión binaria?",
+            "respuesta": "TP (True Positive): casos positivos predichos correctamente como positivos; TN (True Negative): casos negativos predichos correctamente como negativos."
+          },
+          {
+            "id": 15,
+            "pregunta": "¿Qué representan los Falsos Positivos (FP) y Falsos Negativos (FN)?",
+            "respuesta": "FP: se predijo positivo pero en realidad era falso (alarma falsa); FN: se predijo negativo pero en realidad era verdadero (omisión de un caso real)."
+          },
+          {
+            "id": 16,
+            "pregunta": "¿Por qué una métrica de precisión genérica (Accuracy) puede resultar engañosa con conjuntos de datos desbalanceados?",
+            "respuesta": "Porque si el modelo siempre predice la clase mayoritaria, obtendrá un Accuracy elevado (ej. 97%), pero fallará por completo en la clase minoritaria sin detectarla."
+          },
+          {
+            "id": 17,
+            "pregunta": "¿Qué mide exactamente la métrica Recall (Sensibilidad o TPR)?",
+            "respuesta": "La proporción de positivos reales que fueron predichos correctamente como positivos por el modelo."
+          },
+          {
+            "id": 18,
+            "pregunta": "¿Qué mide la métrica Precision en clasificación?",
+            "respuesta": "La proporción de predicciones positivas del modelo que son realmente positivas (mide la fiabilidad de las predicciones positivas)."
+          },
+          {
+            "id": 19,
+            "pregunta": "En términos generales, ¿cómo afecta modificar el umbral de decisión en un clasificador respecto a Precision y Recall?",
+            "respuesta": "Al reducir el umbral se captura más positivos aumentando el Recall (pero suben los FPs); al aumentarlo se vuelve más estricto mejorando la Precision (pero pueden aumentar los FNs)."
+          },
+          {
+            "id": 20,
+            "pregunta": "¿En qué contextos de aplicación se debe priorizar el uso de Recall frente a Precision?",
+            "respuesta": "En aquellos donde no detectar un positivo tiene consecuencias críticas o fatales, como en diagnósticos médicos (cáncer) o detección de fraude."
+          },
+          {
+            "id": 21,
+            "pregunta": "¿En qué contextos se debe priorizar la métrica Precision?",
+            "respuesta": "Cuando un falso positivo es costoso o molesto, como en filtros de correo electrónico, donde marcar un mensaje legítimo como spam (FP) es muy indeseado."
+          },
+          {
+            "id": 22,
+            "pregunta": "¿Qué es el F1 Score y cuándo se recomienda su uso?",
+            "respuesta": "Es la media armónica entre Precision y Recall; se recomienda para buscar un equilibrio entre ambos y particularmente al trabajar con clases no balanceadas."
+          },
+          {
+            "id": 23,
+            "pregunta": "¿Qué mide la métrica de cohesión y separación en los modelos de Clustering (Agrupamiento)?",
+            "respuesta": "Mide cuán compactos son los elementos dentro de un mismo grupo (cohesión) y cuán alejados están los diferentes grupos entre sí (separación)."
+          },
+          {
+            "id": 24,
+            "pregunta": "¿Qué métricas específicas se emplean tradicionalmente en el ámbito de las Reglas de Asociación?",
+            "respuesta": "Medidas como la cobertura (support), la confianza (confidence) y el interés."
+          },
+          {
+            "id": 25,
+            "pregunta": "¿Qué indica el RMSE (Root Mean Square Error) frente al MSE?",
+            "respuesta": "El RMSE es la raíz cuadrada del MSE, utilizándose para reescalar los valores del error y mantener las mismas unidades que la variable original."
+          },
+          {
+            "id": 26,
+            "pregunta": "¿Qué fenómeno indica que un modelo de árbol de decisión tiene una profundidad excesiva (ej. max_depth > 7)?",
+            "respuesta": "Sobreajuste (overfitting), donde acierta al 100% en entrenamiento pero decae su rendimiento de generalización en prueba."
+          },
+          {
+            "id": 27,
+            "pregunta": "¿Por qué en un problema de detección de defectos en piezas de aviones es preferible maximizar el Recall?",
+            "respuesta": "Porque un falso negativo (un defecto no detectado) puede provocar un accidente grave, por lo que no se puede permitir pasar por alto casos positivos reales."
+          },
+          {
+            "id": 28,
+            "pregunta": "¿Qué se busca comprobar al evaluar la interpretabilidad o explicabilidad de un modelo?",
+            "respuesta": "La facilidad con la que un ser humano puede comprender el conocimiento aprendido por el modelo y la lógica detrás de sus decisiones."
+          },
+          {
+            "id": 29,
+            "pregunta": "¿Qué representa la diagonal principal en una matriz de confusión?",
+            "respuesta": "Los aciertos del modelo, es decir, las instancias que han sido clasificadas correctamente en sus respectivas clases."
+          },
+          {
+            "id": 30,
+            "pregunta": "En una validación cruzada de orden 4 (4-fold), ¿cómo se estructuran los datos en cada una de las 4 iteraciones?",
+            "respuesta": "Se utiliza 1 subconjunto (fold) para el conjunto de prueba (test) y los 3 subconjuntos restantes se combinan para constituir el conjunto de entrenamiento (training)."
+          }
+        ]
+      }
+        ,   
+      {
+        "id": "mineria-datos-t4",
+        "title": "Tema 4: Clasificación",
+        "cards": [
+          {
+            "id": 1,
+            "pregunta": "¿Cuál es el objetivo principal de los modelos de clasificación en Minería de Datos?",
+            "respuesta": "Predecir la categoría o clase a la que pertenece un objeto o instancia no vista anteriormente, en función de sus características, empleando un modelo aprendido con datos históricos."
+          },
+          {
+            "id": 2,
+            "pregunta": "¿Qué tipo de aprendizaje se utiliza cuando se conocen previamente las clases de los datos históricos (conjunto de entrenamiento)?",
+            "respuesta": "Aprendizaje supervisado."
+          },
+          {
+            "id": 3,
+            "pregunta": "¿Cuáles son las tres etapas principales en el proceso de un modelo de clasificación?",
+            "respuesta": "Fase de entrenamiento (construcción del modelo), fase de validación (medición de la exactitud con el conjunto de prueba) y fase de utilización o inferencia."
+          },
+          {
+            "id": 4,
+            "pregunta": "¿Qué diferencia existe entre la clasificación binaria y la clasificación multi-clase?",
+            "respuesta": "La clasificación binaria contempla exactamente dos clases posibles (p. ej., spam o no spam), mientras que la clasificación multi-clase maneja más de dos clases posibles."
+          },
+          {
+            "id": 5,
+            "pregunta": "¿Qué es la clasificación multi-etiqueta?",
+            "respuesta": "Un tipo de problema donde cada instancia puede pertenecer a más de una clase o etiqueta a la vez (por ejemplo, un paciente que puede ser diabético e hipertenso simultáneamente)."
+          },
+          {
+            "id": 6,
+            "pregunta": "¿Qué es el sobreajuste (overfitting) en clasificación?",
+            "respuesta": "Ocurre cuando un modelo es demasiado complejo y se ajusta tanto a los datos de entrenamiento que memoriza el ruido, perdiendo capacidad de generalizar correctamente a nuevas instancias."
+          },
+          {
+            "id": 7,
+            "pregunta": "¿Qué problema provoca el desequilibrio de clases en los conjuntos de datos?",
+            "respuesta": "Que las clases no estén igualmente representadas (p. ej., muy pocos casos de fraude frente a muchos legítimos), lo que dificulta el entrenamiento de modelos precisos y requiere vigilar métricas como el recall."
+          },
+          {
+            "id": 8,
+            "pregunta": "Menciona tres aplicaciones prácticas de los modelos de clasificación.",
+            "respuesta": "Detección de correo no deseado (spam), diagnóstico médico (detección de enfermedades) y detección de fraude en transacciones."
+          },
+          {
+            "id": 9,
+            "pregunta": "¿Qué es un árbol de decisión en el contexto de clasificación?",
+            "respuesta": "Un modelo en el que cada nodo representa una decisión sobre un atributo, cada rama conduce a un resultado o subárbol, y cada hoja representa una etiqueta de clase."
+          },
+          {
+            "id": 10,
+            "pregunta": "¿Cuáles son las principales ventajas de los árboles de decisión?",
+            "respuesta": "Proporcionan alta interpretabilidad, manejan datos numéricos y categóricos, no necesitan normalización y capturan eficazmente relaciones no lineales."
+          },
+          {
+            "id": 11,
+            "pregunta": "¿Qué mide la Entropía H(S) en un conjunto de ejemplos S?",
+            "respuesta": "Mide la impureza, incertidumbre o mezcla de clases en el conjunto; un valor de 0 indica total homogeneidad (pureza) y 1 indica máxima incertidumbre (clases totalmente balanceadas al 50%)."
+          },
+          {
+            "id": 12,
+            "pregunta": "¿Cómo define el algoritmo ID3 la elección del atributo para dividir un nodo?",
+            "respuesta": "Utiliza la Ganancia de Información (Gain), seleccionando el atributo que maximiza dicha ganancia (es decir, el que logra la mayor reducción de entropía)."
+          },
+          {
+            "id": 13,
+            "pregunta": "¿Qué limitación principal tiene el algoritmo ID3 respecto al tipo de variables?",
+            "respuesta": "Solo funciona originalmente con variables discretas, por lo que requiere un proceso previo de discretización si el dataset contiene variables continuas."
+          },
+          {
+            "id": 14,
+            "pregunta": "¿Qué medida de impureza utiliza por defecto el algoritmo CART para árboles de clasificación?",
+            "respuesta": "La Impureza de Gini."
+          },
+          {
+            "id": 15,
+            "pregunta": "¿Qué mejora fundamental introdujo el algoritmo C4.5 frente a ID3?",
+            "respuesta": "Permite manejar variables continuas y valores ausentes, incorpora un mecanismo de poda para evitar el sobreajuste y utiliza el Índice de Ganancia de Información Normalizado (Ratio de Ganancia)."
+          },
+          {
+            "id": 16,
+            "pregunta": "¿Por qué se utiliza el Índice de Ganancia de Información Normalizado en C4.5?",
+            "respuesta": "Para penalizar a aquellos atributos que tienen muchos valores distintos (como un identificador único), evitando que la métrica favorezca divisiones inútiles con muchos subconjuntos pequeños."
+          },
+          {
+            "id": 17,
+            "pregunta": "¿Qué es un método de ensemble (conjunto) en aprendizaje automático?",
+            "respuesta": "Una técnica basada en la 'sabiduría de las multitudes' que combina las predicciones de múltiples modelos individuales para lograr mayor precisión y reducir la varianza o el sesgo."
+          },
+          {
+            "id": 18,
+            "pregunta": "¿En qué consiste la técnica de Bagging (Bootstrap Aggregating)?",
+            "respuesta": "En crear múltiples subconjuntos de datos mediante muestreo aleatorio con reemplazo (bootstrap) para entrenar modelos independientes en paralelo, cuyas predicciones se combinan por votación o promedio."
+          },
+          {
+            "id": 19,
+            "pregunta": "¿Qué es Random Forest?",
+            "respuesta": "Un algoritmo de ensemble basado en bagging que entrena múltiples árboles de decisión en paralelo, introduciendo además una selección aleatoria de atributos candidatos en cada nodo para garantizar la diversidad."
+          },
+          {
+            "id": 20,
+            "pregunta": "¿Cuáles son los principales beneficios de utilizar Random Forest?",
+            "respuesta": "Gran resistencia al sobreajuste, alta eficiencia con conjuntos de datos masivos y alta dimensionalidad, baja sensibilidad a valores atípicos (outliers) y provisión de métricas de importancia de atributos."
+          },
+          {
+            "id": 21,
+            "pregunta": "¿Qué parámetros principales configuran el comportamiento de un Random Forest?",
+            "respuesta": "El número de árboles o estimadores (n_estimators), el número máximo de atributos elegibles por nodo (max_features) y la profundidad máxima del árbol (max_depth)."
+          },
+          {
+            "id": 22,
+            "pregunta": "¿En qué se diferencia fundamentalmente el enfoque de Boosting frente a Bagging?",
+            "respuesta": "Mientras que en Bagging los modelos se entrenan en paralelo de forma independiente, en Boosting los modelos se entrenan de manera secuencial, donde cada nuevo modelo se enfoca en corregir los errores o residuos del anterior."
+          },
+          {
+            "id": 23,
+            "pregunta": "¿Qué es Gradient Boosting?",
+            "respuesta": "Una técnica de ensemble secuencial que utiliza el descenso por gradiente para ajustar modelos iterativamente minimizando una función de pérdida (como MSE o Entropía)."
+          },
+          {
+            "id": 24,
+            "pregunta": "¿Qué mejoras principales aporta XGBoost (Extreme Gradient Boosting)?",
+            "respuesta": "Optimización avanzada del rendimiento mediante procesamiento en paralelo, uso eficiente de memoria, regularización para prevenir el sobreajuste, manejo mejorado de valores ausentes y soporte para GPU."
+          },
+          {
+            "id": 25,
+            "pregunta": "¿Qué caracteriza el crecimiento de los árboles en el algoritmo LightGBM?",
+            "respuesta": "Utiliza un crecimiento basado en hojas (leaf-wise growth) en lugar de un crecimiento por niveles, expandiendo la hoja que produce la mayor ganancia de información para lograr mayor precisión con menor consumo de memoria."
+          },
+          {
+            "id": 26,
+            "pregunta": "¿Cómo acelera LightGBM el cálculo de las divisiones en los atributos continuos?",
+            "respuesta": "Utiliza histogramas como aproximación, discretizando los valores continuos en intervalos (bins), lo que reduce drásticamente el uso de memoria y acelera el entrenamiento."
+          },
+          {
+            "id": 27,
+            "pregunta": "Entre los algoritmos revisados, ¿cuál destaca tradicionalmente por ofrecer una interpretabilidad 'Muy Alta'?",
+            "respuesta": "Los árboles de decisión clásicos (ID3, CART, C4.5)."
+          },
+          {
+            "id": 28,
+            "pregunta": "¿Qué modelo de clasificación suele ser altamente recomendado cuando se trabaja con datasets masivos mixtos (numéricos y categóricos) debido a su gran velocidad y eficiencia?",
+            "respuesta": "LightGBM."
+          },
+          {
+            "id": 29,
+            "pregunta": "¿Qué evalúa el error OOB (Out-of-Bag) en modelos basados en bagging como Random Forest?",
+            "respuesta": "Estima el rendimiento y la precisión del modelo utilizando las muestras que no fueron seleccionadas en el muestreo bootstrap de cada árbol, sin necesidad de un conjunto de prueba independiente."
+          },
+          {
+            "id": 30,
+            "pregunta": "¿Qué finalidad tiene la técnica de poda (pruning) en los árboles de decisión?",
+            "respuesta": "Simplificar el árbol eliminando ramas o subárboles con poca relevancia para evitar el sobreajuste y mejorar la capacidad de generalización del modelo."
+          }
+        ]
+      }
+    ]
+  }
+]

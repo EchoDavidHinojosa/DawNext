@@ -1,7 +1,7 @@
 import { Suspense } from 'react'
 import QuizTest from '@/components/QuizTest/QuizTest'
 
-const names = ["Planificacion.json", "Prueba2Asign.json", "EC.json"]//En un futo tengo que sustituir esto por una llamada a una api.
+const names = ["Planificacion.json", "MineriaDatosTest.json"]//En un futo tengo que sustituir esto por una llamada a una api.
 
 
 export default function Cuestionario() {
@@ -15,8 +15,6 @@ export default function Cuestionario() {
           Responde a todas las preguntas y recibe la corrección al instante cuando cometas un error.
         </p>
       </div>
-      
-      {}
       <Suspense fallback={<div>Cargando test...</div>}>
         <QuizTest fileNames={names} />
       </Suspense>
