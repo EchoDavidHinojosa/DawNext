@@ -23,7 +23,7 @@ export default async function  ListaUsers() {
             {users.map((user, index) => (
               <tr 
                 key={user.id} 
-                style={{ backgroundColor: index % 2 === 0 ? "#E9967A" : "#A9A9A9" }} // Colores diferentes entre fila par e impar
+                style={{ backgroundColor: index % 2 === 0 ? "" : "var(--chart-1)" }} // Colores diferentes entre fila par e impar
               >
                 <td className="border p-2">{user.id}</td>
                 <td className="border p-2">{user.name}</td>
