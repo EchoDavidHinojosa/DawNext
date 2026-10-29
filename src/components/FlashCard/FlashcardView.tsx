@@ -63,27 +63,55 @@ export default function FlashcardView({
           {/* Columna Izquierda: Tarjeta interactiva */}
           <div className="flex flex-col items-center">
             
+            {/* Contenedor con perspectiva 3D */}
             <div 
               onClick={handleFlip}
-              className={`w-full min-h-[240px] flex flex-col justify-between cursor-pointer rounded-2xl border-2 p-6 sm:p-8 text-center transition-all duration-300 shadow-sm ${
-                isFlipped 
-                  ? 'border-primary bg-primary/5 text-foreground' 
-                  : 'border-border bg-card hover:border-primary/50 text-foreground'
-              }`}
+              className="w-full min-h-[280px] cursor-pointer [perspective:1000px]"
             >
-              <div className="flex justify-between items-center w-full text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                <span>{isFlipped ? '💡 Respuesta (Reverso)' : '❓ Pregunta (Frente)'}</span>
-                <span className="flex items-center gap-1"><RotateCw className="size-3.5" /> Click para voltear</span>
-              </div>
+              <div className={`relative w-full h-full min-h-[280px] rounded-2xl transition-all duration-500 [transform-style:preserve-3d] shadow-sm ${
+                isFlipped ? '[transform:rotateY(180deg)]' : ''
+              }`}>
+                
+                {/* --- FRENTE DE LA TARJETA --- */}
+                <div className={`absolute inset-0 w-full h-full flex flex-col justify-between rounded-2xl border-2 p-6 sm:p-8 text-center [backface-visibility:hidden] ${
+                  isFlipped ? 'pointer-events-none' : 'border-border bg-card hover:border-primary/50 text-foreground'
+                }`}>
+                  <div className="flex justify-between items-center w-full text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                    <span>❓ Pregunta (Frente)</span>
+                    <span className="flex items-center gap-1"><RotateCw className="size-3.5" /> Click para voltear</span>
+                  </div>
 
-              <div className="my-8">
-                <p className="text-xl sm:text-2xl font-semibold leading-relaxed">
-                  {isFlipped ? card?.respuesta : card?.pregunta}
-                </p>
-              </div>
+                  <div className="my-8">
+                    <p className="text-xl sm:text-2xl font-semibold leading-relaxed">
+                      {card?.pregunta}
+                    </p>
+                  </div>
 
-              <div className="text-xs text-muted-foreground">
-                Haz clic en cualquier parte de la tarjeta para ver el {isFlipped ? 'frente' : 'reverso'}
+                  <div className="text-xs text-muted-foreground">
+                    Haz clic en cualquier parte de la tarjeta para ver el reverso
+                  </div>
+                </div>
+
+                {/* --- REVERSO DE LA TARJETA --- */}
+                <div className={`absolute inset-0 w-full h-full flex flex-col justify-between rounded-2xl border-2 p-6 sm:p-8 text-center [backface-visibility:hidden] [transform:rotateY(180deg)] ${
+                  !isFlipped ? 'pointer-events-none' : 'border-primary bg-primary/5 text-foreground'
+                }`}>
+                  <div className="flex justify-between items-center w-full text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                    <span>💡 Respuesta (Reverso)</span>
+                    <span className="flex items-center gap-1"><RotateCw className="size-3.5" /> Click para voltear</span>
+                  </div>
+
+                  <div className="my-8">
+                    <p className="text-xl sm:text-2xl font-semibold leading-relaxed">
+                      {card?.respuesta}
+                    </p>
+                  </div>
+
+                  <div className="text-xs text-muted-foreground">
+                    Haz clic en cualquier parte de la tarjeta para ver el frente
+                  </div>
+                </div>
+
               </div>
             </div>
 
@@ -92,8 +120,8 @@ export default function FlashcardView({
               <Button variant="ghost" onClick={prevCard} disabled={current === 0}>
                 Anterior
               </Button>
-              <Button onClick={nextCard} size="lg" variant="ghost" >
-                {current === cardsCount - 1 ? 'Finalizar repaso' : 'Siguiente tarjeta'}
+              <Button onClick={nextCard} size="lg" variant="ghost">
+                {current + 1 === cardsCount ? 'Finalizar repaso' : 'Siguiente tarjeta'}
                 <ChevronRight aria-hidden="true" />
               </Button>
             </div>

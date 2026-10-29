@@ -17,7 +17,6 @@ export default function FlashCardPage() {
           Repasa conceptos clave mediante el volteo de tarjetas y mejora tu retención activa a largo plazo.
         </p>
       </div>
-      
       <Suspense fallback={<div>Cargando flashcards...</div>}>
         <FlashcardTest fileNames={flashcardFiles} />
       </Suspense>
