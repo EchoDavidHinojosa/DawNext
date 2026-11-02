@@ -1,6 +1,6 @@
 // app/dashboard/page.tsx
 import { Suspense } from "react";
-import { BookOpen, Database, LayoutDashboard, ShieldCheck, Users } from "lucide-react";
+import { LayoutDashboard, ShieldCheck } from "lucide-react";
 import ListaUsers from "@/components/dashboard/admin/listaUser";
 import FlashcardJsonImporter from "@/components/dashboard/admin/FlashcardJsonImporter";
 import QuizJsonImporter from "@/components/dashboard/admin/QuizJsonImporter";
@@ -10,6 +10,7 @@ import { redirect } from "next/navigation";
 import { connection } from "next/server";
 import FlashcardPdfPromptGenerator from "@/components/dashboard/admin/TutorialFlashCard";
 import QuizPdfPromptGenerator from "@/components/dashboard/admin/TutorialCuestionario";
+import DashboardSectionSelector from "@/components/dashboard/admin/DashboardSectionSelector";
 export const instant = false;
 
 export default async function DashboardPage() {
@@ -68,36 +69,35 @@ export default async function DashboardPage() {
           <div className="pointer-events-none absolute -right-12 -top-20 size-64 rounded-full border-[28px] border-white/10" />
         </header>
 
-        <div className="grid gap-4 sm:grid-cols-3">
-          {[
-            { label: "Usuarios", value: "Comunidad", icon: Users },
-            { label: "Contenido", value: "Biblioteca", icon: BookOpen },
-            { label: "Datos", value: "Supabase", icon: Database },
-          ].map(({ label, value, icon: Icon }) => (
-            <div key={label} className="academy-card flex items-center gap-3 p-4">
-              <div className="flex size-10 items-center justify-center rounded-xl bg-secondary text-secondary-foreground"><Icon aria-hidden="true" /></div>
-              <div className="flex flex-col"><span className="text-xs text-muted-foreground">{label}</span><span className="text-sm font-semibold">{value}</span></div>
-            </div>
-          ))}
-        </div>
+        <section className="flex flex-col gap-5" aria-labelledby="dashboard-sections-title">
+          <div>
+            <p className="text-sm font-semibold text-primary">Espacio de trabajo</p>
+            <h2 id="dashboard-sections-title" className="text-2xl font-bold tracking-tight">¿Qué quieres gestionar?</h2>
+            <p className="mt-1 text-sm leading-6 text-muted-foreground">Elige una sección para mantener el panel despejado y centrarte en una tarea cada vez.</p>
+          </div>
 
-        <section className="flex flex-col gap-4" aria-labelledby="users-title">
-          <div className="flex items-end justify-between gap-4">
-            <div><p className="text-sm font-semibold text-primary">Comunidad</p><h2 id="users-title" className="text-2xl font-bold tracking-tight">Gestión de usuarios</h2></div>
-          </div>
-          <div className="academy-card p-5 sm:p-6">
-            <Suspense fallback={<p className="rounded-xl bg-muted/60 p-4 text-sm text-muted-foreground">Cargando usuarios...</p>}><ListaUsers /></Suspense>
-          </div>
-        </section>
-
-        <section className="flex flex-col gap-5" aria-labelledby="content-tools-title">
-          <div><p className="text-sm font-semibold text-primary">Biblioteca</p><h2 id="content-tools-title" className="text-2xl font-bold tracking-tight">Herramientas de contenido</h2><p className="mt-1 text-sm text-muted-foreground">Prepara, revisa y publica material educativo sin salir del panel.</p></div>
-          <div className="grid gap-6">
-            <FlashcardJsonImporter />
-            <FlashcardPdfPromptGenerator />
-            <QuizJsonImporter />
-            <QuizPdfPromptGenerator />
-          </div>
+          <DashboardSectionSelector
+            users={
+              <section className="flex flex-col gap-4" aria-labelledby="users-title">
+                <div><p className="text-sm font-semibold text-primary">Comunidad</p><h3 id="users-title" className="text-xl font-bold tracking-tight">Gestión de usuarios</h3></div>
+                <div className="academy-card p-5 sm:p-6">
+                  <Suspense fallback={<p className="rounded-xl bg-muted/60 p-4 text-sm text-muted-foreground">Cargando usuarios...</p>}><ListaUsers /></Suspense>
+                </div>
+              </section>
+            }
+            flashcards={
+              <section className="flex flex-col gap-5" aria-labelledby="flashcards-title">
+                <div><p className="text-sm font-semibold text-primary">Biblioteca</p><h3 id="flashcards-title" className="text-xl font-bold tracking-tight">Herramientas de flashcards</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Prepara tarjetas de estudio listas para compartir.</p></div>
+                <div className="grid gap-6"><FlashcardJsonImporter /><FlashcardPdfPromptGenerator /></div>
+              </section>
+            }
+            quiz={
+              <section className="flex flex-col gap-5" aria-labelledby="quiz-title">
+                <div><p className="text-sm font-semibold text-primary">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
+                <div className="grid gap-6"><QuizJsonImporter /><QuizPdfPromptGenerator /></div>
+              </section>
+            }
+          />
         </section>
       </div>
     </main>
