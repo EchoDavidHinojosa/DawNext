@@ -7,7 +7,8 @@ import LogoutButton from "@/components/dashboard/unlogbutton";
 import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
-
+import FlashcardPdfPromptGenerator from "@/components/dashboard/admin/TutorialFlashCard";
+import QuizPdfPromptGenerator from "@/components/dashboard/admin/TutorialCuestionario";
 export const instant = false;
 
 export default async function DashboardPage() {
@@ -73,9 +74,11 @@ export default async function DashboardPage() {
         <div className="grid gap-6 lg:grid-cols-1">
           {/* Importador de Flashcards */}
           <FlashcardJsonImporter />
-
+          <FlashcardPdfPromptGenerator />
           {/* Importador de Cuestionarios Tipo Test */}
           <QuizJsonImporter />
+          {/* Generador de Flashcards desde PDF */}
+          <QuizPdfPromptGenerator />
         </div>
       </section>
     </main>
