@@ -56,11 +56,11 @@ export default function Page() {
 
             <p className="mt-6 text-center text-sm text-muted-foreground">
               ¿No tienes una cuenta?{' '}
-              <Link href="/registro" className="font-semibold text-primary underline-offset-4 hover:underline">Regístrate aquí</Link>
+              <Link href="/registros" className="font-semibold text-primary underline-offset-4 hover:underline">Regístrate aquí</Link>
             </p>
           </div>
         </section>
       </main>
     </div>
-  )
+  )//Midifico el link para que no sea accesible el registro desde el login
 }
