@@ -2,6 +2,8 @@
 import { Suspense } from "react";
 import ListaUsers from "@/components/dashboard/admin/listaUser";
 import LogoutButton from "@/components/dashboard/unlogbutton";
+import QuizJsonImporter from "@/components/dashboard/admin/QuizJsonImporter";
+import FlashcardJsonImporter from "@/components/dashboard/admin/FlashcardJsonImporter";
 import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
@@ -53,9 +55,17 @@ export default async function DashboardPage() {
         <LogoutButton />
       </div>
 
-      <Suspense fallback={<p className="text-gray-500">Cargando usuarios...</p>}>
-        <ListaUsers />
-      </Suspense>
+      <div className="flex flex-col gap-6">
+        <Suspense fallback={<p className="text-gray-500">Cargando usuarios...</p>}>
+          <ListaUsers />
+        </Suspense>
+        <section className="flex flex-col gap-2">
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-muted-foreground">Carga de contenido</p>
+          <p className="max-w-2xl text-sm text-muted-foreground">Valida el JSON generado por IA y descárgalo o cópialo para insertarlo en las tablas correspondientes de Supabase.</p>
+        </section>
+        <QuizJsonImporter />
+        <FlashcardJsonImporter />
+      </div>
     </main>
   );
 }
