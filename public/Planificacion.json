@@ -324,30 +324,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 32,
-        "enunciado": "En el contexto de la obtención de una ventaja competitiva, las fuentes de diferenciación pueden clasificarse en:",
-        "opciones": [
-          "Otras variables difícilmente clasificables, como es el tiempo de respuesta o la atención a criterios de responsabilidad social por parte de la empresa."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 33,
-        "enunciado": "Algunas fuentes para obtener una ventaja competitiva en diferenciación vienen dadas por:",
-        "opciones": [
-          "El prestigio o la reputación de la empresa."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 34,
-        "enunciado": "Una empresa puede obtener una ventaja competitiva sobre sus competidores utilizando sus recursos y capacidades de forma que logre:",
-        "opciones": [
-          "Un nivel de capacidad de satisfacción al cliente superior a los competidores, entendido como la habilidad de la empresa"
-        ],
-        "respuestaCorrecta": 0
-      },
+      
       {
         "id": 35,
         "enunciado": "De acuerdo con el modelo del reloj estratégico, las estrategias competitivas son:",
@@ -359,14 +336,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 36,
-        "enunciado": "La creación de una ventaja competitiva por parte de una empresa basada en factores internos sólo es posible cuando:",
-        "opciones": [
-          "La distribución de los recursos y las capacidades es heterogénea entre las empresas."
-        ],
-        "respuestaCorrecta": 0
-      },
+     
       {
         "id": 37,
         "enunciado": "Algunas fuentes para obtener una ventaja competitiva en costes vienen dadas por:",
@@ -389,14 +359,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 39,
-        "enunciado": "De acuerdo con el modelo del reloj estratégico, las distintas estrategias competitivas potencialmente rentables pueden agruparse en las siguientes categorías:",
-        "opciones": [
-          "Estrategias híbridas u orientadas a la relación calidad-precio, basadas en un valor añadido percibido medio-alto y precios medios-bajos."
-        ],
-        "respuestaCorrecta": 0
-      },
+
       {
         "id": 40,
         "enunciado": "¿Qué estrategia sigue una aerolínea norteamericana que vende sus billetes solamente Online, con apenas servicio postventa y sin posibilidad de cancelación de vuelos?",
@@ -408,22 +371,7 @@
         ],
         "respuestaCorrecta": 2
       },
-      {
-        "id": 41,
-        "enunciado": "En el contexto de las fuentes para obtener una ventaja competitiva en costes, las economías de escala pueden surgir de:",
-        "opciones": [
-          "La división y especialización del trabajo que puede realizarse aprovechando la mayor escala de las operaciones."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 42,
-        "enunciado": "En el contexto de la implantación de la estrategia de océano azul, los principales obstáculos a superar son:",
-        "opciones": [
-          "Políticos, por las resistencias al cambio debidas a los intereses creados hasta el momento."
-        ],
-        "respuestaCorrecta": 0
-      },
+   
       {
         "id": 43,
         "enunciado": "Ser líder en un sector implica tener:",
@@ -1346,14 +1294,7 @@
         ],
         "respuestaCorrecta": 1
       },
-      {
-        "id": 37,
-        "enunciado": "Una empresa tenderá a decidirse por adquirir externamente una tecnología frente a la opción del desarrollo interno si:",
-        "opciones": [
-          "No pretende ser tecnológicamente autónoma."
-        ],
-        "respuestaCorrecta": 0
-      },
+   
       {
         "id": 38,
         "enunciado": "Entre los factores que caracterizan una industria en declive se encuentra:",
@@ -1408,47 +1349,8 @@
           "Todas las respuestas a esta pregunta son correctas."
         ],
         "respuestaCorrecta": 3
-      },
-      {
-        "id": 43,
-        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
-        "opciones": [
-          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 44,
-        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
-        "opciones": [
-          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 45,
-        "enunciado": "El ingreso precoz en una industria es más apropiado cuanto:",
-        "opciones": [
-          "Mayor sea la posibilidad de obtener una ventaja en costes por la posesión de una materia prima específica."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 46,
-        "enunciado": "Entre los factores que provocan inestabilidad en una industria emergente se encuentra:",
-        "opciones": [
-          "La novedad de la industria, que atrae a un gran número de empresas siempre que las barreras de entrada se puedan superar."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 47,
-        "enunciado": "En una industria en crecimiento:",
-        "opciones": [
-          "El aumento de la demanda suele atraer a un número importante de nuevos competidores."
-        ],
-        "respuestaCorrecta": 0
       }
+    
     ],
     "Tema 4": [
       {
@@ -1748,14 +1650,7 @@
         ],
         "respuestaCorrecta": 1
       },
-      {
-        "id": 28,
-        "enunciado": "El éxito de una estrategia depende de:",
-        "opciones": [
-          "Que se elija la estrategia correcta y se implanta de forma excelente"
-        ],
-        "respuestaCorrecta": 0
-      },
+  
       {
         "id": 29,
         "enunciado": "Entra en los problemas que afectan al proceso de evaluación y selección de estrategias encontramos qué:",

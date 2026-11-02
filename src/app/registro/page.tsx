@@ -5,7 +5,12 @@ import { ArrowRight, Code2, LockKeyhole, Mail } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { useRouter } from 'next/navigation'
 
-export default function RegistroPage() {
+
+
+
+
+export default  function RegistroPage() {
+    
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [errorMsg, setErrorMsg] = useState('')
