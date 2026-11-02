@@ -31,6 +31,7 @@ export default function Home() {
               className="object-contain group-hover:scale-105 transition-transform duration-300 p-2"
             />
           </div>
+          
           <div className="p-6 flex flex-col justify-between flex-grow">
             <div>
               <h2 className="text-2xl font-semibold text-chart-5 group-hover:text-chart-3 transition-colors">

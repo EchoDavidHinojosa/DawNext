@@ -324,30 +324,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 32,
-        "enunciado": "En el contexto de la obtención de una ventaja competitiva, las fuentes de diferenciación pueden clasificarse en:",
-        "opciones": [
-          "Otras variables difícilmente clasificables, como es el tiempo de respuesta o la atención a criterios de responsabilidad social por parte de la empresa."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 33,
-        "enunciado": "Algunas fuentes para obtener una ventaja competitiva en diferenciación vienen dadas por:",
-        "opciones": [
-          "El prestigio o la reputación de la empresa."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 34,
-        "enunciado": "Una empresa puede obtener una ventaja competitiva sobre sus competidores utilizando sus recursos y capacidades de forma que logre:",
-        "opciones": [
-          "Un nivel de capacidad de satisfacción al cliente superior a los competidores, entendido como la habilidad de la empresa"
-        ],
-        "respuestaCorrecta": 0
-      },
+      
       {
         "id": 35,
         "enunciado": "De acuerdo con el modelo del reloj estratégico, las estrategias competitivas son:",
@@ -359,14 +336,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 36,
-        "enunciado": "La creación de una ventaja competitiva por parte de una empresa basada en factores internos sólo es posible cuando:",
-        "opciones": [
-          "La distribución de los recursos y las capacidades es heterogénea entre las empresas."
-        ],
-        "respuestaCorrecta": 0
-      },
+     
       {
         "id": 37,
         "enunciado": "Algunas fuentes para obtener una ventaja competitiva en costes vienen dadas por:",
@@ -389,14 +359,7 @@
         ],
         "respuestaCorrecta": 3
       },
-      {
-        "id": 39,
-        "enunciado": "De acuerdo con el modelo del reloj estratégico, las distintas estrategias competitivas potencialmente rentables pueden agruparse en las siguientes categorías:",
-        "opciones": [
-          "Estrategias híbridas u orientadas a la relación calidad-precio, basadas en un valor añadido percibido medio-alto y precios medios-bajos."
-        ],
-        "respuestaCorrecta": 0
-      },
+
       {
         "id": 40,
         "enunciado": "¿Qué estrategia sigue una aerolínea norteamericana que vende sus billetes solamente Online, con apenas servicio postventa y sin posibilidad de cancelación de vuelos?",
@@ -408,22 +371,7 @@
         ],
         "respuestaCorrecta": 2
       },
-      {
-        "id": 41,
-        "enunciado": "En el contexto de las fuentes para obtener una ventaja competitiva en costes, las economías de escala pueden surgir de:",
-        "opciones": [
-          "La división y especialización del trabajo que puede realizarse aprovechando la mayor escala de las operaciones."
-        ],
-        "respuestaCorrecta": 0
-      },
-      {
-        "id": 42,
-        "enunciado": "En el contexto de la implantación de la estrategia de océano azul, los principales obstáculos a superar son:",
-        "opciones": [
-          "Políticos, por las resistencias al cambio debidas a los intereses creados hasta el momento."
-        ],
-        "respuestaCorrecta": 0
-      },
+   
       {
         "id": 43,
         "enunciado": "Ser líder en un sector implica tener:",
@@ -526,7 +474,6 @@
         "respuestaCorrecta": 1
       }
     ],
-  
     "Tema 2": [
       {
         "id": 1,
@@ -959,7 +906,6 @@
         "respuestaCorrecta": 0
       }
     ],
-  
     "Tema 3": [
       {
         "id": 1,
@@ -1348,14 +1294,7 @@
         ],
         "respuestaCorrecta": 1
       },
-      {
-        "id": 37,
-        "enunciado": "Una empresa tenderá a decidirse por adquirir externamente una tecnología frente a la opción del desarrollo interno si:",
-        "opciones": [
-          "No pretende ser tecnológicamente autónoma."
-        ],
-        "respuestaCorrecta": 0
-      },
+   
       {
         "id": 38,
         "enunciado": "Entre los factores que caracterizan una industria en declive se encuentra:",
@@ -1410,49 +1349,706 @@
           "Todas las respuestas a esta pregunta son correctas."
         ],
         "respuestaCorrecta": 3
+      }
+    
+    ],
+    "Tema 4": [
+      {
+        "id": 1,
+        "enunciado": "Métodos de valoración de la aceptabilidad de una estrategia son:",
+        "opciones": [
+          "Los métodos de puntuación",
+          "Los esquemas PIMS",
+          "Las matrices de decisiones",
+          "Todos los anteriores"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 2,
+        "enunciado": "El ajuste o adecuación organizativa tiene por objetivo:",
+        "opciones": [
+          "Orientar a priori sobre la mejor solución entre la situación de la empresa y su disponibilidad de recursos y la adecuación de las estrategias, utilizando un análisis económico-racional basado en modelos teóricos.",
+          "Determinar qué tipo de estrategias pueden ser más o menos asimiladas por la organización de la empresa",
+          "Especificar cuáles son las mejores estrategias ante cada situación planteada basándose en la evidencia empírica proporcionada por casos anteriores",
+          "Todos los objetivos anteriores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 3,
+        "enunciado": "En la evaluación de las estrategias, de sus posibilidades de puesta en marcha se ocupan:",
+        "opciones": [
+          "Los métodos de puntuación",
+          "Los criterios de factibilidad",
+          "Los métodos para medir la rentabilidad de proyectos de inversión",
+          "Los informes PAM, LIM, SAM"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 4,
+        "enunciado": "Entre los Aspectos que caracteriza al criterio de aceptabilidad para la evaluación y selección de estrategias se encuentra:",
+        "opciones": [
+          "Utiliza modelos teóricos desarrollados en el campo de dirección estratégica, así como evidencia empírica para analizar dicha aceptabilidad",
+          "Uno de los aspectos que se analizan hace referencia a la rentabilidad la creación de valor de la estrategia",
+          "Se preocupa básicamente de analizar el ajuste de la estrategia con el contexto organizativo en el que se implanta la estrategia",
+          "Se ocupa básicamente de analizar la disponibilidad de recursos y capacidades para poder desarrollar la estrategia"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 5,
+        "enunciado": "De acuerdo con el proceso de evaluación y selección de estrategias de Johnson y Scholes, la factibilidad de las mismas se estudia una vez:",
+        "opciones": [
+          "Probada su adecuación",
+          "Acreditada la aceptabilidad de las mismas",
+          "Seleccionada la estrategia",
+          "Después de todo lo anterior"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 6,
+        "enunciado": "La evaluación de la adecuación puede efectuarse a partir de:",
+        "opciones": [
+          "La observación empírica de empresas que han seguido estrategias similares",
+          "La utilización de modelos teóricos estratégicos",
+          "El PIMS (Profit Impact of Marquet Strategy)",
+          "Todas las respuestas son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 7,
+        "enunciado": "El método de los árboles de decisión es un sistema de valoración de:",
+        "opciones": [
+          "La factibilidad de la estrategia",
+          "Su adecuación",
+          "Su aceptabilidad",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 8,
+        "enunciado": "El método de los escenarios es un sistema de valoración de:",
+        "opciones": [
+          "La factibilidad de la estrategia",
+          "Su adecuación",
+          "Su aceptabilidad",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 9,
+        "enunciado": "La aceptabilidad de una alternativa estratégica se puede evaluar a través:",
+        "opciones": [
+          "Del establecimiento del grado de racionalidad de la misma",
+          "De árboles de decisión",
+          "De un análisis riesgo rentabilidad, que incluya las reacciones de los grupos de poder",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 10,
+        "enunciado": "En el proceso de evaluación y selección de estrategias, al análisis de la implantación de la estrategia en la práctica se conoce como:",
+        "opciones": [
+          "Adecuación.",
+          "Factibilidad.",
+          "Aceptabilidad.",
+          "Control de implantación."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 11,
+        "enunciado": "El método del ranking es un sistema de valoración de:",
+        "opciones": [
+          "La factibilidad de la estrategia.",
+          "Su adecuación.",
+          "Su aceptabilidad.",
+          "Ninguno de los anteriores."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 12,
+        "enunciado": "La visión incrementalista de la dirección estratégica, según la cual la evaluación y selección de estrategias resulta de un proceso fragmentado que se da dentro de las distintas unidades organizativas a medida que se adaptan de forma reactiva a un entorno cambiante, se denomina:",
+        "opciones": [
+          "El enfoque de la teoría de la organización",
+          "Enfoque de las estrategias emergentes",
+          "El enfoque de la racionalidad limitada",
+          "Ninguno de los anteriores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 13,
+        "enunciado": "La evaluación de la adecuación de las estrategias puede realizarse a partir de:",
+        "opciones": [
+          "La medición de la rentabilidad y el riesgo",
+          "La medición de las disponibilidades financieras",
+          "La medición mediante la evidencia empirica",
+          "Ninguna de la anterior respuesta es correcta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 14,
+        "enunciado": "En el ámbito de la evaluación u selección de estrategias, el análisis de la adecuación se puede llevar a cabo mediante:",
+        "opciones": [
+          "La aplicación de ratios financieros",
+          "El análisis de sensibilidad",
+          "En análisis Coste-Beneficio",
+          "Ninguna de las anteriores es correcta"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 15,
+        "enunciado": "En el proceso de evaluación y selección de estrategias, losa criterios de factibilidad analizan si:",
+        "opciones": [
+          "Se puede emprender una determinada estrategia con los recursos disponibles",
+          "Las estrategias evaluadas se adaptan al problema estratégico planteado",
+          "Las estrategias evaluadas aprovechan las fortalezas de la organización y las oportunidades del entorno al tiempo que evitan sus debilidades y amenazas",
+          "Todas las anteriores son correctas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 16,
+        "enunciado": "La logística estratégica en que criterios de John Scholes esta:",
+        "opciones": [
+          "Adecuación",
+          "Aceptación",
+          "Factibilidad",
+          "Ninguna de las anteriores es correcta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 17,
+        "enunciado": "¿Cuándo se hace la aceptabilidad?",
+        "opciones": [
+          "Antes de la adecuación",
+          "Cuando se selecciona la estrategia",
+          "Cuando se ha adoptado",
+          "Ninguna de las anteriores es correcta"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 18,
+        "enunciado": "Métodos de valoración de la aceptabilidad de una estrategia",
+        "opciones": [
+          "Los modelos de simulación",
+          "Proyecciones de ratios financieros",
+          "Análisis de sensibilidad",
+          "Todas las anteriores (matrices de decisión, modelos de simulación y heurísticos)"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 19,
+        "enunciado": "En el ámbito de la evaluación y selección de estrategias, la evaluación de la adecuación a través de modelos teóricos consiste en:",
+        "opciones": [
+          "Tratar de establecer a priori la adecuación de las alternativas estratégicas utilizando un proceso de razonamiento lógico basado en modelos teóricos",
+          "Tratar de establecer a posteriori la adecuación de las alternativas estratégicas utilizando un proceso de análisis empírico basado en modelos tecnológicos",
+          "Tratar de establecer a posteriori la adecuación estratégica a través de la investigación empírica disponible en el área de la Dirección Estratégica",
+          "Ninguna de las restantes es correcta"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 20,
+        "enunciado": "Entre las diferencias fundamentales que existen entre la formación y la implantación de la estrategia se encuentran:",
+        "opciones": [
+          "Que mientras que para la formulación son necesarias habilidades directivas relativas a la gestión, en la implantación se requieren habilidades relativas al análisis",
+          "Que la formulación nos remite a un problema de cambio estratégico mientras que la implantación nos enfrenta a un problema de cambio organizativo",
+          "Que la formulación nos indica básicamente como se debe actuar para conseguir lo que se quiere hacer, mientras que la implantación señala lo que debe de hacerse",
+          "Todas con correctas"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 21,
+        "enunciado": "Entre las utilidades del proceso de selección de estrategias a través de los tres criterios típicos de evaluación se encuentran:",
+        "opciones": [
+          "La posibilidad de evaluar las distintas opciones estratégicas a priori, tanto sí el proceso se lleva a cabo de una manera formalizada cómo sí prevalecen los aspectos infórmales o de poder en la empresa",
+          "La posibilidad de evaluarla estrategia a posteriori una vez que esté siendo implantada en la en tapa de control estratégico",
+          "La posibilidad de que observadores externos pueden evaluar la solidez de la estrategia mediante la utilización de criterios objetivos",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 22,
+        "enunciado": "En el proceso de evaluación y selección de estrategias el enfoque racional es aquel que:",
+        "opciones": [
+          "Se basa en aspectos emergentes de la estrategia, tales como los conflictos políticos el aprendizaje, la institución del de una idea brillante o el azar",
+          "Se basa en una estrategia de criterios preestablecidos que siguen un análisis lógico sistemático de racionalidad de estratégica",
+          "Se basa en una serie de criterios racionales tales como los intereses y motivaciones implícitas de dos directivos, las relaciones entre los grupos de interés de la empresa o la moda de la estrategia del momento",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 23,
+        "enunciado": "El cambio organizativo en una empresa se caracteriza por:",
+        "opciones": [
+          "Construir uno de los elementos crucial de la implantación de la estrategia",
+          "Referirse a modificaciones en variables organizativas de carácter formal, cómo la estructura y los sistemas de planificación, pero no a cambios en variables informales relativas a comportamientos, habilidades u orientación de las personas para la implantación, aspecto del que se ocupa la dirección de recursos humanos",
+          "Ser un proceso que una vez que se produce trae como consecuencia al cambio estratégico de la empresa",
+          "Todas son correctas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 24,
+        "enunciado": "Entra en los principales factores relacionados con el éxito de la implantación de las estrategias encuentra:",
+        "opciones": [
+          "La comunicación de la estrategia de los empleados",
+          "La implicación y el apoyo del personal clave",
+          "La existencia de mecanismos de control eficaces",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 25,
+        "enunciado": "La resistencia al cambio resulta más peligrosa en el proceso de cambio organizativo cuando:",
+        "opciones": [
+          "Más tienda a manifestarse de forma explícitas por ejemplo mediante el surgimiento de conflictos laborales",
+          "Más bien a manifestarse deforme explicitas por ejemplo a través de una perdida de lealtad hacia la empresa una pérdida de motivación en el trabajo (no)",
+          "Más tienda a producirse de forma diferida en el tiempo, al ser más complicado establecer las causas que la han motivado",
+          "Más tienda a producirse de forma inmediata en el tiempo al ser más complicado responder a los conflictos qué se producen en la empresa"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 26,
+        "enunciado": "En el ámbito de la evaluación u selección de estrategias, el análisis de la adecuación se puede llevar a cabo mediante:",
+        "opciones": [
+          "El análisis de las expectativas e importancia de los grupos de interés de la empresa",
+          "El análisis de sensibilidad",
+          "En análisis Coste-Beneficio",
+          "La evidencia empírica existente en dirección estratégica"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 27,
+        "enunciado": "El éxito en estrategia se consigue cuando",
+        "opciones": [
+          "Se elige una estrategia y se implanta correctamente",
+          "Se elige correctamente la estrategia y se implanta de forma excelente",
+          "Se elige la estrategia correcta se implanta mediocremente",
+          "Ninguna de las respuestas es correcta"
+        ],
+        "respuestaCorrecta": 1
+      },
+  
+      {
+        "id": 29,
+        "enunciado": "Entra en los problemas que afectan al proceso de evaluación y selección de estrategias encontramos qué:",
+        "opciones": [
+          "Sí los criterios racionales de elección de estrategias entran en conflicto entre sí, se deben descartar las alternativas estratégicas objetivo de evaluación y pasar a diseñar otras de diferentes naturalezas",
+          "Los aspectos no racionales o emergentes nunca afectan a la selección de estrategias por lo que la valoración subjetiva del decisor se debe aislar de la consideración meramente objetivas",
+          "A priori es siempre posible demostrar que una estrategia es óptima y de garantizar que tendrá éxito o que será un fracaso que implica ser capaz de convencer se sus bondades o de sus perjuicios a los grupos de interés",
+          "Ninguna de las restantes respuestas a esa pregunta es correcta"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 30,
+        "enunciado": "Entre los aspectos que incluirá el análisis y selección de una estrategia a través del criterio de aceptabilidad se encuentra:",
+        "opciones": [
+          "El ajuste entre estrategia y organización o lo que es lo mismo los problemas de análisis y formulación de la estrategia",
+          "El análisis de las reacciones de los grupos de interés de la empresa entre la implantación de la estrategia",
+          "El ajuste entre estrategia y organización o lo qué es lo mismo los problemas de implantación de la estrategia",
+          "El análisis de la disponibilidad de recursos y capacidades para poner en marcha la estrategia"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 31,
+        "enunciado": "La resistencia al cambio resulta más peligrosa en un proceso de cambio organizativo cuando:",
+        "opciones": [
+          "Más tienda a manifestarse de forma explícita por ejemplo mediante el surgimiento de conflictos laborales",
+          "Mas tiende a manifestarse de forma implicita por ejemplo a través de una pérdida de lealtad hacia la empresa",
+          "Más tienda a producirse de forma inmediata es decir en el mismo momento de conocer el cambio",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 32,
+        "enunciado": "En el ámbito de la evaluación de instalación de estrategias entre los aspectos que caracterizan el criterio de factibilidad se encuentra qué:",
+        "opciones": [
+          "Se trata de un tipo de análisis económico racional de a qué se trata de establecer a priori la mejor alternativa estratégica a partir de un proceso de razonamiento lógico basada en momentos teóricos",
+          "Para qué es análisis sea posible de aplicar es necesario disponer de abundante información sobre empresa sus resultados de las estrategias que han seguido",
+          "Trata de conocer las posibilidades de implantación la disponibilidad mando los recursos y capacidades necesarios a la administración del horizonte temporal de los cambios",
+          "Ninguna de las respuestas es correcta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 33,
+        "enunciado": "Entre los aspectos que caracterizan la evolución de la adecuación de la estrategia mediante la evidencia empírica disponibles encuentra que:",
+        "opciones": [
+          "Se orienta hacia la formulación de estrategias más adecuados bajo unas condiciones dadas de contacto",
+          "Se trata de un tipo de análisis económico racional de a qué se trata de establecer apeore la mejor alternativa estratégica a partir de un proceso de razonamiento lógico basado en modelos teóricos",
+          "Para que este enfoque sea posible de aplicar es necesario disponer de abundante información sobre empresas sus resultados y las estrategias que han seguido",
+          "Ninguna de las restantes respuesta a esta pregunta es correcta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 34,
+        "enunciado": "En el ámbito de la evaluación u selección de estrategias, el análisis de la adecuación se puede llevar a cabo mediante:",
+        "opciones": [
+          "El análisis de las expectativas e importancia de los grupos de interés de la empresa",
+          "Los modelos estratégicos teóricos",
+          "En análisis Coste-Beneficio",
+          "El índice de creación de valor"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 35,
+        "enunciado": "Entra las ideas qué sugiere el modelo de las 7-S de McKinsey se encuentra qué:",
+        "opciones": [
+          "Los siete factores están vinculados exclusivamente al proceso de implantación estratégica",
+          "Los factores que se incluyen en el modelo son independientes lo que significa que más directivos pueden centrar sus esfuerzos en un factor sin necesidad de tener en cuenta los demás dependiendo de la situación que se ve de en cada momento",
+          "Al estar perfectamente identificados los 7 factores que influyen en el cambio organizativo este proceso de cambio es bastante sencillo de llevar a cabo",
+          "Muchas estrategias bien diseñadas o formuladas pueden fracasar por la falta de atención a varios factores básicos"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 36,
+        "enunciado": "La adecuación de las estrategias tiene que ver con:",
+        "opciones": [
+          "Cómo hacer frente a las dificultades identificados para el análisis estratégico",
+          "Como explorar nuestras fortalezas y oportunidades del entorno",
+          "Como de adecua la estrategia a la misión y objetivos estratégicos de la organización",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 37,
+        "enunciado": "En el ámbito de la evaluación de estrategias, las proyecciones de ratios financieros, el análisis del punto muerto y los análisis de sensibilidad son",
+        "opciones": [
+          "Una manera de medir la adecuación de una estrategia",
+          "Una manera de medir el riesgo financiero en relación con aceptabilidad de una estrategia",
+          "Una manera de medir el riesgo en relación con la factibilidad de una estrategia",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 38,
+        "enunciado": "Entre las tácticas existentes para vencer la resistencia al cambio en un proceso de cambio organizativo en la empresa se encuentra",
+        "opciones": [
+          "La negociación y los incentivos, para fomentar el dialogo y la negociación y diseñar sistemas para que las personas que se adhieran al cambio sean recompensadas",
+          "La ausencia de información y de comunicación para evitar el surgimiento rápida r imprevisto de conflictos organizativos",
+          "Una implantación lenta, reducida y paulatina del cambio propuesto, para evitar que la difusión del cambio de sea profunda y por tanto difícil de controlar",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 39,
+        "enunciado": "Entradas principales problemas que pueden poner en peligro la implantación de la estrategia se encuentra:",
+        "opciones": [
+          "Un inadecuado seguimiento de las actividades por parte del sistema de información de la empresa",
+          "La necesidad de un mayor tiempo para la implantación que el inicialmente previsto",
+          "La aparición de factores del entorno no controlables",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 40,
+        "enunciado": "Una estrategia cumple el criterio de adecuación cuando:",
+        "opciones": [
+          "Eres consistente con el análisis estratégico realizado",
+          "El horizonte temporal es el adecuado",
+          "La implantación prevista de la estrategia es la adecuada",
+          "La rentabilidad esperada es la adecuada"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 41,
+        "enunciado": "La factibilidad cómo criterios de evaluación y selección de estrategias consiste en:",
+        "opciones": [
+          "Analizar si las estrategias se adaptan a la misión y los objetivos de la empresa y la situación identificada en el análisis estratégico",
+          "Analizar la coherencia o ajuste entre la estrategia y el contexto organizativo en la que va a ser implantada, así como la disponibilidad de recursos necesarios",
+          "Medir las consecuencias de la adopción de una determinada estrategia es decir los resultados esperados de la misma son aceptables o no para los distintos grupos de interés participantes en la empresa",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 42,
+        "enunciado": "El mayor énfasis que la literatura sobre dirección estratégica ha dado históricamente al estudio de la parte de formulación de estrategias con respecto a la de implantación se debe a qué:",
+        "opciones": [
+          "La percepción de que la implantación es una tarea menos atractiva que la formulación (si esta está)",
+          "Existe una creencia generalizada de qué se refiere más habilidades para la formulación que para la implantación",
+          "No siempre está bien definido que incluye la implantación (donde empieza y donde acaba)",
+          "Todas las respuestas a esta pregunta son correctas"
+        ],
+        "respuestaCorrecta": 3
       },
       {
         "id": 43,
-        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
+        "enunciado": "La adecuación cómo criterio de evaluación y selección de estrategias consiste en:",
         "opciones": [
-          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
+          "Analizarse las estrategias se adaptan a la misión que los objetivos de la empresa y la situación identificada en el análisis estratégico",
+          "Analizar la coherencia o ajuste entre la estrategia y el contexto organizativo en la que se va a hacer implantada, así como la disponibilidad de recursos necesarios",
+          "Medir las consecuencias de la adopción de una determinada estrategia es decir si los resultados esperados de la misma son aceptables o no para los distintos grupos de interés participantes en la empresa",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta"
         ],
         "respuestaCorrecta": 0
       },
       {
         "id": 44,
-        "enunciado": "Entre las posibles estrategias competitivas a desarrollar en una industria de base tecnológica se encuentra:",
+        "enunciado": "Entre los aspectos que caracterizan la evaluación de la adecuación de la estrategia mediante la evidencia empírica disponibles se encuentra qué:",
         "opciones": [
-          "La explotación de la innovación mediante licencias, siempre que la tecnología no sea específica de la empresa que la comercializa ni su fuente principal de ventaja competitiva."
+          "La orienta hacia la formulación de estrategias más adecuadas bajo unas condiciones dadas de contexto",
+          "En este enfoque son muy relevantes los trabajos llevado a cabo por determinadas instituciones que se orienta a recopilar información a lo largo del tiempo sobre la relación entre las estrategias. desarrolladas por las empresas y los resultados obtenidos",
+          "Se trata de un tipo de análisis económico racional, ya que se trata de establecer a priori la mejor alternativa estrategia a partir de un proceso de razonamiento lógico en modelos teóricos",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta"
         ],
-        "respuestaCorrecta": 0
+        "respuestaCorrecta": 1
       },
       {
         "id": 45,
-        "enunciado": "El ingreso precoz en una industria es más apropiado cuanto:",
+        "enunciado": "Entre los aspectos que incluirá el análisis y selección de una estrategia a través del criterio de aceptabilidad se encuentra:",
         "opciones": [
-          "Mayor sea la posibilidad de obtener una ventaja en costes por la posesión de una materia prima específica."
+          "El análisis del riesgo financiero de la estrategia",
+          "El ajuste entre estrategia y organización o lo qué es lo mismo los problemas de implantación de la estrategia",
+          "El análisis de la disponibilidad de recursos y capacidades para poner en marcha la estrategia",
+          "El ajusta entre estrategia y organización no lo que es lo mismo los problemas de análisis y formulación de la estrategia"
         ],
         "respuestaCorrecta": 0
       },
       {
         "id": 46,
-        "enunciado": "Entre los factores que provocan inestabilidad en una industria emergente se encuentra:",
+        "enunciado": "Señale cuál de las siguientes afirmaciones es la correcta:",
         "opciones": [
-          "La novedad de la industria, que atrae a un gran número de empresas siempre que las barreras de entrada se puedan superar."
+          "Tanto la formulación como la implantación de las estrategias son responsabilidad de todos los miembros de la empresa.",
+          "Mientras que la formulación de la estrategia es responsabilidad de pocas personas, la implantación es responsabilidad del conjunto de conjunto dela organización.",
+          "Mientras que la implantación de la estrategia es responsabilidad de pocas personas, la formulación es responsabilidad del conjunto de la organización",
+          "Tanto la formulación como la implantación de las estrategias es responsabilidad exclusiva de la alta dirección."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 47,
+        "enunciado": "La resistencia al cambio resulta más peligrosa en un proceso de cambio organizativo cuanto:",
+        "opciones": [
+          "Más tienda a manifestarse de forma explícita, por ejemplo, mediante el surgimiento de conflictos laborales.",
+          "Más tienda a manifestarse de forma explícita, por ejemplo, a través de una pérdida de lealtad hacia la empresa o una pérdida de motivación en el trabajo.",
+          "La Más tienda a producirse de forma diferida en el tiempo, al ser más complicado establecer las causas que la han motivado.",
+          "Más tienda a producirse de forma inmediata en el tiempo, al ser más complicado responder a los conflictos que se producen en la empresa."
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 48,
+        "enunciado": "Entre los aspectos que caracterizan la evaluación de la adecuación de la estrategia mediante la evidencia empírica disponible se encuentra que:",
+        "opciones": [
+          "Se orienta hacia la formulación de estrategias más adecuadas bajo unas condiciones dadas de contexto.",
+          "En este enfoque son muy relevantes los trabajos llevados a cabo por determinadas instituciones que se orientan a O recopilar información a lo largo del tiempo sobre la relación entre las estrategias desarrolladas por las empresas y los resultados obtenidos",
+          "Se trata de un tipo de análisis económico racional, ya que se trata de establecer a priori la mejor alternativa estratégica a partir de un proceso de razonamiento lógico basado en modelos teóricos.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 49,
+        "enunciado": "Entre los aspectos que caracterizan la evaluación de la adecuación de la estrategia mediante modelos teóricos se encuentra que:",
+        "opciones": [
+          "Se basa en revisar la evidencia empírica disponible en cuanto a la relación entre la elección de estrategias y los resultados",
+          "Se trata de un tipo de análisis económico racional, ya que se trata de establecer a priori la mejor alternativa estratégica a partir de un proceso de razonamiento lógico basado en modelos teóricos.",
+          "En este enfoque son muy relevantes los trabajos llevados a cabo por determinadas instituciones que se orientan a recopilar información a lo largo del tiempo sobre la relación entre las estrategias desarrolladas por las empresas y los resultados obtenidos.",
+          "Todas las respuestas a esta pregunta son correctas."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 50,
+        "enunciado": "Entre las categorías de criterios a aplicar en la evaluación y selección de estrategias se encuentra la de:",
+        "opciones": [
+          "Especificidad.",
+          "Ajuste",
+          "Aceptabilidad.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 51,
+        "enunciado": "Entre las diferencias fundamentales que existen entre la formulación y la implantación de la estrategia se encuentra:",
+        "opciones": [
+          "Que mientras que para la formulación son necesarias habilidades de directivas relativas al análisis, en la implantación se requieren habilidades relativas a la gestión y al liderazgo",
+          "Que la formulación nos remite a un problema de cambio organizativo mientras que la implantación nos enfrenta a un problema de cambio estratégico.",
+          "Que la formulación nos indica básicamente cómo se debe actuar para conseguir lo que se quiere hacer, mientras que la implantación señala lo que debe de hacerse.",
+          "Todas las respuestas a esta pregunta son correctas"
         ],
         "respuestaCorrecta": 0
       },
       {
-        "id": 47,
-        "enunciado": "En una industria en crecimiento:",
+        "id": 52,
+        "enunciado": "Entre los factores que forman parte del modelo de las 7-5 de McKinsey se encuentra:",
         "opciones": [
-          "El aumento de la demanda suele atraer a un número importante de nuevos competidores."
+          "La estrategia",
+          "El entorno",
+          "El efecto sinérgico.",
+          "Todas las respuestas a esta pregunta son correctas"
         ],
         "respuestaCorrecta": 0
+      },
+      {
+        "id": 53,
+        "enunciado": "La aceptabilidad, como criterio de evaluación y selección de estrategias, consiste en:",
+        "opciones": [
+          "Analizar si las estrategias se adaptan al contexto organizativo y si se cuenta con los recursos necesarios para la implantación.",
+          "Analizar si las estrategias hacen frente a las amenazas detectadas en el análisis estratégico.",
+          "Analizar si las estrategias explotan las oportunidades detectadas en el análisis estratégico.",
+          "Ninguna de las restantes respuestas a esta pregunta es correcta."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 54,
+        "enunciado": "La adecuación de las estrategias implica:",
+        "opciones": [
+          "La adecuación de los recursos y capacidades disponibles a lo que se quiere realizar.",
+          "Cómo se adaptan las estrategias a la misión: objetivos y a la situación identificada por el análisis estratégico.",
+          "La adecuación al criterio de rentabilidad/creación de valor.",
+          "Todas las respuestas a esta pregunta son correctas."
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 55,
+        "enunciado": "Entre los principales problemas que pueden poner en peligro la implantación de la estrategia se encuentra:",
+        "opciones": [
+          "Una definición pobre de las tareas y actividades clave, junto con una ineficaz coordinación de las mismas.",
+          "La existencia de capacidades insuficientes de los empleados implicados, así como una escasa formación de los empleados de los niveles inferiores",
+          "Una inadecuada dirección y liderazgo por parte de los directores de departamento",
+          "Todas las respuestas a esta pregunta son correctas."
+        ],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 56,
+        "enunciado": "El método de puntuación para la valoración de estrategias:",
+        "opciones": [
+          "Permite identificar las distintas estrategias secuenciales (no estoy segura)",
+          "Puede ser mejorado introduciendo un sistema de ponderación que prime las variables estratégicas",
+          "Posibilidad diseñar planes contingencias"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 57,
+        "enunciado": "La evaluación de la adecuación de las estrategias puede realizarse a partir de:",
+        "opciones": [
+          "La medición de la rentabilidad y el riesgo",
+          "La medición de las disponibilidades financieras",
+          "La utilización de modelos teórico estratégicos",
+          "Ninguna de la anterior respuesta es correcta"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 58,
+        "enunciado": "¿Cuál es el enfoque de análisis de la adecuación de una estrategia que trata de determinar cuáles son las mejores estrategias ante cada situación planteada, basándose en la información proporcionada por casos anteriores?",
+        "opciones": [
+          "En el enfoque de la evidencia empírica",
+          "El método de los escenarios",
+          "El método de ajuste o de adecuación organizativa"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 59,
+        "enunciado": "Un criterio de aceptabilidad de una estrategia es:",
+        "opciones": [
+          "Las reacciones de los grupos de poder",
+          "La rentabilidad",
+          "Las dos son correctas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 60,
+        "enunciado": "De acuerdo con el proceso de evaluación y selección de estrategias de Johnson y Scholes, la factibilidad de las mismas se estudia una vez:",
+        "opciones": [
+          "Ninguna de las dos respuestas es correcta",
+          "Acreditada la aceptabilidad de las mismas",
+          "Seleccionada la estrategia"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 61,
+        "enunciado": "La evaluación de la adecuación puede efectuarse a partir de:",
+        "opciones": [
+          "La medición de las disponibilidades financieras",
+          "La medición de la rentabilidad y el riesgo",
+          "El PIMS (Profit Impact of Marquet Strategy)"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 62,
+        "enunciado": "El enfoque de las estrategias emergentes considera que:",
+        "opciones": [
+          "La evaluación y selección de estrategias resulta de un proceso fragmentado que se da dentro de las distintas unidades organizativas",
+          "Los decisores en escasas ocasiones se comprometen a una búsqueda exhaustiva de todas las posibles alternativas",
+          "El proceso de adopción de decisiones estratégicas está condicionado por el poder y la política dentro de las organizaciones"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 63,
+        "enunciado": "Factores que favorecen la racionalidad en toma de decisiones son:",
+        "opciones": [
+          "Los mecanismos de control externo",
+          "La existencia de una diversidad o conflicto de objetivos",
+          "La incertidumbre del entorno"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 64,
+        "enunciado": "Al estudio de si las estrategias hacen frente a las amenazas detectadas en el análisis estratégico, se le conoce como:",
+        "opciones": [
+          "Determinación de la adecuación de la estrategia",
+          "Comprobación de su factibilidad",
+          "Verificación de su aceptabilidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 65,
+        "enunciado": "La aceptabilidad de una estrategia se puede medir a través de:",
+        "opciones": [
+          "Las dos son correctas",
+          "El análisis de los recursos necesario para su implementación",
+          "La rentabilidad de la misma"
+        ],
+        "respuestaCorrecta": 2
       }
-  ]
-} 
+    ]
+  }
 }
-
-

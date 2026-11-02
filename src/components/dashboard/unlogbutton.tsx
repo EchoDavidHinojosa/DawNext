@@ -1,5 +1,5 @@
-import { logoutAction } from "@/actions/user.unlogin.action";
-import { Button } from "@/components/ui/button"; // Ajusta la ruta según dónde hayas guardado tu nuevo botón
+import { logoutAction } from "@/actions/user/user.unlogin.action";
+import { Button } from "@/components/ui/button"; 
 
 export default function LogoutButton() {
   return (
