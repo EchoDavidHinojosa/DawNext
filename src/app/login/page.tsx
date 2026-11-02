@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, Code2, LockKeyhole, Mail } from 'lucide-react'
-import loginAction from '@/actions/user.loginaction'
+import loginAction from '@/actions/user/user.loginaction'
 
 export default function Page() {
   return (
