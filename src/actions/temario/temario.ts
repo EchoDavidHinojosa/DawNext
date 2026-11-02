@@ -1,59 +1,42 @@
-// app/actions/temario.ts
-'use server'
-import { createServerClient } from '@supabase/ssr'
-import { cookies } from 'next/headers'
+"use server";
 
-export async function crearTemario(formData: FormData) {
-  // 💡 AGREGAR 'await' AQUÍ
-  const cookieStore = await cookies()
+import { createClient } from "@/lib/supabase/server";
+import { revalidatePath } from "next/cache";
 
-  // Cliente de Supabase optimizado para Server Actions / Server Components
-  const supabase = createServerClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    {
-      cookies: {
-        getAll() {
-          return cookieStore.getAll()
-        },
-        setAll(cookiesToSet) {
-          try {
-            cookiesToSet.forEach(({ name, value, options }) =>
-              cookieStore.set(name, value, options)
-            )
-          } catch {
-            // El método setAll puede fallar en Server Components puros, se ignora si es solo lectura
-          }
-        },
-      },
-    }
-  )
+export async function uploadTemarioAction(tipo: string, contenidoJson: unknown) {
+  const supabase = await createClient();
 
-  // 1. Obtener el usuario autenticado actual
-  const { data: { user }, error: authError } = await supabase.auth.getUser()
+  // 1. Obtener el usuario autenticado
+  const { data: { user }, error: authError } = await supabase.auth.getUser();
   if (authError || !user) {
-    throw new Error('No autorizado')
+    return { success: false, error: "No autorizado" };
   }
 
-  const tipo = formData.get('tipo') as 'cuestionario' | 'flashcard'
-  const contenidoStr = formData.get('contenido') as string
-  const contenidoJson = JSON.parse(contenidoStr) // Asegurarnos de que sea un objeto JSON válido
+  // 2. Verificar que sea administrador consultando la tabla 'perfiles'
+  const { data: perfil } = await supabase
+    .from("perfiles")
+    .select("rol")
+    .eq("id", user.id)
+    .single();
 
-  // 2. Insertar en la tabla temario usando el id del usuario autenticado como creador_id
-  const { data, error } = await supabase
-    .from('temario')
-    .insert([
-      {
-        tipo,
-        contenido: contenidoJson,
-        creador_id: user.id, // ID del usuario logueado
-      },
-    ])
-    .select()
-
-  if (error) {
-    throw new Error(`Error al guardar: ${error.message}`)
+  if (perfil?.rol !== "administrador") {
+    return { success: false, error: "Se requieren permisos de administrador." };
   }
 
-  return { success: true, data }
+  // 3. Insertar el temario directamente en la tabla 'temario'
+  const { error: insertError } = await supabase
+    .from("temario")
+    .insert({
+      tipo: tipo,             // Ej: 'flashcards' o 'test'
+      contenido: contenidoJson, // El objeto JSON validado completo
+      creador_id: user.id,     // ID del administrador que lo sube
+    });
+
+  if (insertError) {
+    console.error("Error al insertar en temario:", insertError);
+    return { success: false, error: insertError.message };
+  }
+
+  revalidatePath("/dashboard");
+  return { success: true, message: "¡Contenido guardado correctamente en Supabase!" };
 }

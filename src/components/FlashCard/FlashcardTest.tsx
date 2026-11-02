@@ -1,25 +1,23 @@
 // src/components/FlashCard/FlashcardTest.tsx
 import FlashcardTestClient from './FlashcardTestClient'
-import path from 'path'
-import fs from 'fs/promises'
+import { createClient } from '@/lib/supabase/server'
 
-type FlashcardTestProps = {
-  fileNames: string[]
-}
+export default async function FlashcardTest() {
+  const supabase = await createClient()
 
-export default async function FlashcardTest({ fileNames }: FlashcardTestProps) {
-  const loadedSubjects = await Promise.all(
-    fileNames.map(async (fileName) => {
-      const filePath = path.join(process.cwd(), 'public', fileName)
-      const fileContent = await fs.readFile(filePath, 'utf-8')
-      const parsed = JSON.parse(fileContent)
-      
-      // Si el JSON contiene una lista [ ... ], devolvemos la lista. Si es un solo objeto, lo envolvemos en un array.
-      return Array.isArray(parsed) ? parsed : [parsed]
-    })
-  )
+  // 1. Consultar directamente los registros de tipo 'flashcard' en Supabase
+  const { data: temarioList, error } = await supabase
+    .from('temario')
+    .select('contenido')
+    .eq('tipo', 'flashcard')
 
-  // Usamos .flat() para convertir [[Subject]] en un array simple [Subject]
+  if (error) {
+    console.error('Error al cargar las flashcards desde Supabase:', error.message)
+  }
+
+  // 2. Cada 'contenido' es un array de asignaturas almacenado en el JSONB
+  // Usamos .map y .flat() para unificar todas las asignaturas en un único array simple
+  const loadedSubjects = temarioList?.map((item) => item.contenido) || []
   const subjects: any[] = loadedSubjects.flat()
 
   return <FlashcardTestClient subjects={subjects} />
