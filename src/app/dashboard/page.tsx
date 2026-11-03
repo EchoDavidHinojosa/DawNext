@@ -28,15 +28,16 @@ export default async function DashboardPage() {
   // 3. Si no es administrador, bloquear el acceso
   if (perfil?.rol !== "administrador") {
     return (
-      <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-gray-50">
-        <div className="max-w-md w-full p-6 bg-white rounded-xl shadow text-center space-y-4">
-          <h1 className="text-xl font-bold text-red-600">Acceso Denegado</h1>
-          <p className="text-sm text-gray-600">
-            No tienes los permisos necesarios (rol de administrador) para ver este panel.
-          </p>
-          <div className="pt-2">
-            <LogoutButton />
+      <main className="flex min-h-screen items-center justify-center bg-background p-6">
+        <div className="academy-card flex w-full max-w-md flex-col items-center gap-4 p-8 text-center">
+          <div className="flex size-12 items-center justify-center rounded-2xl bg-destructive/10 text-destructive">
+            <ShieldCheck aria-hidden="true" />
           </div>
+          <div className="flex flex-col gap-1">
+            <h1 className="text-xl font-bold">Acceso denegado</h1>
+            <p className="text-sm leading-6 text-muted-foreground">No tienes los permisos necesarios para ver este panel.</p>
+          </div>
+          <LogoutButton />
         </div>
       </main>
     );

@@ -9,43 +9,47 @@ export default async function ListaUsers() {
     .select("*");
 
   if (error) {
-    return <p className="text-red-500">Error al cargar los usuarios: {error.message}</p>;
+    return <p className="rounded-xl border border-destructive/20 bg-destructive/10 p-4 text-sm text-destructive">Error al cargar los usuarios: {error.message}</p>;
   }
 
   return (
-    <main className="p-8 font-sans">
-      <h1 className="text-3xl font-bold text-red-600 mb-4">Gestión de Usuarios</h1>
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between gap-3">
+        <div>
+          <p className="text-sm font-semibold">Usuarios registrados</p>
+          <p className="text-xs text-muted-foreground">Gestiona los accesos y roles de la plataforma.</p>
+        </div>
+        <span className="badge-mint">{perfiles?.length ?? 0} cuentas</span>
+      </div>
 
       {perfiles && perfiles.length > 0 ? (
-        // Importante poner el overflow-hidden para que se aplique el borde redondeado en la tabla
-        <table className="text-xl border-collapse rounded-lg overflow-hidden border border-gray-400 w-auto">
-          <thead>
-            <tr className="bg-chart-4 text-white">
-              <th className="border p-2 text-left">ID de Perfil</th>
-              <th className="border p-2 text-left">Email</th>
-              <th className="border p-2 text-left">Rol en el Sistema</th>
-            </tr>
-          </thead>
-          <tbody>
-            {perfiles.map((perfil, index) => (
-              <tr 
-                key={perfil.id} 
-                style={{ backgroundColor: index % 2 === 0 ? "" : "var(--chart-1)" }} // Alternar colores
-              >
-                <td className="border p-2 font-mono text-sm">{perfil.id}</td>
-                <td className="border p-2 font-semibold">{perfil.email}</td>
-                <td className="border p-2 font-semibold">
-                  <span className={`px-2 py-1 rounded text-sm ${perfil.rol === 'administrador' ? 'bg-red-100 text-red-800' : 'bg-blue-100 text-blue-800'}`}>
-                    {perfil.rol}
-                  </span>
-                </td>
+        <div className="overflow-x-auto rounded-xl border border-border">
+          <table className="academy-table min-w-[620px] text-sm">
+            <thead>
+              <tr>
+                <th>ID de perfil</th>
+                <th>Email</th>
+                <th>Rol en el sistema</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {perfiles.map((perfil) => (
+                <tr key={perfil.id}>
+                  <td className="font-mono text-xs text-muted-foreground">{perfil.id}</td>
+                  <td className="font-medium">{perfil.email}</td>
+                  <td>
+                    <span className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ${perfil.rol === "administrador" ? "bg-accent text-accent-foreground" : "bg-secondary text-secondary-foreground"}`}>
+                      {perfil.rol}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       ) : (
-        <p className="text-gray-700 text-lg">Oops! No hay usuarios registrados todavía.</p>
+        <p className="rounded-xl bg-muted/60 p-4 text-sm text-muted-foreground">Todavía no hay usuarios registrados.</p>
       )}
-    </main>
+    </div>
   );
 }
