@@ -33,26 +33,36 @@ export default function DashboardSectionSelector({ users, flashcards, quiz }: Da
               type="button"
               role="tab"
               aria-selected={isActive}
+              aria-controls={`panel-${id}`}
+              id={`tab-${id}`}
               onClick={() => setActiveSection(id)}
               className={`group flex min-h-20 items-center gap-3 rounded-2xl border p-4 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ${
                 isActive
-                  ? "border-primary bg-primary text-primary-foreground shadow-md"
+                  ? "border-primary bg-chart-5 text-primary-foreground shadow-md"
                   : "border-border/70 bg-card text-foreground hover:border-primary/40 hover:bg-muted/40"
               }`}
             >
-              <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl ${isActive ? "bg-primary-foreground/15" : "bg-secondary text-secondary-foreground"}`}>
+              <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl ${isActive ? "bg-chart-3 text-white" : "bg-secondary text-secondary-foreground"}`}>
                 <Icon aria-hidden="true" />
               </span>
               <span className="flex min-w-0 flex-col gap-0.5">
-                <span className="font-semibold">{label}</span>
-                <span className={`text-xs ${isActive ? "text-primary-foreground/75" : "text-muted-foreground"}`}>{description}</span>
+                <span className={`font-semibold ${isActive ? "text-primary-foreground" : "text-foreground"}`}>
+                  {label}
+                </span>
+                <span className={`text-xs ${isActive ? "text-primary-foreground/75" : "text-muted-foreground"}`}>
+                  {description}
+                </span>
               </span>
             </button>
           );
         })}
       </div>
 
-      <div role="tabpanel" aria-label={options.find((option) => option.id === activeSection)?.label}>
+      <div 
+        role="tabpanel" 
+        id={`panel-${activeSection}`}
+        aria-labelledby={`tab-${activeSection}`}
+      >
         {sections[activeSection]}
       </div>
     </div>

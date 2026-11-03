@@ -52,7 +52,7 @@ export default async function DashboardPage() {
   return (
     <main className="min-h-screen bg-background">
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
-        <header className="relative overflow-hidden rounded-3xl bg-primary p-6 text-primary-foreground shadow-lg sm:p-8">
+        <header className="relative overflow-hidden rounded-3xl bg-primary p-6 text-foreground shadow-lg sm:p-8">
           <div className="relative z-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex max-w-2xl flex-col gap-3">
               <div className="flex items-center gap-2 text-sm font-semibold opacity-80">
@@ -71,7 +71,7 @@ export default async function DashboardPage() {
 
         <section className="flex flex-col gap-5" aria-labelledby="dashboard-sections-title">
           <div>
-            <p className="text-sm font-semibold text-primary">Espacio de trabajo</p>
+            <p className="text-sm font-semibold text-chart-5">Espacio de trabajo</p>
             <h2 id="dashboard-sections-title" className="text-2xl font-bold tracking-tight">¿Qué quieres gestionar?</h2>
             <p className="mt-1 text-sm leading-6 text-muted-foreground">Elige una sección para mantener el panel despejado y centrarte en una tarea cada vez.</p>
           </div>
@@ -87,13 +87,13 @@ export default async function DashboardPage() {
             }
             flashcards={
               <section className="flex flex-col gap-5" aria-labelledby="flashcards-title">
-                <div><p className="text-sm font-semibold text-primary">Biblioteca</p><h3 id="flashcards-title" className="text-xl font-bold tracking-tight">Herramientas de flashcards</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Prepara tarjetas de estudio listas para compartir.</p></div>
+                <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="flashcards-title" className="text-xl font-bold tracking-tight">Herramientas de flashcards</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Prepara tarjetas de estudio listas para compartir.</p></div>
                 <div className="grid gap-6"><FlashcardJsonImporter /><FlashcardPdfPromptGenerator /></div>
               </section>
             }
             quiz={
               <section className="flex flex-col gap-5" aria-labelledby="quiz-title">
-                <div><p className="text-sm font-semibold text-primary">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
+                <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
                 <div className="grid gap-6"><QuizJsonImporter /><QuizPdfPromptGenerator /></div>
               </section>
             }
