@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
 import AdminDashboardPage from "@/components/dashboard/admin/adminmain";
+import { ShieldCheck } from "lucide-react";
 
 export const instant = false;
 
