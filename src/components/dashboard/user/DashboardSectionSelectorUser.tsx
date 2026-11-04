@@ -1,29 +1,32 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { BookOpen, ClipboardList, Users } from "lucide-react";
+import { BookOpen, ClipboardList, Library, Layers3 } from "lucide-react";
 import { useState } from "react";
 
-type Section = "flashcards" | "quiz";
+type Section = "flashcards" | "quiz" | "myFlashcards" | "myQuizzes";
 
 type DashboardSectionSelectorProps = {
   flashcards: ReactNode;
   quiz: ReactNode;
+  myFlashcards: ReactNode;
+  myQuizzes: ReactNode;
 };
 
-const options: Array<{ id: Section; label: string; description: string; icon: typeof Users }> = [
+const options: Array<{ id: Section; label: string; description: string; icon: typeof BookOpen }> = [
   { id: "flashcards", label: "Flashcards", description: "Crear y preparar tarjetas", icon: BookOpen },
   { id: "quiz", label: "Cuestionarios", description: "Crear y preparar preguntas", icon: ClipboardList },
-  
+  { id: "myFlashcards", label: "Mis flashcards", description: "Ver mis tarjetas creadas", icon: Layers3 },
+  { id: "myQuizzes", label: "Mis cuestionarios", description: "Ver mis cuestionarios creados", icon: Library },
 ];
 
-export default function DashboardSectionSelector({ flashcards, quiz }: DashboardSectionSelectorProps) {
+export default function DashboardSectionSelector({ flashcards, quiz, myFlashcards, myQuizzes }: DashboardSectionSelectorProps) {
   const [activeSection, setActiveSection] = useState<Section>("flashcards");
-  const sections = { flashcards, quiz };
+  const sections = { flashcards, quiz, myFlashcards, myQuizzes };
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="grid gap-3 sm:grid-cols-3" role="tablist" aria-label="Secciones del panel">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" role="tablist" aria-label="Secciones del panel">
         {options.map(({ id, label, description, icon: Icon }) => {
           const isActive = activeSection === id;
           return (

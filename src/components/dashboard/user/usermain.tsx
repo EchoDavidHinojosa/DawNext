@@ -5,6 +5,7 @@ import FlashcardJsonImporter from "./FlashcardJsonImporterUser";
 import QuizJsonImporter from "./QuizJsonImporterUser";
 import QuizPdfPromptGenerator from "@/components/dashboard/TutorialCuestionario";
 import FlashcardPdfPromptGenerator from "@/components/dashboard/TutorialFlashCard";
+import UserCreatedMaterials from "./UserCreatedMaterials";
 import type { User } from "@supabase/supabase-js";
 
 export default async function UserDashboardPage({ user }: { user: User }) {
@@ -37,6 +38,8 @@ export default async function UserDashboardPage({ user }: { user: User }) {
                     <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
                     <div className="grid gap-6"><QuizJsonImporter /><QuizPdfPromptGenerator /></div>
                     </section>}
+        myFlashcards={<UserCreatedMaterials tipo="flashcard" />}
+        myQuizzes={<UserCreatedMaterials tipo="cuestionario" />}
       />
         </div>
     </main>
