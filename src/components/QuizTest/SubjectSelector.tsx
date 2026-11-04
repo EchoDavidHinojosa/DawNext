@@ -13,7 +13,7 @@ export default function SubjectSelector({ subjects, onSelectSubject }: SubjectSe
   return (
     <section className="w-full max-w-5xl" aria-labelledby="subjects-title">
       <div className="mb-8 text-center">
-        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">Plataforma de estudio</p>
+        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">Plataforma de estudio</p>
         <h1 id="subjects-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona una asignatura</h1>
         <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge la materia en la que deseas poner a prueba tus conocimientos.</p>
       </div>

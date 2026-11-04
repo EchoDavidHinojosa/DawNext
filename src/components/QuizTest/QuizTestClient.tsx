@@ -44,10 +44,10 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
         <div className="relative">
           <input
             type="text"
-            placeholder="🔍 Buscar asignatura por nombre..."
+            placeholder="Buscar asignatura por nombre..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white text-gray-800"
+            className="w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-ring focus:bg-ring/3 bg-background text-foreground"
           />
           {searchTerm && (
             <button

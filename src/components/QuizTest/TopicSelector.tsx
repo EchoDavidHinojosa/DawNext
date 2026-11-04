@@ -21,7 +21,7 @@ export default function TopicSelector({ subject, onSelectTopic, onBack }: TopicS
         </Button>
       </div>
       <div className="mb-8 text-center">
-        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-primary">{subject.name}</p>
+        <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">{subject.name}</p>
         <h1 id="topics-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Selecciona un tema</h1>
         <p className="mx-auto mt-3 max-w-xl text-muted-foreground">Escoge el tema que quieres practicar hoy.</p>
       </div>
