@@ -39,6 +39,7 @@ export default async function UserDashboardPage({ user }: { user: User }) {
                     <div className="grid gap-6"><QuizJsonImporter /><QuizPdfPromptGenerator /></div>
                     </section>}
         myFlashcards={<UserCreatedMaterials tipo="flashcard" />}
+        
         myQuizzes={<UserCreatedMaterials tipo="cuestionario" />}
       />
         </div>
