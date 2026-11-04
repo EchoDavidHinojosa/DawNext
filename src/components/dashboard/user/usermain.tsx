@@ -31,15 +31,17 @@ export default async function UserDashboardPage({ user }: { user: User }) {
         </header>
       <DashboardSectionSelector
         flashcards={ <section className="flex flex-col gap-5" aria-labelledby="flashcards-title">
-                        <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="flashcards-title" className="text-xl font-bold tracking-tight">Herramientas de flashcards</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Prepara tarjetas de estudio listas para compartir.</p></div>
+                        <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="flashcards-title" className="text-xl font-bold tracking-tight">Herramientas de flashcards</h3>
+                        <p className="mt-1 text-sm leading-6 text-muted-foreground">Prepara tarjetas de estudio listas para compartir.</p></div>
                         <div className="grid gap-6"><FlashcardJsonImporter /><FlashcardPdfPromptGenerator /></div>
                       </section>}
         quiz={ <section className="flex flex-col gap-5" aria-labelledby="quiz-title">
-                    <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
+                    <div><p className="text-sm font-semibold text-chart-5">Biblioteca</p><h3 id="quiz-title" className="text-xl font-bold tracking-tight">Herramientas de cuestionarios</h3>
+                    <p className="mt-1 text-sm leading-6 text-muted-foreground">Crea, revisa y publica preguntas para la comunidad.</p></div>
                     <div className="grid gap-6"><QuizJsonImporter /><QuizPdfPromptGenerator /></div>
                     </section>}
         myFlashcards={<UserCreatedMaterials tipo="flashcard" />}
-        
+
         myQuizzes={<UserCreatedMaterials tipo="cuestionario" />}
       />
         </div>

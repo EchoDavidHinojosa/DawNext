@@ -151,7 +151,7 @@ export default function QuizPromptGenerator() {
         <span className="badge-mint shrink-0">Tipo test</span>
       </div>
 
-      <div className="grid gap-6 p-5 lg:grid-cols-2">
+      <div className="grid gap-6 p-5">
         {/* Columna Izquierda: Prompt copiable */}
         <div className="flex flex-col gap-3">
           <div className="flex items-center justify-between">
@@ -174,72 +174,7 @@ export default function QuizPromptGenerator() {
         </div>
 
         {/* Columna Derecha: Pegar y Validar JSON */}
-        <div className="flex flex-col gap-4">
-          <div className="flex flex-col gap-2">
-            <label htmlFor="quiz-json-input" className="text-sm font-semibold">
-              Pega aquí el JSON generado
-            </label>
-            <textarea
-              id="quiz-json-input"
-              value={jsonValue}
-              onChange={(e) => {
-                setJsonValue(e.target.value);
-                setMessage(null);
-              }}
-              placeholder="Pega el resultado JSON de la IA..."
-              className="h-44 w-full resize-y rounded-xl border border-input bg-background p-3 font-mono text-xs leading-5 outline-none focus:border-ring focus:ring-3 focus:ring-ring/20"
-            />
-          </div>
 
-          <div className="flex items-center justify-between rounded-xl bg-muted/60 p-4">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Preguntas</p>
-              <p className="text-xl font-bold">{questionCount}</p>
-            </div>
-            <div className="flex gap-2">
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                onClick={() => {
-                  setJsonValue("");
-                  setMessage(null);
-                }}
-                disabled={!jsonValue.trim()}
-              >
-                <RotateCcw className="size-4" />
-                Limpiar
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                onClick={handleUploadToSupabase}
-                disabled={!isValid || uploading}
-              >
-                <UploadCloud className="size-4" />
-                {uploading ? "Subiendo..." : "Subir a Supabase"}
-              </Button>
-            </div>
-          </div>
-
-          {message && (
-            <p
-              className={`flex items-center gap-2 text-sm ${
-                isValid && !message.startsWith("Error")
-                  ? "text-green-600 dark:text-green-400"
-                  : "text-destructive"
-              }`}
-              role="status"
-            >
-              {isValid && !message.startsWith("Error") ? (
-                <CheckCircle2 className="size-4" />
-              ) : (
-                <TriangleAlert className="size-4" />
-              )}
-              {message}
-            </p>
-          )}
-        </div>
       </div>
     </section>
   );

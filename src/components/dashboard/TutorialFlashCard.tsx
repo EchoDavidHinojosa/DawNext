@@ -150,7 +150,7 @@ export default function FlashcardPromptGenerator() {
         <span className="badge-mint shrink-0">Flashcards</span>
       </div>
 
-      <div className="grid gap-6 p-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,.8fr)]">
+      <div className="grid gap-6 p-5">
         {/* Columna Izquierda: Prompt copiable */}
         <div className="flex flex-col gap-3">
           <div className="flex items-center justify-between">
@@ -168,20 +168,6 @@ export default function FlashcardPromptGenerator() {
             className="h-72 w-full resize-none rounded-xl border border-input bg-muted/50 p-3 font-mono text-xs leading-5 text-muted-foreground focus:outline-none"
           />
 
-        </div>
-
-        <div className="flex flex-col gap-4 rounded-xl bg-muted/60 p-4">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Preparación</p>
-            <p className="mt-1 text-2xl font-bold">{cardCount}</p>
-            <p className="text-sm text-muted-foreground">flashcards detectadas</p>
-          </div>
-          <p className="rounded-lg border border-border bg-card p-3 text-xs leading-5 text-muted-foreground">
-            Copia el prompt, genera el JSON y usa el importador de arriba para publicarlo en la plataforma.
-          </p>
-          <div className="mt-auto flex items-center gap-2 text-xs font-medium text-secondary-foreground">
-            <CheckCircle2 aria-hidden="true" /> Formato listo para revisar
-          </div>
         </div>
       </div>
     </section>

@@ -133,8 +133,8 @@ export default function FlashcardJsonImporter() {
     }
 
     return (
-        <section className="academy-card overflow-hidden" aria-labelledby="flashcard-importer-title">
-            <div className="flex flex-col gap-4 border-b border-border bg-accent/20 p-5 sm:flex-row sm:items-start sm:justify-between">
+         <section className="academy-card overflow-hidden"  aria-labelledby="flashcard-importer-title">
+            <div className="flex flex-col gap-4 border-b border-border bg-secondary/35 p-5 sm:flex-row sm:items-start sm:justify-between">
                 <div className="flex gap-3">
                     <div className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-accent text-accent-foreground">
                         <Layers3 aria-hidden="true" />
