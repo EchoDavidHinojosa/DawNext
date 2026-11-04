@@ -20,7 +20,6 @@ export default async function Cuestionario() {
           Responde a todas las preguntas y recibe la corrección al instante cuando cometas un error.
         </p>
       </div>
-
       <Suspense fallback={<div className="text-muted-foreground">Cargando test desde la base de datos...</div>}>
         <QuizTest />
       </Suspense>
