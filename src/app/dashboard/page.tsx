@@ -5,6 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
 import AdminDashboardPage from "@/components/dashboard/admin/adminmain";
+import UserDashboardPage from "@/components/dashboard/user/usermain";
 
 export const instant = false;
 
@@ -29,16 +30,7 @@ export default async function DashboardPage() {
   if (perfil?.rol !== "administrador") {
     return (
       <main className="flex min-h-screen items-center justify-center bg-background p-6">
-        <div className="academy-card flex w-full max-w-md flex-col items-center gap-4 p-8 text-center">
-          <div className="flex size-12 items-center justify-center rounded-2xl bg-destructive/10 text-destructive">
-            <ShieldCheck aria-hidden="true" />
-          </div>
-          <div className="flex flex-col gap-1">
-            <h1 className="text-xl font-bold">Acceso denegado</h1>
-            <p className="text-sm leading-6 text-muted-foreground">No tienes los permisos necesarios para ver este panel.</p>
-          </div>
-          <LogoutButton />
-        </div>
+       <UserDashboardPage user={user} />
       </main>
     );
   }

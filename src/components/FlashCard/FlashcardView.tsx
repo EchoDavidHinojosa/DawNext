@@ -43,14 +43,17 @@ export default function FlashcardView({
           Cambiar de tema
         </Button>
       </div>
+
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
           <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-chart-5">{selectedTopic.title}</p>
           <h1 id="flashcard-title" className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Tarjeta de memoria</h1>
         </div>
+
         <span className="shrink-0 rounded-full bg-secondary px-3 py-1.5 text-sm font-bold text-secondary-foreground">
           {current + 1} / {cardsCount}
         </span>
+
       </div>
 
       <div className="mb-6 h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuemin={0} aria-valuemax={cardsCount} aria-valuenow={current + 1} aria-label="Progreso del repaso">
@@ -66,7 +69,7 @@ export default function FlashcardView({
             {/* Contenedor con perspectiva 3D */}
             <div 
               onClick={handleFlip}
-              className="w-full min-h-[280px] cursor-pointer [perspective:1000px]"
+              className="w-full min-h-[280px] h-auto cursor-pointer [perspective:1000px]"
             >
               <div className={`relative w-full h-full min-h-[280px] rounded-2xl transition-all duration-500 [transform-style:preserve-3d] shadow-sm ${
                 isFlipped ? '[transform:rotateY(180deg)]' : ''

@@ -1,5 +1,10 @@
 "use server";
-
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// CUIDADO ESTO NO SIRVE PARA ABSOLUTAMENTE NADA HAY QUE EXTRAERLO ENTRE CUESTIONARIO Y FLASHCARDS
+//NO SIRVE PARA MIERDA ESTO , NO USARLO EN NADA, SE QUEDA PATA HACER UN REFACTOR MÁS FACIL
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 import { createClient } from "@/lib/supabase/server";
 import { revalidatePath } from "next/cache";
 

@@ -5,7 +5,7 @@ import QuizJsonImporter from "@/components/dashboard/admin/QuizJsonImporterAdmin
 import ListaUsers from "@/components/dashboard/admin/listaUser";
 import { connection } from "next/server";
 import { Suspense } from "react";
-import DashboardSectionSelector from "./DashboardSectionSelector";
+import DashboardSectionSelector from "./DashboardSectionSelectorAdmin";
 import LogoutButton from "../unlogbutton";
 import { LayoutDashboard } from "lucide-react";
 import type { User } from "@supabase/supabase-js";
