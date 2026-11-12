@@ -30,7 +30,7 @@ export default  function RegistroPage() {
       email,
       password,
       options: {
-        emailRedirectTo: `${window.location.origin}/dashboard`,
+      emailRedirectTo: `${window.location.origin}/dashboard`,
       },
     })
 
@@ -81,7 +81,7 @@ export default  function RegistroPage() {
             </div>
 
             {errorMsg && (
-              <div className="mb-4 p-3 text-sm text-red-600 bg-red-100 dark:bg-red-950/50 dark:text-red-400 rounded-xl">
+              <div className="mb-4 p-3 text-sm text-red-600 bg-red-100 dark:bg-destructive/50 dark:text-red-400 rounded-xl">
                 {errorMsg}
               </div>
             )}

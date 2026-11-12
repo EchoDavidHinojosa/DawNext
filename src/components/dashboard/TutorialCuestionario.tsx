@@ -116,21 +116,7 @@ export default function QuizPromptGenerator() {
     setTimeout(() => setCopiedPrompt(false), 2000);
   }
 
-  async function handleUploadToSupabase() {
-    if (!parsed) return;
-    setUploading(true);
-    setMessage(null);
 
-    const res = await uploadTemarioAction("cuestionario", parsed);
-    setUploading(false);
-
-    if (res.success) {
-      setMessage(res.message);
-      setJsonValue("");
-    } else {
-      setMessage(`Error: ${res.error}`);
-    }
-  }
 
   return (
     <section className="academy-card overflow-hidden border rounded-2xl bg-card shadow-sm" aria-labelledby="quiz-prompt-title">

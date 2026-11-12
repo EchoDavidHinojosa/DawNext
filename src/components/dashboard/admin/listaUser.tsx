@@ -1,15 +1,20 @@
 import { createClient } from "@/lib/supabase/server";
+import BotonEliminarUser from "@/components/BotonEliminarUser"; // Importamos el componente cliente
 
 export default async function ListaUsers() {
   const supabase = await createClient();
-
+  
   // Consultar los perfiles directamente desde la base de datos de Supabase
   const { data: perfiles, error } = await supabase
     .from("perfiles")
     .select("*");
 
   if (error) {
-    return <p className="rounded-xl border border-destructive/20 bg-destructive/10 p-4 text-sm text-destructive">Error al cargar los usuarios: {error.message}</p>;
+    return (
+      <p className="rounded-xl border border-destructive/20 bg-destructive/10 p-4 text-sm text-destructive">
+        Error al cargar los usuarios: {error.message}
+      </p>
+    );
   }
 
   return (
@@ -30,6 +35,7 @@ export default async function ListaUsers() {
                 <th>ID de perfil</th>
                 <th>Email</th>
                 <th>Rol en el sistema</th>
+                <th>Eliminar</th>
               </tr>
             </thead>
             <tbody>
@@ -41,6 +47,10 @@ export default async function ListaUsers() {
                     <span className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ${perfil.rol === "administrador" ? "bg-accent text-accent-foreground" : "bg-secondary text-secondary-foreground"}`}>
                       {perfil.rol}
                     </span>
+                  </td>
+                  <td>
+                    {/* Usamos el componente cliente pasándole el ID */}
+                    <BotonEliminarUser userId={perfil.id} />
                   </td>
                 </tr>
               ))}

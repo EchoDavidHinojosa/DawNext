@@ -37,6 +37,7 @@ const example = `[
   }
 ]`;
 
+//Hay que añadir un estado para que no me dej subir cosas a supabase que no tengan el formato correcto, y que me diga que el json no es válido.
 function validateFlashcards(value: unknown): value is FlashcardPayload {
     if (!Array.isArray(value) || value.length === 0) return false;
 

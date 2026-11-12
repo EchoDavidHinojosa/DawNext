@@ -23,7 +23,6 @@ export default function Page() {
               <span className="rounded-full border border-border bg-card px-4 py-2">Rutas guiadas</span>
             </div>
           </div>
-
           <div className="academy-card w-full p-6 sm:p-8">
             <div className="mb-8">
               <div className="mb-4 flex size-11 items-center justify-center rounded-xl bg-secondary text-secondary-foreground md:hidden">

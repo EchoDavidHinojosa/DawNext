@@ -1,14 +1,12 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { 
   CheckCircle2, 
   Clipboard, 
   Layers3, 
-  RotateCcw, 
   Sparkles, 
-  TriangleAlert, 
-  UploadCloud 
+
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { uploadTemarioAction } from "@/actions/temario/temario";
@@ -87,27 +85,6 @@ function validateFlashcards(value: unknown): value is FlashcardPayload {
 
 export default function FlashcardPromptGenerator() {
   const [copiedPrompt, setCopiedPrompt] = useState(false);
-  const [jsonValue, setJsonValue] = useState("");
-  const [message, setMessage] = useState<string | null|undefined>(null);
-  const [uploading, setUploading] = useState(false);
-
-  const parsed = useMemo(() => {
-    if (!jsonValue.trim()) return null;
-    try {
-      const data: unknown = JSON.parse(jsonValue);
-      return validateFlashcards(data) ? data : null;
-    } catch {
-      return null;
-    }
-  }, [jsonValue]);
-
-  const cardCount = parsed?.reduce(
-    (total, subject) =>
-      total + subject.topics.reduce((topicTotal, topic) => topicTotal + topic.cards.length, 0),
-    0
-  ) ?? 0;
-
-  const isValid = Boolean(parsed);
 
   async function copyPrompt() {
     await navigator.clipboard.writeText(FLASHCARD_PROMPT_TEMPLATE);
@@ -115,21 +92,7 @@ export default function FlashcardPromptGenerator() {
     setTimeout(() => setCopiedPrompt(false), 2000);
   }
 
-  async function handleUploadToSupabase() {
-    if (!parsed) return;
-    setUploading(true);
-    setMessage(null);
 
-    const res = await uploadTemarioAction("flashcard", parsed);
-    setUploading(false);
-
-    if (res.success) {
-      setMessage(res.message);
-      setJsonValue("");
-    } else {
-      setMessage(`Error: ${res.error}`);
-    }
-  }
 
   return (
     <section className="academy-card overflow-hidden border rounded-2xl bg-card shadow-sm" aria-labelledby="flashcard-prompt-title">
