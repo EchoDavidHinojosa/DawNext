@@ -4,49 +4,64 @@ import { createClient } from '@/lib/supabase/server'
 
 type QuizFile = Record<string, Record<string, any>>
 
+type TemarioRow = {// implementacion de una interfaz para representar una fila de la tabla 'temario' en Supabase
+  contenido: QuizFile | null
+  imagen_url: string | null
+  imagen_urlflase: string | null
+}
+
+type TopicItem = { //estructura que debe de segior el json de cada tema
+  id: string
+  title: string
+  questions: any[]
+  imagenUrl: string | null
+  imagenUrlFalse: string | null
+}
+
 export default async function QuizTest() {
   const supabase = await createClient()
 
-  // 1. Consultar directamente los registros de tipo 'test' en Supabase
-  const { data: temarioList, error } = await supabase
+  // 1. Consultar también las nuevas columnas de imagen
+  const { data, error } = await supabase
     .from('temario')
-    .select('contenido')
-    .eq('tipo', 'cuestionario') // Filtra solo los registros de tipo 'cuestionario'
+    .select('contenido, imagen_url, imagen_urlflase')
+    .eq('tipo', 'cuestionario')
 
   if (error) {
     console.error('Error al cargar los cuestionarios desde Supabase:', error.message)
   }
 
-  const subjectsMap: Record<string, { id: string; title: string; questions: any[] }[]> = {}
+  const temarioList = data as TemarioRow[] | null
+  const subjectsMap: Record<string, TopicItem[]> = {}
 
   // 2. Procesar todos los JSONs recuperados de la base de datos
   if (temarioList) {
     temarioList.forEach((item, index) => {
-      const file = item.contenido as QuizFile
+      const file = item.contenido
       if (!file || typeof file !== 'object') return
 
-      // Recorremos cada asignatura del JSON
       for (const [subjectName, topicsObj] of Object.entries(file)) {
         if (!subjectsMap[subjectName]) {
           subjectsMap[subjectName] = []
         }
 
-        // Recorremos los temas de esa asignatura
         for (const [topicTitle, questions] of Object.entries(topicsObj)) {
           subjectsMap[subjectName].push({
             id: `db-${index}-${subjectName}-${topicTitle}`,
             title: topicTitle,
             questions: questions as any[],
+            imagenUrl: item.imagen_url ?? null,
+            imagenUrlFalse: item.imagen_urlflase ?? null,
           })
         }
       }
     })
   }
 
-  const subjects: any[] = Object.entries(subjectsMap).map(([name, topics]) => ({
-    name,
-    topics,
-  }))
+  const subjects = Object.entries(subjectsMap).map(([name, topics]) => ({
+      name,
+      topics,
+    }))
 
-  return <QuizTestClient subjects={subjects} />
-}
+    return <QuizTestClient subjects={subjects} />
+  }

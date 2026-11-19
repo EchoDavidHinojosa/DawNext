@@ -1,12 +1,12 @@
 import { LayoutDashboard } from "lucide-react";
 import LogoutButton from "../unlogbutton";
-import DashboardSectionSelector from "./DashboardSectionSelectorUser";
-import FlashcardJsonImporter from "./FlashcardJsonImporterUser";
-import QuizJsonImporter from "./QuizJsonImporterUser";
+import FlashcardJsonImporter from "@/components/dashboard/admin/FlashcardJsonImporterAdmin";
+import QuizJsonImporter from "@/components/dashboard/admin/QuizJsonImporterAdmin";
 import QuizPdfPromptGenerator from "@/components/dashboard/TutorialCuestionario";
 import FlashcardPdfPromptGenerator from "@/components/dashboard/TutorialFlashCard";
 import UserCreatedMaterials from "./UserCreatedMaterials";
 import type { User } from "@supabase/supabase-js";
+import DashboardSectionSelector from "./DashboardSectionSelectorUser";
 
 export default async function UserDashboardPage({ user }: { user: User }) {
 

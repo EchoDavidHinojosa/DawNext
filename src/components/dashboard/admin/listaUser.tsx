@@ -1,5 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
-import BotonEliminarUser from "@/components/BotonEliminarUser"; // Importamos el componente cliente
+import BotonEliminarUser from "@/components/dashboard/admin/BotonEliminarUser"; // Importamos el componente cliente
+import BotonCambiarRoles from "./BotonCambiarRoles";
 
 export default async function ListaUsers() {
   const supabase = await createClient();
@@ -36,6 +37,7 @@ export default async function ListaUsers() {
                 <th>Email</th>
                 <th>Rol en el sistema</th>
                 <th>Eliminar</th>
+                <th>Gestión roles</th>
               </tr>
             </thead>
             <tbody>
@@ -51,6 +53,9 @@ export default async function ListaUsers() {
                   <td>
                     {/* Usamos el componente cliente pasándole el ID */}
                     <BotonEliminarUser userId={perfil.id} />
+                  </td>
+                  <td>
+                    <BotonCambiarRoles userId={perfil.id} rol={perfil.rol} />
                   </td>
                 </tr>
               ))}

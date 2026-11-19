@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 type QuestionViewProps = {
   topicTitle: string
   questionsCount: number
+  imagenUrl?: string | null
+  imagenUrlFalse?: string | null
   quizState: {
     current: number
     selected: number | null
@@ -20,9 +22,13 @@ type QuestionViewProps = {
   onBack: () => void
 }
 
+
+
 export default function QuestionView({
   topicTitle,
   questionsCount,
+  imagenUrl,
+  imagenUrlFalse,
   quizState,
   onBack,
 }: QuestionViewProps) {
@@ -36,6 +42,8 @@ export default function QuestionView({
     nextQuestion,
   } = quizState
 
+  const happySrc = imagenUrl || '/momongaFeliz.png'
+  const sadSrc = imagenUrlFalse || '/momongaTriste.png'
   return (
     <section className="w-full max-w-4xl" aria-labelledby="quiz-title">
       <div className="mb-4">
@@ -119,7 +127,7 @@ export default function QuestionView({
             {hasAnswered ? (
               <div className="flex flex-col items-center animate-in fade-in zoom-in-95 duration-300">
                 <Image
-                  src={isCorrect ? '/momongaFeliz.png' : '/momongaTriste.png'}
+                  src={isCorrect ? happySrc : sadSrc}
                   alt={isCorrect ? 'Momonga feliz' : 'Momonga triste'}
                   width={160}
                   height={160}
@@ -133,7 +141,7 @@ export default function QuestionView({
             ) : (
               <div className="hidden lg:flex flex-col items-center opacity-40">
                 <Image
-                  src="/momongaLeyendo.png"
+                  src={imagenUrl || '/momongaLeyendo.png'}
                   alt="Momonga esperando"
                   width={120}
                   height={120}
@@ -145,7 +153,6 @@ export default function QuestionView({
               </div>
             )}
           </div>
-
         </div>
       </article>
     </section>

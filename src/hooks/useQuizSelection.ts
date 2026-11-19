@@ -4,6 +4,8 @@ export type QuizTopic = {
   id: string
   title: string
   questions: any[]
+  imagenUrl?: string | null
+  imagenUrlFalse?: string | null
 }
 
 export type Subject = {

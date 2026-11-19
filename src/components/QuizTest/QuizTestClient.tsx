@@ -98,10 +98,12 @@ export default function QuizTestClient({ subjects }: QuizTestClientProps) {
   }
 
   // Paso 4: Ejecución del Cuestionario
-  return (
-    <QuestionView 
+return (
+    <QuestionView
       topicTitle={selectedTopic.title}
       questionsCount={questions.length}
+      imagenUrl={selectedTopic.imagenUrl}
+      imagenUrlFalse={selectedTopic.imagenUrlFalse}
       quizState={quizState}
       onBack={backToTopics}
     />
