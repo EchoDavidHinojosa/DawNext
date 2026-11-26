@@ -25,9 +25,6 @@ export async function uploadTemarioAction(tipo: string, contenidoJson: unknown) 
     .single();
 
 
-  if (!perfil || perfil.rol !== "admin") {
-    return { success: false, error: "No autorizado"};
-  }
   // 3. Insertar el temario directamente en la tabla 'temario'
   const { error: insertError } = await supabase
     .from("temario")
