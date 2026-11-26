@@ -4,7 +4,7 @@
 import Image from 'next/image'
 import { ArrowLeft, ChevronRight, RotateCw } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { FlashcardTopic } from '@/hooks/useFlashcardSelection'
+import type { Flashcard, FlashcardTopic } from '@/hooks/useFlashcardSelection'
 
 type FlashcardViewProps = {
   selectedTopic: FlashcardTopic
@@ -12,7 +12,7 @@ type FlashcardViewProps = {
   flashcardState: {
     current: number
     isFlipped: boolean
-    card: any
+    card: Flashcard | undefined
     handleFlip: () => void
     nextCard: () => void
     prevCard: () => void
@@ -84,10 +84,13 @@ export default function FlashcardView({
                     <span className="flex items-center gap-1"><RotateCw className="size-3.5" /> Click para voltear</span>
                   </div>
 
-                  <div className="my-8">
+                  <div className="my-8 flex flex-col items-center gap-4">
                     <p className="text-xl sm:text-2xl font-semibold leading-relaxed">
                       {card?.pregunta}
                     </p>
+                    {card?.imagen_url && (
+                      <Image src={card.imagen_url} alt="Imagen relacionada con la pregunta" width={560} height={224} unoptimized className="max-h-56 max-w-full rounded-xl object-contain" />
+                    )}
                   </div>
 
                   <div className="text-xs text-muted-foreground">
