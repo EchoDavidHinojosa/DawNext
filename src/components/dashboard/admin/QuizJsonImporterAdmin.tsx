@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { CheckCircle2, Clipboard, Download, FileJson, ListChecks, RotateCcw, TriangleAlert, UploadCloud } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { uploadTemarioAction } from "@/actions/temario/temario";
+import SupabaseImagePicker from "@/components/dashboard/admin/SupabaseImagePicker";
 
 type QuizTopic = Array<{
   id: number;
@@ -60,11 +61,13 @@ function validateQuiz(value: unknown): value is QuizPayload {
   });
 }
 
-export default function QuizJsonImporter() {
+export default function QuizJsonImporter({ enableImagePicker = false }: { enableImagePicker?: boolean } = {}) {
   const [value, setValue] = useState("");
   const [message, setMessage] = useState<string | null| undefined>(null);
   const [copied, setCopied] = useState(false);
   const [uploading, setUploading] = useState(false);
+  const [correctImageUrl, setCorrectImageUrl] = useState("");
+  const [incorrectImageUrl, setIncorrectImageUrl] = useState("");
 
   const parsed = useMemo(() => {
     if (!value.trim()) return null;
@@ -102,7 +105,10 @@ export default function QuizJsonImporter() {
     setMessage(null);
 
     // Si tu enum en Supabase usa otra palabra para los test (ej. "cuestionario"), cámbiala aquí:
-    const res = await uploadTemarioAction("cuestionario", parsed);
+    const res = await uploadTemarioAction("cuestionario", parsed, {
+      correct: correctImageUrl,
+      incorrect: incorrectImageUrl,
+    });
     setUploading(false);
 
     if (res.success) {
@@ -152,6 +158,12 @@ export default function QuizJsonImporter() {
 
       <div className="grid gap-5 p-5 lg:grid-cols-[minmax(0,1.3fr)_minmax(260px,.7fr)]">
         <div className="flex flex-col gap-3">
+          {enableImagePicker && (
+            <div className="grid gap-3">
+              <SupabaseImagePicker label="Imagen al responder correctamente (opcional)" selectedUrl={correctImageUrl} onSelect={setCorrectImageUrl} />
+              <SupabaseImagePicker label="Imagen al responder incorrectamente (opcional)" selectedUrl={incorrectImageUrl} onSelect={setIncorrectImageUrl} />
+            </div>
+          )}
           <label htmlFor="quiz-json" className="text-sm font-semibold">
             Contenido JSON
           </label>

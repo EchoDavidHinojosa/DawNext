@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { CheckCircle2, Clipboard, Download, FileJson, Layers3, RotateCcw, TriangleAlert, UploadCloud } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { uploadTemarioAction } from "@/actions/temario/temario";
+import SupabaseImagePicker from "@/components/dashboard/admin/SupabaseImagePicker";
 
 type FlashcardPayload = Array<{
     name: string;
@@ -67,11 +68,12 @@ function validateFlashcards(value: unknown): value is FlashcardPayload {
     });
 }
 
-export default function FlashcardJsonImporter() {
+export default function FlashcardJsonImporter({ enableImagePicker = false }: { enableImagePicker?: boolean } = {}) {
     const [value, setValue] = useState("");
     const [message, setMessage] =  useState<string | null | undefined>(null);
     const [copied, setCopied] = useState(false);
     const [uploading, setUploading] = useState(false);
+    const [selectedImageUrl, setSelectedImageUrl] = useState("");
 
     const parsed = useMemo(() => {
         if (!value.trim()) return null;
@@ -104,7 +106,16 @@ export default function FlashcardJsonImporter() {
         setUploading(true);
         setMessage(null);
 
-        const res = await uploadTemarioAction("flashcard", parsed);
+        const content = selectedImageUrl
+            ? parsed.map((subject) => ({
+                ...subject,
+                topics: subject.topics.map((topic) => ({
+                    ...topic,
+                    cards: topic.cards.map((card) => ({ ...card, imagen_url: selectedImageUrl })),
+                })),
+            }))
+            : parsed;
+        const res = await uploadTemarioAction("flashcard", content);
         setUploading(false);
 
         if (res.success) {
@@ -154,6 +165,9 @@ export default function FlashcardJsonImporter() {
 
             <div className="grid gap-5 p-5 lg:grid-cols-[minmax(0,1.3fr)_minmax(260px,.7fr)]">
                 <div className="flex flex-col gap-3">
+                    {enableImagePicker && (
+                        <SupabaseImagePicker label="Imagen para las tarjetas (opcional; se aplicará a todas)" selectedUrl={selectedImageUrl} onSelect={setSelectedImageUrl} />
+                    )}
                     <label htmlFor="flashcard-json" className="text-sm font-semibold">
                         Contenido JSON
                     </label>

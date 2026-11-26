@@ -5,6 +5,7 @@ export type Flashcard = {
   id: number
   pregunta: string
   respuesta: string
+  imagen_url?: string | null
 }
 
 export type FlashcardTopic = {

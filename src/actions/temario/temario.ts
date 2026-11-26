@@ -8,7 +8,9 @@
 import { createClient } from "@/lib/supabase/server";
 import { revalidatePath } from "next/cache";
 
-export async function uploadTemarioAction(tipo: string, contenidoJson: unknown) {
+type TemarioImageUrls = { correct?: string; incorrect?: string }
+
+export async function uploadTemarioAction(tipo: string, contenidoJson: unknown, imageUrls?: TemarioImageUrls) {
   const supabase = await createClient();
 
   // 1. Obtener el usuario autenticado
@@ -26,13 +28,20 @@ export async function uploadTemarioAction(tipo: string, contenidoJson: unknown) 
 
 
   // 3. Insertar el temario directamente en la tabla 'temario'
+  const temarioRow: Record<string, unknown> = {
+    tipo,
+    contenido: contenidoJson,
+    creador_id: user.id,
+  }
+
+  if (tipo === "cuestionario") {
+    temarioRow.imagen_url = imageUrls?.correct || null
+    temarioRow.imagen_urlflase = imageUrls?.incorrect || null
+  }
+
   const { error: insertError } = await supabase
     .from("temario")
-    .insert({
-      tipo: tipo,             // Ej: 'flashcards' o 'test'
-      contenido: contenidoJson, // El objeto JSON validado completo
-      creador_id: user.id,     // ID del administrador que lo sube
-    });
+    .insert(temarioRow);
 
   if (insertError) {
     console.error("Error al insertar en temario:", insertError);
