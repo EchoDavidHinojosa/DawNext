@@ -12,6 +12,9 @@ type SupabaseImagePickerProps = {
   selectedUrl: string;
   onSelect: (url: string) => void;
 };
+//####################################################################################################
+// Componente para seleccionar imágenes desde Supabase hay que modificarlo para para las flashcard
+//####################################################################################################
 
 export default function SupabaseImagePicker({ label, selectedUrl, onSelect }: SupabaseImagePickerProps) {
   const [images, setImages] = useState<StoredImage[]>([]);
@@ -111,6 +114,7 @@ export default function SupabaseImagePicker({ label, selectedUrl, onSelect }: Su
           ))}
         </div>
       )}
+
       <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
         <ImagePlus className="size-3.5" aria-hidden="true" /> Se muestran imágenes de todas las carpetas del almacenamiento; no se pueden eliminar desde aquí.
       </p>
