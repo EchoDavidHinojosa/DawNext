@@ -34,10 +34,9 @@ export async function uploadTemarioAction(tipo: string, contenidoJson: unknown, 
     creador_id: user.id,
   }
 
-  if (tipo === "cuestionario") {
     temarioRow.imagen_url = imageUrls?.correct || null
     temarioRow.imagen_urlflase = imageUrls?.incorrect || null
-  }
+  
 
   const { error: insertError } = await supabase
     .from("temario")

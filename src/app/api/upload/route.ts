@@ -137,7 +137,7 @@ export async function POST(req: NextRequest) {
         upsert: false,
       })
 
-    if (error) {
+    if (error) {//Este sería un error en la confuguración con los permisos de supabase
       console.error('Supabase Storage upload error:', error.message)
       return NextResponse.json(
         { error: `No se pudo subir la imagen: ${error.message}` },
@@ -156,7 +156,7 @@ export async function POST(req: NextRequest) {
       },
       { status: 201 }
     )
-  } catch (error) {
+  } catch (error) {//Este es un error general del servidor a nivel de next.js
     console.error('Error en POST /api/articles/upload:', error)
     return NextResponse.json(
       { error: 'Error interno del servidor al subir la imagen.' },

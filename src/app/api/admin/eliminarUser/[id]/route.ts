@@ -49,6 +49,6 @@ export async function DELETE(
   revalidatePath("/dashboard");
 
   return NextResponse.redirect(new URL("/dashboard?success=Usuario+eliminado", request.url), {
-    status: 303,
+    status: 200,
   });
 }
