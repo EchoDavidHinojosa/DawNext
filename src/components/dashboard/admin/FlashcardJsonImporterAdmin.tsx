@@ -68,7 +68,7 @@ function validateFlashcards(value: unknown): value is FlashcardPayload {
     });
 }
 
-export default function FlashcardJsonImporter() {
+export default function FlashcardJsonImporter({ enableImagePicker = false }: { enableImagePicker?: boolean } = {}) {
     const [value, setValue] = useState("");
     const [message, setMessage] =  useState<string | null | undefined>(null);
     const [copied, setCopied] = useState(false);
@@ -165,7 +165,9 @@ export default function FlashcardJsonImporter() {
 
             <div className="grid gap-5 p-5 lg:grid-cols-[minmax(0,1.3fr)_minmax(260px,.7fr)]">
                 <div className="flex flex-col gap-3">
-                    <SupabaseImagePicker label="Imagen para las tarjetas (opcional; se aplicará a todas)" selectedUrl={selectedImageUrl} onSelect={setSelectedImageUrl} />
+                    {enableImagePicker && (
+                        <SupabaseImagePicker label="Imagen para las tarjetas (opcional; se aplicará a todas)" selectedUrl={selectedImageUrl} onSelect={setSelectedImageUrl} />
+                    )}
                     <label htmlFor="flashcard-json" className="text-sm font-semibold">
                         Contenido JSON
                     </label>

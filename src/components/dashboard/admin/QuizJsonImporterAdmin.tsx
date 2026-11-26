@@ -61,7 +61,7 @@ function validateQuiz(value: unknown): value is QuizPayload {
   });
 }
 
-export default function QuizJsonImporter() {
+export default function QuizJsonImporter({ enableImagePicker = false }: { enableImagePicker?: boolean } = {}) {
   const [value, setValue] = useState("");
   const [message, setMessage] = useState<string | null| undefined>(null);
   const [copied, setCopied] = useState(false);
@@ -158,10 +158,12 @@ export default function QuizJsonImporter() {
 
       <div className="grid gap-5 p-5 lg:grid-cols-[minmax(0,1.3fr)_minmax(260px,.7fr)]">
         <div className="flex flex-col gap-3">
-          <div className="grid gap-3">
-            <SupabaseImagePicker label="Imagen al responder correctamente (opcional)" selectedUrl={correctImageUrl} onSelect={setCorrectImageUrl} />
-            <SupabaseImagePicker label="Imagen al responder incorrectamente (opcional)" selectedUrl={incorrectImageUrl} onSelect={setIncorrectImageUrl} />
-          </div>
+          {enableImagePicker && (
+            <div className="grid gap-3">
+              <SupabaseImagePicker label="Imagen al responder correctamente (opcional)" selectedUrl={correctImageUrl} onSelect={setCorrectImageUrl} />
+              <SupabaseImagePicker label="Imagen al responder incorrectamente (opcional)" selectedUrl={incorrectImageUrl} onSelect={setIncorrectImageUrl} />
+            </div>
+          )}
           <label htmlFor="quiz-json" className="text-sm font-semibold">
             Contenido JSON
           </label>
