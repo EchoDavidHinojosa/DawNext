@@ -27,7 +27,7 @@ export default function SupabaseImagePicker({ label, selectedUrl, onSelect }: Su
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "No se pudo cargar la galería.");
       setImages(result.images);
-      setMessage(result.images.length ? "" : "No hay imágenes guardadas en la carpeta temario.");
+      setMessage(result.images.length ? "" : "No hay imágenes guardadas en el bucket articles.");
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "No se pudo cargar la galería.");
     } finally {
@@ -112,7 +112,7 @@ export default function SupabaseImagePicker({ label, selectedUrl, onSelect }: Su
         </div>
       )}
       <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
-        <ImagePlus className="size-3.5" aria-hidden="true" /> Las imágenes existentes se pueden seleccionar, pero no eliminar.
+        <ImagePlus className="size-3.5" aria-hidden="true" /> Se muestran imágenes de todas las carpetas del almacenamiento; no se pueden eliminar desde aquí.
       </p>
       {message && <p className="text-xs text-muted-foreground" role="status">{message}</p>}
     </fieldset>
